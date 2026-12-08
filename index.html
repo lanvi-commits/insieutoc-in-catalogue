@@ -2069,6 +2069,13 @@ table th, table td {
   #an-pham-noi-bat .product-slide .product-item .product-info .product-name{min-height:2.6em; display:flex; align-items:center; justify-content:center; font-size:14px}
 }
 </style>
+<style id="ist-ct-feat5-css">
+/* CHANGE #ct-feat5: 5 thẻ/hàng ≥1200px, 4 thẻ 1024–1199px → chữ tên nhỏ lại cho vừa thẻ hẹp */
+@media (min-width:1024px){
+  #an-pham-noi-bat .product-slide .product-item .product-info{padding:12px 10px 14px}
+  #an-pham-noi-bat .product-slide .product-item .product-info .product-name{font-size:15px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -3822,7 +3829,31 @@ var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax
 if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
 images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
 if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
-<script>var rocket_beacon_data = {"ajax_url":"https:\/\/insieutoc.vn\/wp-admin\/admin-ajax.php","nonce":"f31bfe2918","url":"https:\/\/insieutoc.vn\/in-catalogue","is_mobile":false,"width_threshold":1600,"height_threshold":700,"delay":500,"debug":null,"status":{"atf":true,"lrc":true,"preconnect_external_domain":true},"elements":"img, video, picture, p, main, div, li, svg, section, header, span","lrc_threshold":1800,"preconnect_external_domain_elements":["link","script","iframe"],"preconnect_external_domain_exclusions":["static.cloudflareinsights.com","rel=\"profile\"","rel=\"preconnect\"","rel=\"dns-prefetch\"","rel=\"icon\""]}</script><script data-name="wpr-wpr-beacon" src='wp-content/plugins/wp-rocket/assets/js/wpr-beacon.min.js' async></script></body>
+<script>var rocket_beacon_data = {"ajax_url":"https:\/\/insieutoc.vn\/wp-admin\/admin-ajax.php","nonce":"f31bfe2918","url":"https:\/\/insieutoc.vn\/in-catalogue","is_mobile":false,"width_threshold":1600,"height_threshold":700,"delay":500,"debug":null,"status":{"atf":true,"lrc":true,"preconnect_external_domain":true},"elements":"img, video, picture, p, main, div, li, svg, section, header, span","lrc_threshold":1800,"preconnect_external_domain_elements":["link","script","iframe"],"preconnect_external_domain_exclusions":["static.cloudflareinsights.com","rel=\"profile\"","rel=\"preconnect\"","rel=\"dns-prefetch\"","rel=\"icon\""]}</script><script data-name="wpr-wpr-beacon" src='wp-content/plugins/wp-rocket/assets/js/wpr-beacon.min.js' async></script><script id="ist-ct-feat5-js">
+/* CHANGE #ct-feat5: dựng lại slider Ấn phẩm nổi bật sau khi theme dựng (theme cố định 3 thẻ) */
+(function () {
+  var el = document.querySelector('#an-pham-noi-bat .product-slide');
+  if (!el || !window.MutationObserver) return;
+  var done = false;
+  function redo() {
+    if (done || !el.classList.contains('slick-initialized') || !window.jQuery || !jQuery.fn.slick) return;
+    done = true;
+    obs.disconnect();
+    jQuery(el).slick('unslick').slick({
+      dots: false, arrows: true, infinite: false, speed: 300, slidesToShow: 5, slidesToScroll: 1,
+      responsive: [
+        { breakpoint: 1200, settings: { slidesToShow: 4, slidesToScroll: 1 } },
+        { breakpoint: 1024, settings: { slidesToShow: 3, slidesToScroll: 1, infinite: true, dots: true } },
+        { breakpoint: 600, settings: { slidesToShow: 2, slidesToScroll: 1 } }
+      ]
+    });
+  }
+  var obs = new MutationObserver(redo);
+  obs.observe(el, { attributes: true, attributeFilter: ['class'] });
+  redo();
+})();
+</script>
+</body>
 
 </html>
 <!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796699300 -->
