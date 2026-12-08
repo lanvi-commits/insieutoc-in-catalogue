@@ -2076,19 +2076,13 @@ table th, table td {
   #an-pham-noi-bat .product-slide .product-item .product-info .product-name{font-size:15px}
 }
 </style>
-<style id="ist-ct-feat-title-css">
-/* CHANGE #ct-feat-title: tiêu đề Ấn phẩm nổi bật là <p> (không heading), giữ kiểu h2 cũ; dịch lên 20px */
-#an-pham-noi-bat{padding-top:10px}
-#an-pham-noi-bat .ist-ct-feat-title{font-size:1.6em; line-height:1.3; font-weight:700; color:#000; margin:0 0 .5em}
-@media (max-width:768px){#an-pham-noi-bat .ist-ct-feat-title{margin-bottom:20px}}  /* như .an-pham-section .section-title của theme */
-@media (max-width:549px){#an-pham-noi-bat .ist-ct-feat-title{font-size:1.2em}}    /* như h2 của Flatsome */
-</style>
 <style id="ist-ct-trust-css">
 /* CHANGE #ct-zalo-text: nút Zalo nền trắng, viền xanh, chữ xanh đậm, không icon (ảnh mẫu user 08/12) */
 .ist-ct-hero .ist-ct-zalo{background:#FFFFFF; border-color:var(--brand-primary); color:var(--brand-primary-dark)}
 .ist-ct-hero .ist-ct-zalo:hover, .ist-ct-hero .ist-ct-zalo:focus-visible{background:#F2F8FF; color:var(--brand-primary-dark)}
-/* CHANGE #ct-trust: 4 badge 2 cột dưới nút CTA */
-.ist-ct-trust{--brand-ok:#1A9E5C; --brand-muted:#5B6470; list-style:none; display:grid; grid-template-columns:repeat(2, max-content); gap:12px 32px; margin:22px 0 0; padding:0}
+/* CHANGE #ct-trust: 4 badge 2 cột, nằm giữa mô tả và 2 nút CTA (user 08/12) */
+.ist-ct-hero .ist-ct-lead{margin-bottom:20px}
+.ist-ct-trust{--brand-ok:#1A9E5C; --brand-muted:#5B6470; list-style:none; display:grid; grid-template-columns:repeat(2, max-content); gap:12px 32px; margin:0 0 24px; padding:0}
 .ist-ct-trust li{display:flex; align-items:center; gap:8px; margin:0; font-size:15px; font-weight:700; line-height:1.3; color:var(--brand-ink)}
 .ist-ct-trust .ist-ct-check{flex:none; width:22px; height:22px; color:var(--brand-ok)}
 .ist-ct-tip{position:relative; display:inline-flex; margin-left:-2px}
@@ -2099,7 +2093,7 @@ table th, table td {
 .ist-ct-tip [role=tooltip]{position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(calc(-50% + var(--tip-dx, 0px))); width:260px; max-width:calc(100vw - 16px); padding:10px 12px; border-radius:10px; background:var(--brand-ink); color:#FFFFFF; font-size:13px; font-weight:400; line-height:1.5; text-align:left; opacity:0; visibility:hidden; pointer-events:none; z-index:20; transition:opacity .15s ease-out}
 .ist-ct-tip:hover [role=tooltip], .ist-ct-tip button:focus-visible + [role=tooltip], .ist-ct-tip.is-open [role=tooltip]{opacity:1; visibility:visible}
 @media (max-width:1023px){
-  .ist-ct-trust{grid-template-columns:1fr; gap:10px; margin-top:18px}
+  .ist-ct-trust{grid-template-columns:1fr; gap:10px; margin-bottom:20px}
   .ist-ct-trust li{font-size:14px}
 }
 @media (max-width:767px){
@@ -2108,7 +2102,8 @@ table th, table td {
   .ist-ct-hero .ist-ct-btn{width:100%}
   .ist-ct-hero .ist-ct-zalo{flex:none; padding:0 22px}
   /* 1 cột: 2 cột ở 390px làm "Giá từ 14.150đ/cuốn" gãy dòng */
-  .ist-ct-trust{order:3; grid-template-columns:1fr; gap:8px}
+  .ist-ct-trust{order:2; grid-template-columns:1fr; gap:8px; margin-bottom:18px}
+  .ist-ct-hero .ist-ct-acts{order:3}
 }
 </style>
 <style id="ist-ct-bgart-css">
@@ -2345,16 +2340,16 @@ sales.insieutoc@gmail.com
       <p class="ist-ct-rating"><span class="ist-g"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="ist-g-label">Đánh giá Google</span></span><span class="ist-score"><span>Điểm <strong>5,0/5</strong> (<a href="https://maps.app.goo.gl/TiiY1ZoHibLPGK7Q7" target="_blank" rel="nofollow noopener" aria-label="364 lượt đánh giá trên Google Maps (mở tab mới)">364 lượt đánh giá</a>)</span><span class="ist-stars" aria-hidden="true">★★★★★</span></span></p>
       <h1 id="ist-ct-h1" class="main-title">In Catalogue giá rẻ số lượng ít TPHCM | Xưởng in Catalogue chuyên nghiệp TPHCM</h1>
       <p class="ist-ct-lead">In Siêu Tốc chuyên nhận in catalogue đáp ứng mọi nhu cầu từ số lượng ít (1 cuốn) đến số lượng lớn chạy máy Offset. Chúng tôi đảm bảo sản phẩm in ấn sắc nét, đúng tiến độ với chi phí tối ưu, mang đến cho bạn giải pháp in catalogue chuyên nghiệp và linh hoạt!</p>
-      <div class="ist-ct-acts">
-        <a class="ist-ct-btn ist-ct-quote" href="tel:0903796829"><i class="icon-phone" aria-hidden="true"></i>Báo giá: 0903 79 68 29</a>
-        <a class="ist-ct-btn ist-ct-zalo" href="https://zalo.me/0903796829" target="_blank" rel="noopener">Chat Zalo nhận báo giá</a><!-- CHANGE #ct-zalo-text: theo ảnh mẫu user 08/12 -->
-      </div>
       <ul class="ist-ct-trust"><!-- CHANGE #ct-trust: 4 trust badge + tooltip, câu lấy từ thân trang (user 08/12) -->
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>In từ 1 cuốn</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-1" aria-label="Chi tiết: In từ 1 cuốn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-1">In Siêu Tốc nhận in số lượng ít, kể cả 1 cuốn bằng công nghệ in kỹ thuật số.</span></span></li>
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lấy nhanh trong ngày</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-2" aria-label="Chi tiết: Lấy nhanh trong ngày"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-2">In kỹ thuật số có thể lấy ngay trong ngày tại TP.HCM. Sản xuất tiêu chuẩn tại xưởng khoảng 2–4 ngày làm việc; cần gấp, kỹ thuật viên sẽ kiểm tra lịch máy và xác nhận thời gian trả hàng.</span></span></li>
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Giá từ 14.150đ/cuốn</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-3" aria-label="Chi tiết: Giá từ 14.150đ/cuốn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-3">Catalogue A4 từ 14.150đ đến 70.700đ/cuốn khi in 200 cuốn, tuỳ số trang, giấy, công nghệ in và gia công.</span></span></li>
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Đổi khi có lỗi in</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-4" aria-label="Chi tiết: Đổi khi có lỗi in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-4">In Siêu Tốc bảo hành thành phẩm và hỗ trợ đổi khi có lỗi in.</span></span></li>
       </ul>
+      <div class="ist-ct-acts">
+        <a class="ist-ct-btn ist-ct-quote" href="tel:0903796829"><i class="icon-phone" aria-hidden="true"></i>Báo giá: 0903 79 68 29</a>
+        <a class="ist-ct-btn ist-ct-zalo" href="https://zalo.me/0903796829" target="_blank" rel="noopener">Chat Zalo nhận báo giá</a><!-- CHANGE #ct-zalo-text: theo ảnh mẫu user 08/12 -->
+      </div>
     </div>
     <figure class="ist-ct-media"><img src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg" width="800" height="600" alt="Catalogue nội thất bìa đen vàng với trang ruột xếp lưới ảnh sản phẩm giường" fetchpriority="high" decoding="async"></figure>
   </div>
@@ -2364,11 +2359,11 @@ sales.insieutoc@gmail.com
     <div data-rocket-location-hash="8cde3c6842ca9f8054e2a47e52fe9c57" id="an-pham-noi-bat" class="an-pham-section">
         <div class="row row-small">
             <div class="col medium-12 small-12">
-                <p class="section-title section-title-center ist-ct-feat-title">
+                <h2 class="section-title section-title-center">
                     <b></b>
                     <span class="section-title-main">Ấn phẩm nổi bật</span>
                     <b></b>
-                </p>
+                </h2>
             </div>
             <div class="col medium-12 small-12">
                 <div class="product-slide">
