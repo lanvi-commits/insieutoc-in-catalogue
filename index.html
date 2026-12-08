@@ -2555,6 +2555,30 @@ section.ist-vs-blk.ist-vs-alt{background:var(--brand-panel); border-top-color:tr
   .ist-vs ul.ist-vs-checks > li:last-child{grid-column:auto}
 }
 </style>
+<style id="ist-ct-price-fit-css">
+/* CHANGE #ct-price-fit: cả mục bảng báo giá gọn trong 1 màn hình desktop (user 08/12) */
+@media (min-width:1024px){
+  .ist-ct-pb section.ist-ct-sec > h2{margin-bottom:8px}
+  .ist-ct-pb section.ist-ct-sec > p{margin-bottom:8px}
+  .ist-ct-pb .ist-ct-pb-grid{margin:10px 0 8px}
+  .ist-ct-pb-tables .ist-ct-acc{margin-bottom:8px}
+  .ist-ct-pb-tables .ist-ct-acc > summary{padding:10px 18px}
+  .ist-ct-pb-tables .ist-ct-acc-body{padding:10px 14px 0}
+  .ist-ct-pb-tables .ist-ct-acc-body > p{margin-bottom:8px; font-size:14px; line-height:1.5}
+  .ist-ct-pb .ist-ct-tscroll{max-height:clamp(200px, calc(100vh - 455px), 380px); margin-bottom:10px}
+  .ist-ct-pb-side .ist-ct-calc{padding:14px 18px 16px}
+  .ist-ct-pb-side .ist-ct-calc-h{margin-bottom:8px}
+  .ist-ct-pb-side .ist-ct-calc-f{gap:10px 12px}
+  .ist-ct-pb-side .ist-ct-calc-f label{gap:4px}
+  .ist-ct-pb-side .ist-ct-calc-f select{height:40px}
+  .ist-ct-pb-side .ist-ct-calc-out{margin:10px 0 4px}
+  .ist-ct-pb-side .ist-ct-calc-note{margin-bottom:10px; font-size:12px; line-height:1.45}
+  .ist-ct-pb-side .ist-ct-calc-btn{min-height:44px}
+}
+@media (min-width:1024px) and (max-width:1199px){  /* cột hẹp → đoạn dẫn nhiều dòng hơn, phần cố định ≈ 460 */
+  .ist-ct-pb .ist-ct-tscroll{max-height:clamp(200px, calc(100vh - 530px), 380px)}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
