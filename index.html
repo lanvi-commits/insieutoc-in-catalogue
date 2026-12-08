@@ -2581,7 +2581,7 @@ sales.insieutoc@gmail.com
 <p>Dưới đây là bảng giá in catalogue giá rẻ cho bạn tham khảo (Lưu ý: Giá có thể thay đổi tùy theo thời điểm và yêu cầu cụ thể của quý khách):</p>
 <div class="ist-ct-pb-grid"><!-- CHANGE #ct-price-2col: trái bảng giá, phải tính giá như /in-decal/ (user 08/12) -->
 <div class="ist-ct-pb-tables">
-<details class="ist-ct-acc" open><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A4 dọc</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+<details class="ist-ct-acc" name="ist-ct-price-acc" open><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A4 dọc</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
 <div class="ist-ct-acc-body"><p>Tại In Siêu Tốc, giá in catalogue kích thước A4 dọc (21×29.7cm) hoặc A4 thành phẩm (thường là 20.5 x 29.5cm sau khi xén) dao động từ 14.150đ/ cuốn – 70.700đ/cuốn khi mua 200 cuốn catalog:</p>
 <div class="ist-ct-tscroll" tabindex="0" role="region" aria-label="Bảng giá, cuộn để xem thêm"><table class="ist-ct-price">
 <caption class="ist-ct-cap"><p>BẢNG GIÁ IN ẤN CATALOGUE A4 DỌC (21 x 29.7 cm)</p><p>In Kỹ Thuật Số</p><p>Bìa Couche 300gsm/250gsm cán mờ, Ruột Couche 150gsm, Đồng quyển ghim long – Đơn vị tính: đ/cuốn</p></caption>
@@ -2744,7 +2744,7 @@ sales.insieutoc@gmail.com
 </tr>
 </tbody>
 </table></div></div></details>
-<details class="ist-ct-acc"><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A5</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+<details class="ist-ct-acc" name="ist-ct-price-acc"><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A5</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
 <div class="ist-ct-acc-body"><p>Tại công ty in ấn catalogue In Siêu Tốc, dịch vụ in catalogue khổ A5 (14.8×21 cm) có giá từ 19.940đ/cuốn – 28.560đ/cuốn khi in 500 cuốn (tùy số trang). Bảng dưới ghi tổng tiền cả đơn:</p>
 <div class="ist-ct-tscroll" tabindex="0" role="region" aria-label="Bảng giá, cuộn để xem thêm"><table class="ist-ct-price">
 <caption class="ist-ct-cap"><p>BÁO GIÁ IN CATALOGUE KHỔ A5 DỌC (14.5 x 20.5 cm )</p><p>Đóng quyển ghim lồng. Bìa Couche 250gsm cán mờ. Ruột Couche 150gsm (Đơn vị: tổng tiền cả đơn, đồng)</p></caption>
@@ -4228,6 +4228,15 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     oU.textContent=(d.unit==='per'||unit%1===0?'':'≈ ')+vnd(unit)+'/cuốn'; oT.textContent=vnd(total); }
   sz.addEventListener('change',build); pg.addEventListener('change',calc); qt.addEventListener('change',calc);
   build();
+})();
+</script>
+<script id="ist-ct-acc-one-js">
+/* CHANGE #ct-acc-one: mở bảng này thì bảng kia thu lại (dự phòng cho trình duyệt chưa hỗ trợ <details name>) */
+(function(){
+  var acc=[].slice.call(document.querySelectorAll('details.ist-ct-acc[name="ist-ct-price-acc"]'));
+  acc.forEach(function(d){ d.addEventListener('toggle',function(){
+    if(d.open) acc.forEach(function(o){ if(o!==d && o.open) o.open=false; });
+  }); });
 })();
 </script>
 </body>
