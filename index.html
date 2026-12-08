@@ -2941,6 +2941,14 @@ section[aria-labelledby="quy-cach-in-catalogue"] .ist-vs-vs-fig img{display:bloc
 /* CHANGE #ct-h2-upper: H2 in hoa toàn trang (user 08/12) */
 html body h2, html body h2 strong, html body h2 span, html body h2 a{text-transform:uppercase!important}
 </style>
+<style id="ist-img-zoom-css">
+/* CHANGE #ct-img-zoom: ảnh phóng nhẹ khi rê chuột như trang chủ (user 08/12) */
+.ist-ct-media, .ist-vs figure.wp-caption, .ist-vs .ist-vs-vs-fig, .ist-vs .ist-vs-wc-media, .an-pham-section .image-box{overflow:hidden}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .ist-ct-media img, .ist-vs figure.wp-caption img, .ist-vs .ist-vs-vs-fig img, .ist-vs .ist-vs-wc-media img, .an-pham-section .image-box img{transition:transform .5s ease-out, opacity .35s ease-out}
+  .ist-ct-media:hover img, .ist-vs figure.wp-caption:hover img, .ist-vs .ist-vs-vs-fig:hover img, .ist-vs .ist-vs-wc-media:hover img, .an-pham-section .product-item:hover .image-box img{transform:scale(1.04)}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
