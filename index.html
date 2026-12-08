@@ -2118,6 +2118,36 @@ table th, table td {
   .ist-ct-bgart img.ist-ct-bgart-r{left:auto; right:0; -webkit-mask-image:radial-gradient(ellipse 100% 75% at 100% 50%, black 35%, transparent 100%); mask-image:radial-gradient(ellipse 100% 75% at 100% 50%, black 35%, transparent 100%)}
 }
 </style>
+<style id="ist-ct-feat-title-css">
+/* CHANGE #ct-feat-title: tiêu đề Ấn phẩm nổi bật là <p> (không heading), giữ kiểu h2 cũ; dịch lên 20px */
+#an-pham-noi-bat{padding-top:10px}
+#an-pham-noi-bat .ist-ct-feat-title{font-size:1.6em; line-height:1.3; font-weight:700; color:#000; margin:0 0 .5em}
+@media (max-width:768px){#an-pham-noi-bat .ist-ct-feat-title{margin-bottom:20px}}  /* như .an-pham-section .section-title của theme */
+@media (max-width:549px){#an-pham-noi-bat .ist-ct-feat-title{font-size:1.2em}}    /* như h2 của Flatsome */
+</style>
+<style id="ist-ct-review-css">
+/* CHANGE #ct-review: sửa theo review 08/12 — thẻ mới giữ đúng kiểu cũ (số đo computed 1366/390) */
+/* P0-1: slider khi JS theme còn bị WP Rocket hoãn — xếp 1 hàng như sau khi slick dựng (thẻ cách 10px mỗi bên) */
+.an-pham-section .product-slide:not(.slick-initialized){display:flex; overflow:hidden}
+.an-pham-section .product-slide:not(.slick-initialized)>.product-item{flex:0 0 calc(100%/3 - 20px); min-width:0; margin:0 10px}
+#an-pham-noi-bat .product-slide:not(.slick-initialized){padding:6px 0 16px}
+@media (min-width:1024px){#an-pham-noi-bat .product-slide:not(.slick-initialized)>.product-item{flex-basis:calc(25% - 20px)}}
+@media (min-width:1200px){#an-pham-noi-bat .product-slide:not(.slick-initialized)>.product-item{flex-basis:calc(20% - 20px)}}
+@media (max-width:599px){.an-pham-section .product-slide:not(.slick-initialized)>.product-item{flex-basis:calc(50% - 20px)}}
+/* P1-2: bảng giá — caption + th trông như ô cũ */
+table.ist-ct-price caption{caption-side:top; text-align:left; border:1px solid #ddd; border-bottom:0; padding:8px 7.2px; font-size:14.4px; line-height:18.72px; color:#666}
+table.ist-ct-price caption p{margin:7.2px 0}
+table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:normal; font-size:14.4px; line-height:18.72px; color:#666; text-align:left; vertical-align:middle; padding:8px 8px 8px 7.2px; border-bottom:1px solid #ddd}
+/* P1-3: quy trình <ol> giữ chấm tròn như danh sách cũ */
+.why-scroll ol.ist-ct-steps{padding-inline-start:1em; margin-left:0; list-style:disc}
+/* P1-1: section/article mới không thêm khoảng */
+.ist-ct-article,.ist-ct-sec,.ist-ct-type{display:block; margin:0; padding:0}
+/* P1-8: review — figure/figcaption/blockquote trông như h3 + đoạn cũ */
+.ist-rv{margin:0}
+.ist-rv-name{font-size:20px; font-weight:700; line-height:22.4px; margin:0 0 10px; color:#000; text-transform:capitalize; text-align:center; font-style:normal}
+.ist-rv-quote{border:0; margin:0; padding:0; font-size:inherit; font-style:inherit; color:inherit}
+@media (max-width:549px){.ist-rv-name{font-size:16px; margin-bottom:8px}}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2142,7 +2172,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     
 <!-- Header logo -->
 <a href="https://insieutoc.vn/" title="In siêu tốc VN" rel="home">
-		<img width="850" height="369" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20850%20369'%3E%3C/svg%3E" class="header_logo header-logo" alt="In siêu tốc VN" data-lazy-src="wp-content/uploads/2024/12/Logo.gif"/><noscript><img width="850" height="369" src="wp-content/uploads/2024/12/Logo.gif" class="header_logo header-logo" alt="In siêu tốc VN"/></noscript><img  width="850" height="369" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20850%20369'%3E%3C/svg%3E" class="header-logo-dark" alt="In siêu tốc VN" data-lazy-src="wp-content/uploads/2024/12/Logo.gif"/><noscript><img  width="850" height="369" src="wp-content/uploads/2024/12/Logo.gif" class="header-logo-dark" alt="In siêu tốc VN"/></noscript></a>
+		<img loading="lazy" width="850" height="369" class="header_logo header-logo" alt="In siêu tốc VN" src="wp-content/uploads/2024/12/Logo.gif"/><img loading="lazy"  width="850" height="369" class="header-logo-dark" alt="In siêu tốc VN" src="wp-content/uploads/2024/12/Logo.gif"/></a>
 <p class="logo-tagline"></p>  </div>
   <!-- Right Elements -->
   <div class="flex-col flex-grow flex-right">
@@ -2166,7 +2196,7 @@ sales.insieutoc@gmail.com
 </a>
 </div></li><li class="html custom html_topbar_right"><div>
 <a href="tel:0903.79.68.29">
-<img width="31" height="31" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2031%2031'%3E%3C/svg%3E" alt="" data-lazy-src="wp-content/uploads/2021/11/phone-icon.png"><noscript><img width="31" height="31" src="wp-content/uploads/2021/11/phone-icon.png" alt=""></noscript>
+<img loading="lazy" width="31" height="31" alt="" src="wp-content/uploads/2021/11/phone-icon.png">
 0903.79.68.29
 </a>
 </div></li><li class="html header-social-icons ml-0">
@@ -2193,7 +2223,7 @@ sales.insieutoc@gmail.com
             
 <!-- Header logo -->
 <a href="https://insieutoc.vn/" title="In siêu tốc VN" rel="home">
-		<img width="850" height="369" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20850%20369'%3E%3C/svg%3E" class="header_logo header-logo" alt="In siêu tốc VN" data-lazy-src="wp-content/uploads/2024/12/Logo.gif"/><noscript><img width="850" height="369" src="wp-content/uploads/2024/12/Logo.gif" class="header_logo header-logo" alt="In siêu tốc VN"/></noscript><img  width="850" height="369" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20850%20369'%3E%3C/svg%3E" class="header-logo-dark" alt="In siêu tốc VN" data-lazy-src="wp-content/uploads/2024/12/Logo.gif"/><noscript><img  width="850" height="369" src="wp-content/uploads/2024/12/Logo.gif" class="header-logo-dark" alt="In siêu tốc VN"/></noscript></a>
+		<img loading="lazy" width="850" height="369" class="header_logo header-logo" alt="In siêu tốc VN" src="wp-content/uploads/2024/12/Logo.gif"/><img loading="lazy"  width="850" height="369" class="header-logo-dark" alt="In siêu tốc VN" src="wp-content/uploads/2024/12/Logo.gif"/></a>
 <p class="logo-tagline"></p>          </div>
 
           <!-- Mobile Left Elements -->
@@ -2356,14 +2386,14 @@ sales.insieutoc@gmail.com
 </section>
 	
 
-    <div data-rocket-location-hash="8cde3c6842ca9f8054e2a47e52fe9c57" id="an-pham-noi-bat" class="an-pham-section">
+    <nav data-rocket-location-hash="8cde3c6842ca9f8054e2a47e52fe9c57" id="an-pham-noi-bat" class="an-pham-section" aria-labelledby="an-pham-noi-bat-title">
         <div class="row row-small">
             <div class="col medium-12 small-12">
-                <h2 class="section-title section-title-center">
+                <p id="an-pham-noi-bat-title" class="section-title section-title-center ist-ct-feat-title">
                     <b></b>
                     <span class="section-title-main">Ấn phẩm nổi bật</span>
                     <b></b>
-                </h2>
+                </p>
             </div>
             <div class="col medium-12 small-12">
                 <div class="product-slide">
@@ -2371,7 +2401,7 @@ sales.insieutoc@gmail.com
                                     <a href="https://insieutoc.vn/catalogue-spa/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="mẫu catalogue spa độc đáo" decoding="async" fetchpriority="high" data-lazy-srcset="wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao.jpg 800w, wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao-768x576.jpg 768w, wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="mẫu catalogue spa độc đáo" decoding="async" fetchpriority="high" srcset="wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao.jpg 800w, wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao-768x576.jpg 768w, wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="mẫu catalogue spa độc đáo" decoding="async" fetchpriority="high" srcset="wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao.jpg 800w, wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao-768x576.jpg 768w, wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2021/04/mau-catalogue-spa-doc-dao.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">Catalogue Spa</p>
@@ -2385,7 +2415,7 @@ sales.insieutoc@gmail.com
                                     <a href="https://insieutoc.vn/catalogue-thoi-trang/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Mẫu catalogue thời trang mở trang ruột với ảnh người mẫu áo khoác xanh" decoding="async" data-lazy-srcset="wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1.jpg 800w, wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1-768x576.jpg 768w, wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Mẫu catalogue thời trang mở trang ruột với ảnh người mẫu áo khoác xanh" decoding="async" srcset="wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1.jpg 800w, wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1-768x576.jpg 768w, wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Mẫu catalogue thời trang mở trang ruột với ảnh người mẫu áo khoác xanh" decoding="async" srcset="wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1.jpg 800w, wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1-768x576.jpg 768w, wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2021/04/mau-catalogue-thoi-trang-doc-dao-1.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">Catalogue thời trang</p>
@@ -2399,7 +2429,7 @@ sales.insieutoc@gmail.com
                                     <a href="https://insieutoc.vn/catalogue-noi-that/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="catalogue nội thất" decoding="async" data-lazy-srcset="wp-content/uploads/2021/04/catalogue-noi-that-1.jpg 800w, wp-content/uploads/2021/04/catalogue-noi-that-1-768x576.jpg 768w, wp-content/uploads/2021/04/catalogue-noi-that-1-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2021/04/catalogue-noi-that-1.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2021/04/catalogue-noi-that-1.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="catalogue nội thất" decoding="async" srcset="wp-content/uploads/2021/04/catalogue-noi-that-1.jpg 800w, wp-content/uploads/2021/04/catalogue-noi-that-1-768x576.jpg 768w, wp-content/uploads/2021/04/catalogue-noi-that-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="catalogue nội thất" decoding="async" srcset="wp-content/uploads/2021/04/catalogue-noi-that-1.jpg 800w, wp-content/uploads/2021/04/catalogue-noi-that-1-768x576.jpg 768w, wp-content/uploads/2021/04/catalogue-noi-that-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2021/04/catalogue-noi-that-1.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">Catalogue nội thất</p>
@@ -2413,7 +2443,7 @@ sales.insieutoc@gmail.com
                                     <a href="https://insieutoc.vn/in-catalogue-a5/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="ist-ct-crop-a5 attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" decoding="async" data-lazy-srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" /><noscript><img width="800" height="600" src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" class="ist-ct-crop-a5 attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" decoding="async" srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="ist-ct-crop-a5 attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Catalogue du lịch mở trang với ảnh phong cảnh và biển" decoding="async" srcset="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp 800w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-768x576.webp 768w, wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia-510x383.webp 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/in-catalogue-kho-a5-anh-bia.webp" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Catalogue A5</p>
@@ -2427,7 +2457,7 @@ sales.insieutoc@gmail.com
                                     <a href="https://insieutoc.vn/in-catalogue-bia-cung/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="cơ sở in catalogue bìa cứng" decoding="async" data-lazy-srcset="wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1.jpg 800w, wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1-768x576.jpg 768w, wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="cơ sở in catalogue bìa cứng" decoding="async" srcset="wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1.jpg 800w, wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1-768x576.jpg 768w, wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="cơ sở in catalogue bìa cứng" decoding="async" srcset="wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1.jpg 800w, wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1-768x576.jpg 768w, wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2023/08/co-so-in-catalogue-bia-cung-1.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Catalogue Bìa Cứng</p>
@@ -2441,7 +2471,7 @@ sales.insieutoc@gmail.com
                                     <a href="https://insieutoc.vn/in-catalogue-a4/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="ist-ct-crop-foot attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Catalogue khổ A4 bìa mềm mở trang ruột in bản đồ và ảnh sản phẩm" decoding="async" data-lazy-srcset="wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1.jpg 800w, wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1-768x576.jpg 768w, wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1.jpg" class="ist-ct-crop-foot attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Catalogue khổ A4 bìa mềm mở trang ruột in bản đồ và ảnh sản phẩm" decoding="async" srcset="wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1.jpg 800w, wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1-768x576.jpg 768w, wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="ist-ct-crop-foot attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Catalogue khổ A4 bìa mềm mở trang ruột in bản đồ và ảnh sản phẩm" decoding="async" srcset="wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1.jpg 800w, wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1-768x576.jpg 768w, wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2023/04/don-vi-in-catalogue-bia-cung-in-sieu-toc-1.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Catalogue A4</p>
@@ -2454,7 +2484,7 @@ sales.insieutoc@gmail.com
                                         </div>
             </div>
         </div>
-    </div>
+    </nav>
 
     <section data-rocket-location-hash="d31a946c9e5908a4dfd39e1b2a8c591e" class="service-main-content">
         <div class="row row-small">
@@ -2467,17 +2497,18 @@ sales.insieutoc@gmail.com
                 </div> -->
 
                 <div class="why-scroll">
+<article class="ist-ct-article">
                     <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói cho doanh nghiệp, bao gồm thiết kế file, in offset cho số lượng lớn hoặc in kỹ thuật số cho số lượng ít, gia công đóng cuốn và giao hàng tận nơi.</p>
 <p>In Siêu Tốc nhận in catalogue cho nhiều ngành hàng như thời trang, nội thất, spa&#8230; với đa dạng khổ in, chất liệu giấy và kiểu đóng cuốn. Giá in catalogue dao động từ 14.150đ/cuốn đến 70.700đ/cuốn, phụ thuộc vào số trang, số lượng, kích thước, loại giấy, công nghệ in và phương pháp gia công. Số lượng in càng lớn, đơn giá mỗi cuốn càng giảm. In Siêu Tốc cũng nhận in số lượng ít, kể cả 1 cuốn bằng công nghệ in kỹ thuật số, đồng thời hỗ trợ in lấy nhanh trong ngày tại TP.HCM giúp khách hàng tiết kiệm chi phí và chủ động thời gian nhận hàng.</p>
 <p>Với hơn 10 năm hoạt động, thành lập từ ngày 15/01/2015, In Siêu Tốc đã hoàn thành hơn 200.000 đơn hàng và phục vụ trên 50.000 khách hàng. Bài viết dưới đây sẽ giúp bạn tìm hiểu các loại catalogue, bảng giá, quy cách in, cách đặt đơn số lượng ít, dịch vụ in lấy nhanh và những mẫu catalogue thực tế do In Siêu Tốc thực hiện.</p>
-<figure id="attachment_34224" aria-describedby="caption-attachment-34224" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34224" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="In catalogue theo yêu cầu tại TP.HCM với bìa catalogue" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/Thumbnail.jpg 800w, wp-content/uploads/2026/11/Thumbnail-768x576.jpg 768w, wp-content/uploads/2026/11/Thumbnail-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/Thumbnail.jpg" /><noscript><img decoding="async" class="size-full wp-image-34224" src="wp-content/uploads/2026/11/Thumbnail.jpg" alt="In catalogue theo yêu cầu tại TP.HCM với bìa catalogue" width="800" height="600" srcset="wp-content/uploads/2026/11/Thumbnail.jpg 800w, wp-content/uploads/2026/11/Thumbnail-768x576.jpg 768w, wp-content/uploads/2026/11/Thumbnail-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34224" class="wp-caption-text">Catalogue bìa mềm in offset nhiều màu, thiết kế riêng theo từng thương hiệu.</figcaption></figure>
-<h2><strong>Catalogue là gì?</strong></h2>
+<figure id="attachment_34224" aria-describedby="caption-attachment-34224" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34224" alt="In catalogue theo yêu cầu tại TP.HCM với bìa catalogue" width="800" height="600" srcset="wp-content/uploads/2026/11/Thumbnail.jpg 800w, wp-content/uploads/2026/11/Thumbnail-768x576.jpg 768w, wp-content/uploads/2026/11/Thumbnail-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/Thumbnail.jpg" /><figcaption id="caption-attachment-34224" class="wp-caption-text">Catalogue bìa mềm in offset nhiều màu, thiết kế riêng theo từng thương hiệu.</figcaption></figure>
+<section class="ist-ct-sec" aria-labelledby="catalogue-la-gi"><h2 id="catalogue-la-gi"><strong>Catalogue là gì?</strong></h2>
 <p><strong>Catalogue là ấn phẩm nhiều trang được đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ và trình bày bằng hình ảnh, thông tin theo bố cục rõ ràng, giúp khách hàng dễ dàng tra cứu</strong>.</p>
 <p>Một cuốn catalogue thường gồm trang bìa riêng và phần ruột nhiều trang, được cố định bằng một kiểu gáy nhất định để người đọc lật xem nội dung thuận tiện. Catalogue tiêu chuẩn thường có số lượng trang tối thiểu từ 8 – 12 trang. Tùy mục đích sử dụng, catalogue có thể thiết kế theo khổ dọc hoặc khổ ngang, với các kích thước phổ biến như A4 và A5.</p>
 <p>Khác với tờ rơi hay brochure, catalogue tập trung vào việc liệt kê đầy đủ sản phẩm, dịch vụ để tra cứu chi tiết. Ấn phẩm chỉ khoảng 4–6 trang thường được xếp vào loại tờ gấp hoặc brochure.</p>
 <p>Để việc in ấn đạt hiệu quả cao nhất, trước tiên hãy nắm vững bản chất và vai trò của ấn phẩm này qua bài viết chi tiết <a href="https://insieutoc.vn/catalogue-la-gi/"><strong>Catalogue là gì</strong></a> của chúng tôi.</p>
-<figure id="attachment_34225" aria-describedby="caption-attachment-34225" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34225" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue nội thất bìa đen vàng với trang ruột xếp lưới ảnh sản phẩm giường" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg" /><noscript><img decoding="async" class="size-full wp-image-34225" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg" alt="Catalogue nội thất bìa đen vàng với trang ruột xếp lưới ảnh sản phẩm giường" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34225" class="wp-caption-text">Ruột xếp lưới ba cột cho phép khách so sánh nhiều mẫu cùng lúc.</figcaption></figure>
-<h2><strong>Vì sao doanh nghiệp cần in catalogue?</strong></h2>
+<figure id="attachment_34225" aria-describedby="caption-attachment-34225" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34225" alt="Catalogue nội thất bìa đen vàng với trang ruột xếp lưới ảnh sản phẩm giường" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg" /><figcaption id="caption-attachment-34225" class="wp-caption-text">Ruột xếp lưới ba cột cho phép khách so sánh nhiều mẫu cùng lúc.</figcaption></figure></section>
+<section class="ist-ct-sec" aria-labelledby="vi-sao-doanh-nghiep-can-in-catalogue"><h2 id="vi-sao-doanh-nghiep-can-in-catalogue"><strong>Vì sao doanh nghiệp cần in catalogue?</strong></h2>
 <p>In catalogue là giải pháp marketing in ấn giúp doanh nghiệp tăng độ nhận diện thương hiệu, cung cấp thông tin sản phẩm chi tiết và thúc đẩy quyết định mua hàng. Dưới đây là những lý do mà doanh nghiệp nên in catalogue:</p>
 <ul>
 <li><strong>Tăng nhận diện thương hiệu:</strong> Thiết kế đồng bộ và chuyên nghiệp giúp doanh nghiệp tạo ấn tượng mạnh mẽ, khẳng định vị thế và khắc sâu hình ảnh thương hiệu trong tâm trí khách hàng.</li>
@@ -2488,64 +2519,63 @@ sales.insieutoc@gmail.com
 <li><strong>Đáp ứng đa dạng nhu cầu:</strong> Phù hợp với mọi ngành nghề (bất động sản, nội thất, mỹ phẩm…) với đa dạng kích thước (A4, A5) và quy cách gia công, đáp ứng mọi mục đích sử dụng.</li>
 </ul>
 <p>Một cuốn catalogue chuyên nghiệp không chỉ đóng vai trò là tài liệu bán hàng trực quan giúp tiết kiệm thời gian tư vấn, mà còn có khả năng lưu giữ lâu dài, tiếp cận chính xác khách hàng mục tiêu tại các sự kiện, showroom hay hội chợ.</p>
-<figure id="attachment_34226" aria-describedby="caption-attachment-34226" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34226" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue nội thất và thiết bị vệ sinh cao cấp bày trên bàn tại hội chợ triển lãm" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau.jpg 800w, wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau-768x576.jpg 768w, wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau.jpg" /><noscript><img decoding="async" class="size-full wp-image-34226" src="wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau.jpg" alt="Catalogue nội thất và thiết bị vệ sinh cao cấp bày trên bàn tại hội chợ triển lãm" width="800" height="600" srcset="wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau.jpg 800w, wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau-768x576.jpg 768w, wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34226" class="wp-caption-text">Catalogue dày bìa cứng thường dùng ở hội chợ để khách xem đầy đủ danh mục sản phẩm.</figcaption></figure>
-<h2><strong>6 loại catalogue phổ biến tại In Siêu Tốc</strong></h2>
+<figure id="attachment_34226" aria-describedby="caption-attachment-34226" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34226" alt="Catalogue nội thất và thiết bị vệ sinh cao cấp bày trên bàn tại hội chợ triển lãm" width="800" height="600" srcset="wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau.jpg 800w, wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau-768x576.jpg 768w, wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/Nen-in-catalogue-nhu-the-nao-cho-dung-nhu-cau.jpg" /><figcaption id="caption-attachment-34226" class="wp-caption-text">Catalogue dày bìa cứng thường dùng ở hội chợ để khách xem đầy đủ danh mục sản phẩm.</figcaption></figure></section>
+<section class="ist-ct-sec" aria-labelledby="6-loai-catalogue-pho-bien-tai-in-sieu-toc"><h2 id="6-loai-catalogue-pho-bien-tai-in-sieu-toc"><strong>6 loại catalogue phổ biến tại In Siêu Tốc</strong></h2>
 <p>Tại In Siêu Tốc, catalogue được chia thành 6 loại chính dựa trên ngành sử dụng và quy cách thành phẩm. Phân loại theo ngành sử dụng: catalogue thời trang, nội thất, spa và một số lĩnh vực khác. Phân loại theo quy cách thành phẩm có catalogue bìa cứng, khổ A4 và A5. Cách phân loại này giúp khách hàng dễ lựa chọn mẫu catalogue phù hợp với ngành nghề, mục đích sử dụng và nhu cầu trưng bày.</p>
-<h3><strong>Catalogue thời trang</strong></h3>
+<article class="ist-ct-type"><h3><strong>Catalogue thời trang</strong></h3>
 <p><a href="https://insieutoc.vn/catalogue-thoi-trang/"><strong>Catalogue thời trang</strong></a> là ấn phẩm giới thiệu bộ sưu tập quần áo, giày dép và phụ kiện thông qua hình ảnh lookbook, chi tiết sản phẩm cùng thông tin về chất liệu, màu sắc, kích thước, mã sản phẩm và giá bán. Đây là lựa chọn phù hợp với thương hiệu thời trang, local brand, cửa hàng và nhà thiết kế.</p>
 <p>Khổ giấy A4 và A5 là hai lựa chọn phổ biến để in catalogue thời trang. Khổ A4 có diện tích trình bày rộng, phù hợp với catalogue cần thể hiện nhiều hình ảnh, chi tiết sản phẩm và thông tin về bộ sưu tập. Khổ A5 có kích thước nhỏ gọn, phù hợp với các bộ sưu tập hoặc ấn phẩm giới thiệu ngắn.</p>
 <p>Giấy Couche là loại giấy được sử dụng phổ biến trong việc in catalogue thời trang nhờ bề mặt láng mịn, khả năng bắt mực tốt, giúp hình ảnh thời trang sắc nét và màu sắc nổi bật. Với các thương hiệu muốn tạo ấn phẩm có cảm giác cao cấp, độc đáo hơn, giấy mỹ thuật là lựa chọn phù hợp nhờ sự đa dạng về bề mặt, màu sắc và hiệu ứng giấy, góp phần nâng tầm hình ảnh thương hiệu.</p>
 <p>Tại In Siêu Tốc, catalogue thời trang được thiết kế và in theo nhu cầu của từng thương hiệu, giúp hình ảnh sản phẩm thể hiện rõ nét, đồng bộ với nhận diện và thuận tiện sử dụng trong giới thiệu, tư vấn hoặc bán hàng.</p>
-<figure id="attachment_34227" aria-describedby="caption-attachment-34227" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34227" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Trang ruột lookbook thời trang với ảnh người mẫu xếp lệch trên nền kem" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1.jpg" /><noscript><img decoding="async" class="size-full wp-image-34227" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1.jpg" alt="Trang ruột lookbook thời trang với ảnh người mẫu xếp lệch trên nền kem" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34227" class="wp-caption-text">Lookbook bố trí ảnh lệch tầng, chữ nhỏ để mắt tập trung vào trang phục.</figcaption></figure>
-<h3><strong>Catalogue nội thất</strong></h3>
+<figure id="attachment_34227" aria-describedby="caption-attachment-34227" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34227" alt="Trang ruột lookbook thời trang với ảnh người mẫu xếp lệch trên nền kem" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-1.jpg" /><figcaption id="caption-attachment-34227" class="wp-caption-text">Lookbook bố trí ảnh lệch tầng, chữ nhỏ để mắt tập trung vào trang phục.</figcaption></figure></article>
+<article class="ist-ct-type"><h3><strong>Catalogue nội thất</strong></h3>
 <p><a href="https://insieutoc.vn/catalogue-noi-that/"><strong>Catalogue nội thất</strong></a> là ấn phẩm giới thiệu chi tiết các sản phẩm, bộ sưu tập, chất liệu hoặc dự án trang trí nhà cửa (như sofa, bàn ghế, giường ngủ, tủ kệ) dưới dạng tài liệu in hoặc bản kỹ thuật số. Nội dung thường kết hợp ảnh không gian, ảnh chi tiết, tên sản phẩm, vật liệu, màu sắc, kích thước, thông số kỹ thuật và mã mẫu. Ấn phẩm phù hợp với showroom, nhà sản xuất, đơn vị thiết kế hoặc thi công cần giúp khách hàng tra cứu và so sánh các phương án.</p>
 <p>Doanh nghiệp nội thất thường chuộng khổ A4 vì có đủ diện tích để trình bày hình ảnh sản phẩm, ảnh không gian và bảng thông số, đồng thời vẫn thuận tiện khi cầm xem tại showroom. Bìa giấy Bristol là lựa chọn phổ biến nhờ chất giấy đanh, dày dặn, phù hợp với catalogue có tần suất lật xem liên tục.</p>
 <p>Với catalogue nhiều trang, doanh nghiệp thường kết hợp giấy ruột có định lượng phù hợp để hình ảnh set theo từng chủ đề được thể hiện rõ ràng, đồng thời giữ độ chắc tay khi sử dụng. Riêng các dòng nội thất cao cấp có thể chọn bìa cứng để cuốn catalogue đứng dáng, chắc chắn và bền hơn khi trưng bày lâu dài tại phòng trưng bày.</p>
 <p>Tại In Siêu Tốc, catalogue nội thất được triển khai theo khổ, số trang và bố cục phù hợp với lượng hình ảnh, bảng thông số của từng doanh nghiệp, hỗ trợ thể hiện sản phẩm rõ ràng khi trưng bày tại showroom hoặc tư vấn cho đối tác.</p>
-<figure id="attachment_34228" aria-describedby="caption-attachment-34228" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34228" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue sản phẩm gốm sứ tông trung tính gồm bìa và sáu trang ruột" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2.jpg" /><noscript><img decoding="async" class="size-full wp-image-34228" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2.jpg" alt="Catalogue sản phẩm gốm sứ tông trung tính gồm bìa và sáu trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34228" class="wp-caption-text">Phối màu trung tính làm nổi bật hình dáng và chất liệu của từng sản phẩm.</figcaption></figure>
-<h3><strong>Catalogue spa</strong></h3>
+<figure id="attachment_34228" aria-describedby="caption-attachment-34228" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34228" alt="Catalogue sản phẩm gốm sứ tông trung tính gồm bìa và sáu trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-2.jpg" /><figcaption id="caption-attachment-34228" class="wp-caption-text">Phối màu trung tính làm nổi bật hình dáng và chất liệu của từng sản phẩm.</figcaption></figure></article>
+<article class="ist-ct-type"><h3><strong>Catalogue spa</strong></h3>
 <p><a href="https://insieutoc.vn/catalogue-spa/"><strong>Catalogue spa</strong></a> là ấn phẩm quảng cáo chuyên nghiệp dưới dạng quyển hoặc sách nhỏ nhiều trang, dùng để giới thiệu chi tiết về các dịch vụ, liệu trình chăm sóc sắc đẹp, sản phẩm và hình ảnh không gian của một cơ sở spa. Nội dung có thể gồm tên dịch vụ, quy trình thực hiện, thời lượng, đối tượng phù hợp, giá tham khảo cùng hình ảnh không gian hoặc kết quả minh họa. Ấn phẩm giúp khách hàng tìm hiểu trước và hỗ trợ nhân viên tư vấn thống nhất thông tin tại quầy.</p>
 <p>Về quy cách, khổ A5 được lựa chọn phổ biến nhờ kích thước nhỏ gọn, dễ cầm và thuận tiện đặt tại quầy lễ tân hoặc để khách hàng mang về. Các spa cao cấp có thể sử dụng giấy mỹ thuật để tạo cảm giác sang trọng, bề mặt êm ái khi cầm trên tay. Tông màu nhẹ kết hợp cán màng mờ cũng là lựa chọn phù hợp, giúp catalogue có vẻ ngoài tinh tế, tạo cảm giác thư giãn và hài hòa với không gian spa.</p>
 <p>Tại In Siêu Tốc, catalogue spa được thiết kế và in theo danh mục dịch vụ, màu sắc nhận diện và phong cách của từng thương hiệu, phù hợp để sử dụng tại khu vực lễ tân, phòng tư vấn hoặc trong các chương trình giới thiệu dịch vụ.</p>
-<figure id="attachment_34229" aria-describedby="caption-attachment-34229" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34229" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue thẩm mỹ viện bìa mềm trắng viền vàng được cầm trên hai tay" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3.jpg" /><noscript><img decoding="async" class="size-full wp-image-34229" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3.jpg" alt="Catalogue thẩm mỹ viện bìa mềm trắng viền vàng được cầm trên hai tay" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34229" class="wp-caption-text">Bìa trắng viền vàng tạo cảm giác sang trọng cho ngành làm đẹp.</figcaption></figure>
-<h3><strong>Catalogue bìa cứng</strong></h3>
+<figure id="attachment_34229" aria-describedby="caption-attachment-34229" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34229" alt="Catalogue thẩm mỹ viện bìa mềm trắng viền vàng được cầm trên hai tay" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-3.jpg" /><figcaption id="caption-attachment-34229" class="wp-caption-text">Bìa trắng viền vàng tạo cảm giác sang trọng cho ngành làm đẹp.</figcaption></figure></article>
+<article class="ist-ct-type"><h3><strong>Catalogue bìa cứng</strong></h3>
 <p><a href="https://insieutoc.vn/in-catalogue-bia-cung/"><strong>Catalogue bìa cứng</strong></a> (catalogue bìa bồi carton) là ấn phẩm giới thiệu sản phẩm cao cấp có phần bìa làm từ lớp carton lạnh dày 2mm &#8211; 3mm bồi giấy in bên ngoài, mang lại độ bền và sự sang trọng vượt trội. Bề mặt bìa tạo cảm giác chỉn chu, độ bền cao và phù hợp với ấn phẩm cần sử dụng hoặc lưu giữ trong thời gian dài. Loại catalogue này thường được chọn cho hồ sơ năng lực, bộ sưu tập cao cấp, tài liệu giới thiệu dự án hoặc sản phẩm có giá trị.</p>
 <p>Do bìa cứng cần thêm công đoạn bồi dán carton thủ công, nên quy trình gia công mất nhiều thời gian và có chi phí cao hơn so với catalogue bìa mềm. Vì vậy, loại catalogue này thường không phù hợp với các đơn hàng cần lấy gấp trong ngày. Thời gian sản xuất sẽ được tư vấn dựa trên số lượng, kích thước, chất liệu và yêu cầu hoàn thiện của từng đơn hàng.</p>
 <p>Tại In Siêu Tốc, catalogue bìa cứng được tư vấn theo kích thước, số trang, loại giấy ruột, kiểu đóng và yêu cầu hoàn thiện của từng đơn hàng, giúp thành phẩm phù hợp với mục đích trưng bày, giới thiệu hoặc làm tài liệu gửi đối tác.</p>
-<figure id="attachment_34230" aria-describedby="caption-attachment-34230" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34230" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue doanh nghiệp bìa cứng phối đỏ xám với họa tiết lục giác" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4.jpg" /><noscript><img decoding="async" class="size-full wp-image-34230" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4.jpg" alt="Catalogue doanh nghiệp bìa cứng phối đỏ xám với họa tiết lục giác" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34230" class="wp-caption-text">Bìa cứng giữ form tốt, hợp với catalogue năng lực công ty hay hồ sơ giới thiệu.</figcaption></figure>
-<h3><strong>Catalogue khổ A4</strong></h3>
+<figure id="attachment_34230" aria-describedby="caption-attachment-34230" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34230" alt="Catalogue doanh nghiệp bìa cứng phối đỏ xám với họa tiết lục giác" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-4.jpg" /><figcaption id="caption-attachment-34230" class="wp-caption-text">Bìa cứng giữ form tốt, hợp với catalogue năng lực công ty hay hồ sơ giới thiệu.</figcaption></figure></article>
+<article class="ist-ct-type"><h3><strong>Catalogue khổ A4</strong></h3>
 <p><a href="https://insieutoc.vn/in-catalogue-a4/"><strong>Catalogue khổ A4</strong></a> (210 × 297 mm) là kích thước tiêu chuẩn được đặt in nhiều nhất hiện nay, có thể trình bày theo chiều dọc hoặc ngang. Diện tích trang lớn tạo nhiều không gian cho hình ảnh, bảng biểu, thông số kỹ thuật và nội dung mô tả chi tiết. Khổ A4 phù hợp với danh mục nhiều sản phẩm, hồ sơ giới thiệu doanh nghiệp, tài liệu nội thất hoặc các ấn phẩm cần trình bày lượng thông tin lớn.</p>
 <p>Tại In Siêu Tốc, catalogue A4 được nhận in từ số lượng ít đến số lượng lớn với quy cách bìa, ruột, số trang và công nghệ in được lựa chọn theo file thiết kế, mục đích sử dụng và ngân sách của khách hàng.</p>
-<figure id="attachment_34231" aria-describedby="caption-attachment-34231" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34231" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Ba cuốn catalogue dự án EB-5 ANASU bìa mềm in ảnh phối cảnh khu nông thôn" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5.jpg" /><noscript><img decoding="async" class="size-full wp-image-34231" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5.jpg" alt="Ba cuốn catalogue dự án EB-5 ANASU bìa mềm in ảnh phối cảnh khu nông thôn" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34231" class="wp-caption-text">Catalogue dự án dùng ảnh phối cảnh toàn cảnh để khách hình dung quy mô và không gian.</figcaption></figure>
-<h3><strong>Catalogue khổ A5</strong></h3>
+<figure id="attachment_34231" aria-describedby="caption-attachment-34231" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34231" alt="Ba cuốn catalogue dự án EB-5 ANASU bìa mềm in ảnh phối cảnh khu nông thôn" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-5.jpg" /><figcaption id="caption-attachment-34231" class="wp-caption-text">Catalogue dự án dùng ảnh phối cảnh toàn cảnh để khách hình dung quy mô và không gian.</figcaption></figure></article>
+<article class="ist-ct-type"><h3><strong>Catalogue khổ A5</strong></h3>
 <p><a href="https://insieutoc.vn/in-catalogue-a5/"><strong>Catalogue khổ A5</strong></a> (148 × 210 mm) có kích thước bằng một nửa khổ A4, thuận tiện bỏ túi mang theo khi di chuyển. Nội dung thường được chọn lọc, ưu tiên hình ảnh chính, thông tin ngắn gọn và bố cục rõ ràng để bảo đảm khả năng đọc trên diện tích trang nhỏ. Khổ A5 phù hợp để phát tại sự kiện, đặt tại quầy, gửi kèm sản phẩm hoặc dùng khi nhân viên gặp gỡ khách hàng.</p>
 <p>Tại In Siêu Tốc, catalogue A5 được thiết kế và in theo số trang, chất liệu giấy, kiểu đóng cùng số lượng thực tế, giúp doanh nghiệp có ấn phẩm gọn nhẹ để giới thiệu sản phẩm, dịch vụ và hỗ trợ bán hàng.</p>
-<figure id="attachment_34232" aria-describedby="caption-attachment-34232" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34232" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Trang ruột catalogue khổ ngang giới thiệu đội ngũ với bốn ảnh chân dung và hai cột thông tin" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg" /><noscript><img decoding="async" class="size-full wp-image-34232" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg" alt="Trang ruột catalogue khổ ngang giới thiệu đội ngũ với bốn ảnh chân dung và hai cột thông tin" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34232" class="wp-caption-text">Trang giới thiệu nhân sự giúp catalogue doanh nghiệp tạo thêm sự tin cậy với khách hàng.</figcaption></figure>
-<h2><strong>Bảng báo giá in catalogue mới nhất</strong></h2>
+<figure id="attachment_34232" aria-describedby="caption-attachment-34232" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34232" alt="Trang ruột catalogue khổ ngang giới thiệu đội ngũ với bốn ảnh chân dung và hai cột thông tin" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg" /><figcaption id="caption-attachment-34232" class="wp-caption-text">Trang giới thiệu nhân sự giúp catalogue doanh nghiệp tạo thêm sự tin cậy với khách hàng.</figcaption></figure></article>
+</section>
+<section class="ist-ct-sec" aria-labelledby="bang-bao-gia-in-catalogue-moi-nhat"><h2 id="bang-bao-gia-in-catalogue-moi-nhat"><strong>Bảng báo giá in catalogue mới nhất</strong></h2>
 <p>Giá in catalogue phụ thuộc vào nhiều yếu tố như: số lượng đặt in, kích thước (A4, A5), số trang, loại giấy và kỹ thuật gia công. Tại In Siêu Tốc, chúng tôi cam kết mức giá cạnh tranh nhất thị trường nhờ quy trình sản xuất trực tiếp không qua trung gian.</p>
 <p>Dưới đây là bảng giá in catalogue giá rẻ cho bạn tham khảo (Lưu ý: Giá có thể thay đổi tùy theo thời điểm và yêu cầu cụ thể của quý khách):</p>
 <h3><strong>Bảng giá in catalogue khổ A4 dọc</strong></h3>
 <p>Tại In Siêu Tốc, giá in catalogue kích thước A4 dọc (21×29.7cm) hoặc A4 thành phẩm (thường là 20.5 x 29.5cm sau khi xén) dao động từ 14.150đ/ cuốn – 70.700đ/cuốn khi mua 200 cuốn catalog:</p>
-<table>
+<table class="ist-ct-price">
+<caption class="ist-ct-cap"><p>BẢNG GIÁ IN ẤN CATALOGUE A4 DỌC (21 x 29.7 cm)</p><p>In Kỹ Thuật Số</p><p>Bìa Couche 300gsm/250gsm cán mờ, Ruột Couche 150gsm, Đồng quyển ghim long – Đơn vị tính: đ/cuốn</p></caption>
+<thead>
+<tr>
+<th scope="col"><span style="font-weight: 400;">Số Trang</span></th>
+<th scope="col"><span style="font-weight: 400;">1 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">2-4 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">5 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">10 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">20 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">50 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">100 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">200 CUỐN</span></th>
+</tr>
+</thead>
 <tbody>
 <tr>
-<td colspan="9"><span style="font-weight: 400;">BẢNG GIÁ IN ẤN CATALOGUE A4 DỌC (21 x 29.7 cm)</span></p>
-<p><span style="font-weight: 400;">In Kỹ Thuật Số</span></p>
-<p><span style="font-weight: 400;">Bìa Couche 300gsm/250gsm cán mờ, Ruột Couche 150gsm, Đồng quyển ghim long – Đơn vị tính: đ/cuốn</span></td>
-</tr>
-<tr>
-<td><span style="font-weight: 400;">Số Trang</span></td>
-<td><span style="font-weight: 400;">1 CUỐN</span></td>
-<td><span style="font-weight: 400;">2-4 CUỐN</span></td>
-<td><span style="font-weight: 400;">5 CUỐN</span></td>
-<td><span style="font-weight: 400;">10 CUỐN</span></td>
-<td><span style="font-weight: 400;">20 CUỐN</span></td>
-<td><span style="font-weight: 400;">50 CUỐN</span></td>
-<td><span style="font-weight: 400;">100 CUỐN</span></td>
-<td><span style="font-weight: 400;">200 CUỐN</span></td>
-</tr>
-<tr>
-<td><span style="font-weight: 400;">8 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">8 trang</span></th>
 <td><span style="font-weight: 400;">52,000đ</span></td>
 <td><span style="font-weight: 400;">35,250đ</span></td>
 <td><span style="font-weight: 400;">29,400đ</span></td>
@@ -2556,7 +2586,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">14,150đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">12 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">12 trang</span></th>
 <td><span style="font-weight: 400;">80,000đ</span></td>
 <td><span style="font-weight: 400;">54,000đ</span></td>
 <td><span style="font-weight: 400;">44,800đ</span></td>
@@ -2567,7 +2597,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">21,300đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">16 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">16 trang</span></th>
 <td><span style="font-weight: 400;">96,000đ</span></td>
 <td><span style="font-weight: 400;">66,000đ</span></td>
 <td><span style="font-weight: 400;">56,000đ</span></td>
@@ -2578,7 +2608,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">26,500đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">20 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">20 trang</span></th>
 <td><span style="font-weight: 400;">120,000đ</span></td>
 <td><span style="font-weight: 400;">83,250đ</span></td>
 <td><span style="font-weight: 400;">71,400đ</span></td>
@@ -2589,7 +2619,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">33,000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">24 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">24 trang</span></th>
 <td><span style="font-weight: 400;">144,000đ</span></td>
 <td><span style="font-weight: 400;">100,500đ</span></td>
 <td><span style="font-weight: 400;">86,800đ</span></td>
@@ -2600,7 +2630,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">36,900đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">28 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">28 trang</span></th>
 <td><span style="font-weight: 400;">168,000đ</span></td>
 <td><span style="font-weight: 400;">114,000đ</span></td>
 <td><span style="font-weight: 400;">95,200đ</span></td>
@@ -2611,7 +2641,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">40,800đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">32 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">32 trang</span></th>
 <td><span style="font-weight: 400;">192,000đ</span></td>
 <td><span style="font-weight: 400;">130,500đ</span></td>
 <td><span style="font-weight: 400;">109,200đ</span></td>
@@ -2622,7 +2652,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">44,700đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">36 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">36 trang</span></th>
 <td><span style="font-weight: 400;">216,000đ</span></td>
 <td><span style="font-weight: 400;">147,000đ</span></td>
 <td><span style="font-weight: 400;">123,200đ</span></td>
@@ -2633,7 +2663,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">48,600đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">40 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">40 trang</span></th>
 <td><span style="font-weight: 400;">240,000đ</span></td>
 <td><span style="font-weight: 400;">163,500đ</span></td>
 <td><span style="font-weight: 400;">137,200đ</span></td>
@@ -2644,7 +2674,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">52,500đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">44 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">44 trang</span></th>
 <td><span style="font-weight: 400;">256,000đ</span></td>
 <td><span style="font-weight: 400;">175,500đ</span></td>
 <td><span style="font-weight: 400;">148,400đ</span></td>
@@ -2655,7 +2685,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">57,700đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">48 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">48 trang</span></th>
 <td><span style="font-weight: 400;">268,000đ</span></td>
 <td><span style="font-weight: 400;">184,500đ</span></td>
 <td><span style="font-weight: 400;">156,800đ</span></td>
@@ -2666,7 +2696,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">62,250đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">52 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">52 trang</span></th>
 <td><span style="font-weight: 400;">280,000đ</span></td>
 <td><span style="font-weight: 400;">195,000đ</span></td>
 <td><span style="font-weight: 400;">168,000đ</span></td>
@@ -2677,7 +2707,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">66,800đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">56 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">56 trang</span></th>
 <td><span style="font-weight: 400;">300,000đ</span></td>
 <td><span style="font-weight: 400;">208,500đ</span></td>
 <td><span style="font-weight: 400;">179,200đ</span></td>
@@ -2690,27 +2720,26 @@ sales.insieutoc@gmail.com
 </tbody>
 </table>
 <h3><strong>Bảng giá in catalogue khổ A5</strong></h3>
-<p>Tại công ty in ấn catalogue In Siêu Tốc, dịch vụ in catalogue khổ A5 (14.8×21 cm) có giá từ 9.970đ/cuốn – 14.280đ/cuốn khi mua 500 cuốn catalog (tùy số lượng trang):</p>
-<table>
+<p>Tại công ty in ấn catalogue In Siêu Tốc, dịch vụ in catalogue khổ A5 (14.8×21 cm) có giá từ 19.940đ/cuốn – 28.560đ/cuốn khi in 500 cuốn (tùy số trang). Bảng dưới ghi tổng tiền cả đơn:</p>
+<table class="ist-ct-price">
+<caption class="ist-ct-cap"><p>BÁO GIÁ IN CATALOGUE KHỔ A5 DỌC (14.5 x 20.5 cm )</p><p>Đóng quyển ghim lồng. Bìa Couche 250gsm cán mờ. Ruột Couche 150gsm (Đơn vị: tổng tiền cả đơn, đồng)</p></caption>
+<thead>
+<tr>
+<th scope="col"><span style="font-weight: 400;">Số trang</span></th>
+<th scope="col"><span style="font-weight: 400;">20 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">30 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">40 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">50 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">70 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">100 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">200 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">300 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">500 cuốn</span></th>
+</tr>
+</thead>
 <tbody>
 <tr>
-<td colspan="10"><span style="font-weight: 400;">BÁO GIÁ IN CATALOGUE KHỔ A5 DỌC (14.5 x 20.5 cm )</span></p>
-<p><span style="font-weight: 400;">Đóng quyển ghim lồng. Bìa Couche 250gsm cán mờ. Ruột Couche 150gsm (Đơn vị: đ/cuốn)</span></td>
-</tr>
-<tr>
-<td><span style="font-weight: 400;">Số trang</span></td>
-<td><span style="font-weight: 400;">20 cuốn</span></td>
-<td><span style="font-weight: 400;">30 cuốn</span></td>
-<td><span style="font-weight: 400;">40 cuốn</span></td>
-<td><span style="font-weight: 400;">50 cuốn</span></td>
-<td><span style="font-weight: 400;">70 cuốn</span></td>
-<td><span style="font-weight: 400;">100 cuốn</span></td>
-<td><span style="font-weight: 400;">200 cuốn</span></td>
-<td><span style="font-weight: 400;">300 cuốn</span></td>
-<td><span style="font-weight: 400;">500 cuốn</span></td>
-</tr>
-<tr>
-<td><span style="font-weight: 400;">12 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">12 trang</span></th>
 <td><span style="font-weight: 400;">960.000đ</span></td>
 <td><span style="font-weight: 400;">1.146.000đ</span></td>
 <td><span style="font-weight: 400;">1.336.000đ</span></td>
@@ -2722,7 +2751,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">9.970.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">16 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">16 trang</span></th>
 <td><span style="font-weight: 400;">1.352.000đ</span></td>
 <td><span style="font-weight: 400;">1.584.000đ</span></td>
 <td><span style="font-weight: 400;">1.816.000đ</span></td>
@@ -2734,7 +2763,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">10.720.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">20 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">20 trang</span></th>
 <td><span style="font-weight: 400;">1.324.000đ</span></td>
 <td><span style="font-weight: 400;">1.602.000đ</span></td>
 <td><span style="font-weight: 400;">1.880.000đ</span></td>
@@ -2746,7 +2775,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">11.120.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">24 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">24 trang</span></th>
 <td><span style="font-weight: 400;">1.436.000đ</span></td>
 <td><span style="font-weight: 400;">1.758.000đ</span></td>
 <td><span style="font-weight: 400;">2.080.000đ</span></td>
@@ -2758,7 +2787,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">11.520.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">28 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">28 trang</span></th>
 <td><span style="font-weight: 400;">1.548.000đ</span></td>
 <td><span style="font-weight: 400;">1.914.000đ</span></td>
 <td><span style="font-weight: 400;">2.280.000đ</span></td>
@@ -2770,7 +2799,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">11.920.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">32 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">32 trang</span></th>
 <td><span style="font-weight: 400;">1.660.000đ</span></td>
 <td><span style="font-weight: 400;">2.073.000đ</span></td>
 <td><span style="font-weight: 400;">2.484.000đ</span></td>
@@ -2782,7 +2811,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">12.391.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">36 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">36 trang</span></th>
 <td><span style="font-weight: 400;">1.772.000đ</span></td>
 <td><span style="font-weight: 400;">2.229.000đ</span></td>
 <td><span style="font-weight: 400;">2.684.000đ</span></td>
@@ -2794,7 +2823,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">12.600.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">40 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">40 trang</span></th>
 <td><span style="font-weight: 400;">1.884.000đ</span></td>
 <td><span style="font-weight: 400;">2.385.000đ</span></td>
 <td><span style="font-weight: 400;">2.888.000đ</span></td>
@@ -2806,7 +2835,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">12.790.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">44 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">44 trang</span></th>
 <td><span style="font-weight: 400;">2.088.000đ</span></td>
 <td><span style="font-weight: 400;">2.670.000đ</span></td>
 <td><span style="font-weight: 400;">3.252.000đ</span></td>
@@ -2818,7 +2847,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">13.420.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">48 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">48 trang</span></th>
 <td><span style="font-weight: 400;">2.208.000đ</span></td>
 <td><span style="font-weight: 400;">2.838.000đ</span></td>
 <td><span style="font-weight: 400;">3.472.000đ</span></td>
@@ -2830,7 +2859,7 @@ sales.insieutoc@gmail.com
 <td><span style="font-weight: 400;">13.850.000đ</span></td>
 </tr>
 <tr>
-<td><span style="font-weight: 400;">52 trang</span></td>
+<th scope="row"><span style="font-weight: 400;">52 trang</span></th>
 <td><span style="font-weight: 400;">2.328.000đ</span></td>
 <td><span style="font-weight: 400;">3.009.000đ</span></td>
 <td><span style="font-weight: 400;">3.688.000đ</span></td>
@@ -2843,12 +2872,12 @@ sales.insieutoc@gmail.com
 </tr>
 </tbody>
 </table>
-<p>Để dễ dàng so sánh và dự toán chi phí chính xác cho mọi tùy chọn in ấn, mời bạn tham khảo <a href="https://insieutoc.vn/bang-bao-gia-in-catalogue/"><strong>báo giá in catalogue</strong></a> giá rẻ chi tiết của chúng tôi.</p>
-<h2><strong>Quy cách in catalogue</strong></h2>
+<p>Để dễ dàng so sánh và dự toán chi phí chính xác cho mọi tùy chọn in ấn, mời bạn tham khảo <a href="https://insieutoc.vn/bang-bao-gia-in-catalogue/"><strong>báo giá in catalogue</strong></a> giá rẻ chi tiết của chúng tôi.</p></section>
+<section class="ist-ct-sec" aria-labelledby="quy-cach-in-catalogue"><h2 id="quy-cach-in-catalogue"><strong>Quy cách in catalogue</strong></h2>
 <p><a href="https://insieutoc.vn/cach-in-catalogue/"><strong>Quy cách in catalogue</strong></a> chuẩn bao gồm các thông số về cấu tạo và số trang, kích thước thành phẩm, chất liệu giấy và định lượng, công nghệ in, cùng phương án gia công sau in. Các thông số này quyết định chi phí, trải nghiệm sử dụng và thời gian sản xuất; doanh nghiệp nên xác nhận đầy đủ trước khi duyệt báo giá.</p>
 <h3><strong>Cấu tạo và độ dày số trang</strong></h3>
 <p>Một cuốn catalogue gồm bìa trước, hai mặt trong bìa, bìa sau và phần ruột. Để thuận lợi cho việc bình trang và đóng gáy, tổng số trang phải là bội số của 4, chẳng hạn 4, 8, 12, 16, 20 hoặc 24 trang; yêu cầu này đặc biệt quan trọng với catalogue đóng ghim giữa. Khi báo số trang, doanh nghiệp cần phân biệt cấu hình “bìa 4 trang + ruột 16 trang” với “catalogue 16 trang tính cả bìa” để xưởng xác định đúng quy cách, kiểu đóng và báo giá.</p>
-<figure id="attachment_34233" aria-describedby="caption-attachment-34233" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34233" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Hai catalogue công nghệ khổ ngang phối tím và xanh navy với hình minh họa giao diện phần mềm" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15.jpg" /><noscript><img decoding="async" class="size-full wp-image-34233" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15.jpg" alt="Hai catalogue công nghệ khổ ngang phối tím và xanh navy với hình minh họa giao diện phần mềm" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34233" class="wp-caption-text">Catalogue công nghệ có thể dùng ảnh minh họa giao diện để giải thích cách sử dụng sản phẩm.</figcaption></figure>
+<figure id="attachment_34233" aria-describedby="caption-attachment-34233" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34233" alt="Hai catalogue công nghệ khổ ngang phối tím và xanh navy với hình minh họa giao diện phần mềm" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-15.jpg" /><figcaption id="caption-attachment-34233" class="wp-caption-text">Catalogue công nghệ có thể dùng ảnh minh họa giao diện để giải thích cách sử dụng sản phẩm.</figcaption></figure>
 <h3><strong>Kích thước in catalogue</strong></h3>
 <p>Lựa chọn <a href="https://insieutoc.vn/kich-thuoc-catalogue/"><strong>kích thước catalogue</strong></a> không chỉ ảnh hưởng đến chi phí in ấn mà còn quyết định trực tiếp đến trải nghiệm người xem và cách trình bày nội dung. Tại In Siêu Tốc, chúng tôi cung cấp đa dạng quy cách từ tiêu chuẩn đến các khổ giấy đặc biệt:</p>
 <ul>
@@ -2859,7 +2888,7 @@ sales.insieutoc@gmail.com
 </ul>
 <p>Ngoài các khổ chuẩn, In Siêu Tốc nhận in catalogue theo kích thước riêng biệt (khổ vuông 20x20cm, khổ ngang…) để tạo dấu ấn độc bản cho thương hiệu của bạn. Bạn nên liên hệ trực tiếp tận xưởng để được tư vấn lựa chọn kích thước phù hợp nhất.</p>
 <p>Các kích thước trên là khổ thành phẩm sau xén. Nếu thiết kế theo trang đôi, cần phân biệt khổ mở với khổ đóng để file không bị sai tỷ lệ. Hãy chốt kích thước trước khi dàn trang, vì đổi khổ ở giai đoạn cuối thường làm thay đổi bố cục, cỡ chữ và vị trí hình ảnh.</p>
-<figure id="attachment_34234" aria-describedby="caption-attachment-34234" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34234" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Sơ đồ kích thước catalogue gồm A4, A5, khổ vuông và khổ sách" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6.jpg" /><noscript><img decoding="async" class="size-full wp-image-34234" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6.jpg" alt="Sơ đồ kích thước catalogue gồm A4, A5, khổ vuông và khổ sách" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34234" class="wp-caption-text">A4 là 21 × 29,7 cm, A5 là 14,8 × 21 cm, khổ sách là 17 × 25 cm.</figcaption></figure>
+<figure id="attachment_34234" aria-describedby="caption-attachment-34234" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34234" alt="Sơ đồ kích thước catalogue gồm A4, A5, khổ vuông và khổ sách" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-6.jpg" /><figcaption id="caption-attachment-34234" class="wp-caption-text">A4 là 21 × 29,7 cm, A5 là 14,8 × 21 cm, khổ sách là 17 × 25 cm.</figcaption></figure>
 <h3><strong>Chất liệu giấy in catalogue</strong></h3>
 <p><a href="https://insieutoc.vn/cac-loai-giay-in-catalogue/"><strong>Chất liệu giấy in catalogue</strong></a> không chỉ quyết định độ bền đẹp mà còn giúp truyền tải cảm xúc của thương hiệu khi khách hàng cầm cuốn catalogue trên tay. Tại In Siêu Tốc, chúng tôi cung cấp kho giấy đa dạng nhập khẩu trực tiếp, đáp ứng mọi phân khúc từ bình dân đến cao cấp:</p>
 <ul>
@@ -2870,7 +2899,7 @@ sales.insieutoc@gmail.com
 </ul>
 <p>Bên cạnh đó, giấy Ivory và giấy Ford cũng là những lựa chọn đáng cân nhắc. Tùy thuộc vào ngân sách và nhu cầu sử dụng, bạn có thể chọn loại giấy phù hợp nhất. Chúng tôi sẵn sàng hỗ trợ và tư vấn để giúp bạn sở hữu mẫu catalogue ấn tượng, đáp ứng đúng mong muốn.</p>
 <p>Các dải định lượng trên là gợi ý phổ biến. Khi catalogue có nhiều trang, doanh nghiệp nên xem mẫu giấy và thành phẩm có độ dày tương đương trước khi chốt để bảo đảm cuốn dễ lật, không quá nặng và phù hợp với kiểu đóng.</p>
-<figure id="attachment_34235" aria-describedby="caption-attachment-34235" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34235" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="So sánh bề mặt bốn loại giấy in catalogue gồm Couche, Bristol, Ivory và giấy mỹ thuật" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7.jpg" /><noscript><img decoding="async" class="size-full wp-image-34235" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7.jpg" alt="So sánh bề mặt bốn loại giấy in catalogue gồm Couche, Bristol, Ivory và giấy mỹ thuật" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34235" class="wp-caption-text">Couche bóng mịn, Bristol trắng cứng, Ivory ngả kem, giấy mỹ thuật có vân nổi.</figcaption></figure>
+<figure id="attachment_34235" aria-describedby="caption-attachment-34235" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34235" alt="So sánh bề mặt bốn loại giấy in catalogue gồm Couche, Bristol, Ivory và giấy mỹ thuật" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-7.jpg" /><figcaption id="caption-attachment-34235" class="wp-caption-text">Couche bóng mịn, Bristol trắng cứng, Ivory ngả kem, giấy mỹ thuật có vân nổi.</figcaption></figure>
 <h3><strong>Công nghệ in</strong></h3>
 <p>Công nghệ in offset và in kỹ thuật số là hai công nghệ phổ biến trong in catalogue. In offset phù hợp với đơn hàng số lượng lớn, yêu cầu hình ảnh sắc nét, màu sắc đồng đều và cần tối ưu chi phí trên mỗi cuốn. Trong khi đó, in kỹ thuật số phù hợp với số lượng ít, cần lấy nhanh hoặc muốn cá nhân hóa nội dung theo từng ấn phẩm.</p>
 <ul>
@@ -2878,7 +2907,7 @@ sales.insieutoc@gmail.com
 <li><strong><a href="https://insieutoc.vn/in-ky-thuat-so-la-gi/">In kỹ thuật số</a>:</strong> Đây là phương pháp in trực tiếp từ file thiết kế lên giấy bằng công nghệ laser hoặc phun mực, không cần làm khuôn kẽm trung gian. Phương pháp này có tốc độ xử lý nhanh, có thể lấy ngay trong ngày, dễ chỉnh sửa nội dung và linh hoạt khi in số lượng ít, thậm chí chỉ một cuốn, nên phù hợp để in mẫu thử hoặc catalogue phiên bản giới hạn. Tuy nhiên, khi in số lượng lớn, chi phí trên mỗi bản thường cao hơn so với in offset.</li>
 </ul>
 <p>Ngoài ra, để tăng tính thẩm mỹ và độ bền cho ấn phẩm, In Siêu Tốc còn ứng dụng các công nghệ in nâng cao như In UV (tạo độ bóng, nổi bật chi tiết) và In mực kim loại/Foil (ép kim sang trọng) dành cho các dòng catalogue cao cấp (Bất động sản, Trang sức…).</p>
-<figure id="attachment_34236" aria-describedby="caption-attachment-34236" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34236" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Nhân viên kiểm tra màu bản in catalogue bên cạnh máy in offset Komori Lithrone G37" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8.jpg" /><noscript><img decoding="async" class="size-full wp-image-34236" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8.jpg" alt="Nhân viên kiểm tra màu bản in catalogue bên cạnh máy in offset Komori Lithrone G37" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34236" class="wp-caption-text">Máy in offset Komori Lithrone G37 giúp giữ màu ổn định khi in số lượng lớn.</figcaption></figure>
+<figure id="attachment_34236" aria-describedby="caption-attachment-34236" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34236" alt="Nhân viên kiểm tra màu bản in catalogue bên cạnh máy in offset Komori Lithrone G37" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-8.jpg" /><figcaption id="caption-attachment-34236" class="wp-caption-text">Máy in offset Komori Lithrone G37 giúp giữ màu ổn định khi in số lượng lớn.</figcaption></figure>
 <h3><strong>Gia công sau in</strong></h3>
 <p>Sau khi quá trình in ấn hoàn tất, cuốn catalogue sẽ được chuyển sang giai đoạn gia công thành phẩm. Các công đoạn này giúp định hình, bảo vệ và kết nối các trang in lại với nhau, tạo thành một ấn phẩm hoàn chỉnh theo đúng yêu cầu.</p>
 <ul>
@@ -2887,13 +2916,13 @@ sales.insieutoc@gmail.com
 <li><strong>Đóng cuốn:</strong> Đây là công đoạn hoàn thiện catalogue với nhiều hình thức tùy theo độ dày và nhu cầu sử dụng. Đóng cuốn bấm ghim hoặc ghim gáy phù hợp với catalogue mỏng, giúp ấn phẩm dễ lật mở và giữ được vẻ tinh tế; đóng keo tạo liên kết chắc chắn, chuyên nghiệp cho catalogue dày; còn đóng lò xo giúp tài liệu linh hoạt, dễ mở phẳng, phù hợp với tài liệu hướng dẫn và báo cáo.</li>
 <li><strong>Phủ UV:</strong> Đây là kỹ thuật phủ lớp UV lên bề mặt ấn phẩm nhằm hạn chế trầy xước và tạo hiệu ứng cao cấp. Phủ UV toàn phần giúp bề mặt bóng mịn, bền đẹp; trong khi phủ UV từng phần làm nổi bật các chi tiết quan trọng, tạo điểm nhấn thị giác cho sản phẩm.</li>
 </ul>
-<figure id="attachment_34237" aria-describedby="caption-attachment-34237" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34237" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Thợ vận hành máy cắt giấy xén thành phẩm tại xưởng In Siêu Tốc" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9.jpg" /><noscript><img decoding="async" class="size-full wp-image-34237" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9.jpg" alt="Thợ vận hành máy cắt giấy xén thành phẩm tại xưởng In Siêu Tốc" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34237" class="wp-caption-text">Giấy được xén theo đúng khổ sau khi in để các cạnh catalogue đều và sắc nét.</figcaption></figure>
-<h2><strong>In catalogue số Lượng ít, in lẻ 1 cuốn</strong></h2>
+<figure id="attachment_34237" aria-describedby="caption-attachment-34237" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34237" alt="Thợ vận hành máy cắt giấy xén thành phẩm tại xưởng In Siêu Tốc" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-9.jpg" /><figcaption id="caption-attachment-34237" class="wp-caption-text">Giấy được xén theo đúng khổ sau khi in để các cạnh catalogue đều và sắc nét.</figcaption></figure></section>
+<section class="ist-ct-sec" aria-labelledby="in-catalogue-so-luong-it-in-le-1-cuon"><h2 id="in-catalogue-so-luong-it-in-le-1-cuon"><strong>In catalogue số lượng ít, in lẻ 1 cuốn</strong></h2>
 <p>In Siêu Tốc nhận <a href="https://insieutoc.vn/in-catalogue-so-luong-it/"><strong>in catalogue số lượng ít</strong></a>, kể cả in lẻ 1 cuốn, phù hợp với nhu cầu cần số lượng vừa đủ thay vì phải đặt tối thiểu vài trăm cuốn như hình thức in offset. Với công nghệ in kỹ thuật số, file được in trực tiếp lên giấy mà không cần qua công đoạn chế bản, làm khuôn kẽm, nên có thể linh hoạt từ 1 cuốn đến vài chục cuốn. Đơn giá mỗi cuốn khi in số lượng ít có thể cao hơn so với in nhiều, nhưng tổng chi phí vẫn tiết kiệm vì bạn chỉ in đúng số lượng cần dùng.</p>
 <p>Hình thức này phù hợp với cửa hàng mới cần in vài cuốn mẫu, doanh nghiệp thường xuyên cập nhật danh mục sản phẩm theo mùa hoặc cá nhân cần in một cuốn để duyệt nội dung và bố cục. In số lượng ít cũng giúp kiểm tra màu sắc, hình ảnh, chất liệu giấy và chất lượng gia công trên thành phẩm thực tế trước khi quyết định in số lượng lớn.</p>
 <p>Với catalogue A4 8 trang, bìa Couche 250/300gsm cán mờ, ruột Couche 150gsm và đóng ghim lồng, giá tham khảo là 52.000đ khi in lẻ 1 cuốn. Đơn giá cao hơn do các chi phí chuẩn bị, vận hành và gia công được phân bổ cho số lượng rất ít.</p>
-<p>Nếu nội dung đã được chốt và có kế hoạch sử dụng lâu dài, bạn có thể cân nhắc in từ 50–100 cuốn để giảm đơn giá xuống khoảng 15.180–18.900đ/cuốn. Ngược lại, nếu danh mục sản phẩm thường xuyên thay đổi, in số lượng vừa đủ vẫn là lựa chọn hợp lý để hạn chế tồn kho và lãng phí. Mức giá có thể thay đổi theo thời điểm và quy cách thực tế, chưa bao gồm VAT và chi phí thiết kế.</p>
-<h2><strong>In catalogue nhanh, lấy liền trong ngày</strong></h2>
+<p>Nếu nội dung đã được chốt và có kế hoạch sử dụng lâu dài, bạn có thể cân nhắc in từ 50–100 cuốn để giảm đơn giá xuống khoảng 15.180–18.900đ/cuốn. Ngược lại, nếu danh mục sản phẩm thường xuyên thay đổi, in số lượng vừa đủ vẫn là lựa chọn hợp lý để hạn chế tồn kho và lãng phí. Mức giá có thể thay đổi theo thời điểm và quy cách thực tế, chưa bao gồm VAT và chi phí thiết kế.</p></section>
+<section class="ist-ct-sec" aria-labelledby="in-catalogue-nhanh-lay-lien-trong-ngay"><h2 id="in-catalogue-nhanh-lay-lien-trong-ngay"><strong>In catalogue nhanh, lấy liền trong ngày</strong></h2>
 <p>Để nhận catalogue trong vòng 24 giờ, đơn hàng cần đáp ứng ba điều kiện: file in PDF đạt chuẩn, ma-két được duyệt sớm trong buổi sáng và sử dụng quy cách gia công thông dụng. Cấu hình phù hợp thường gồm khổ A4 hoặc A5, ruột giấy Couche 150 gsm, bìa cán màng mờ và đóng gáy bằng ghim lồng.</p>
 <p>Thời gian sản xuất tiêu chuẩn tại xưởng là khoảng 2–4 ngày làm việc. Nếu khách hàng cần lấy gấp trong ngày, kỹ thuật viên sẽ kiểm tra lịch máy và sắp xếp đơn hàng trên máy in nhanh. Tuy nhiên, một số hình thức gia công cần thời gian hoàn thiện bắt buộc:</p>
 <ul>
@@ -2901,29 +2930,29 @@ sales.insieutoc@gmail.com
 <li><strong>Làm bìa bồi carton:</strong> Bìa cần được cắt, tạo rãnh, bồi giấy mặt và ép chờ keo khô trước khi vào ruột nên khó hoàn thành ngay trong thời gian ngắn.</li>
 <li><strong>Ép kim hoặc phủ UV cục bộ:</strong> Những kỹ thuật này cần chuẩn bị khuôn, bản hoặc thiết lập riêng, đồng thời phải căn chỉnh chính xác trước khi gia công nên thường kéo dài thời gian sản xuất.</li>
 </ul>
-<p>Nếu cần catalogue gấp để sử dụng cho sự kiện trong ngày, bạn nên liên hệ hotline trước khi gửi file để nhân viên kiểm tra vật tư, lịch máy và xác nhận chính xác thời gian trả hàng.</p>
-<h2><strong>Mẫu catalogue In Siêu Tốc đã thực hiện</strong></h2>
+<p>Nếu cần catalogue gấp để sử dụng cho sự kiện trong ngày, bạn nên liên hệ hotline trước khi gửi file để nhân viên kiểm tra vật tư, lịch máy và xác nhận chính xác thời gian trả hàng.</p></section>
+<section class="ist-ct-sec" aria-labelledby="mau-thiet-ke-catalogue-tham-khao"><h2 id="mau-thiet-ke-catalogue-tham-khao"><strong>Mẫu thiết kế catalogue tham khảo</strong></h2>
 <p>Mẫu thật giúp khách đánh giá gần đúng kích thước, màu, độ dày, cách lật và mức độ hoàn thiện trước khi chốt cấu hình.</p>
-<p>Dưới đây là những mẫu in ấn catalogue ấn tượng do Công ty In Siêu Tốc thực hiện, giúp khách hàng tham khảo phong cách thiết kế cho một số ngành, mẫu bố cục và chất liệu giấy khác nhau. Mong rằng bộ sưu tập này sẽ là nguồn cảm hứng giá trị, không chỉ giúp khách hàng định hình phong cách cho cuốn catalogue sắp tới mà còn cho cả những dự án in catalogue brochure đòi hỏi sự sáng tạo và chỉn chu. Quý khách có thể lựa chọn mẫu yêu thích hoặc yêu cầu thiết kế riêng để tạo ra <a href="https://insieutoc.vn/catalog-dep/"><strong>catalogue đẹp</strong></a>, chuyên nghiệp theo nhu cầu.</p>
-<figure id="attachment_34238" aria-describedby="caption-attachment-34238" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34238" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Mẫu catalogue sản phẩm thời trang phối đỏ đen gồm bìa và sáu trang ruột" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10.jpg" /><noscript><img decoding="async" class="size-full wp-image-34238" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10.jpg" alt="Mẫu catalogue sản phẩm thời trang phối đỏ đen gồm bìa và sáu trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34238" class="wp-caption-text">Bố cục ruột gồm giới thiệu công ty, sản phẩm mới và quy trình đặt hàng.</figcaption></figure>
-<figure id="attachment_34239" aria-describedby="caption-attachment-34239" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34239" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue du lịch nghỉ dưỡng khổ ngang bìa xanh navy cầm trên tay" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11.jpg" /><noscript><img decoding="async" class="size-full wp-image-34239" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11.jpg" alt="Catalogue du lịch nghỉ dưỡng khổ ngang bìa xanh navy cầm trên tay" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34239" class="wp-caption-text">Catalogue ngành du lịch ưu tiên ảnh cảnh quan để gợi cảm giác nghỉ dưỡng ngay từ bìa.</figcaption></figure>
-<figure id="attachment_34240" aria-describedby="caption-attachment-34240" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34240" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue spa khổ ngang mở trang ruột với ảnh liệu trình và bảng giá dịch vụ" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12.jpg" /><noscript><img decoding="async" class="size-full wp-image-34240" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12.jpg" alt="Catalogue spa khổ ngang mở trang ruột với ảnh liệu trình và bảng giá dịch vụ" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34240" class="wp-caption-text">Catalogue dịch vụ thường kết hợp ảnh lớn với danh mục liệu trình chia cột rõ ràng.</figcaption></figure>
-<figure id="attachment_34241" aria-describedby="caption-attachment-34241" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="wp-image-34241 size-full" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Mẫu catalogue thời trang bìa vàng với trang ruột xếp lưới đồng hồ và giày" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16.jpg" /><noscript><img decoding="async" class="wp-image-34241 size-full" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16.jpg" alt="Mẫu catalogue thời trang bìa vàng với trang ruột xếp lưới đồng hồ và giày" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34241" class="wp-caption-text">Mỗi bộ sưu tập chiếm một nửa trang, kèm tên và giá sản phẩm bên dưới ảnh.</figcaption></figure>
-<figure id="attachment_34242" aria-describedby="caption-attachment-34242" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34242" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Mẫu catalogue sản phẩm nội thất tông xanh olive gồm bìa có mã QR và sáu trang ruột" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17.jpg" /><noscript><img decoding="async" class="size-full wp-image-34242" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17.jpg" alt="Mẫu catalogue sản phẩm nội thất tông xanh olive gồm bìa có mã QR và sáu trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34242" class="wp-caption-text">Mã QR trên bìa dẫn khách đến website hoặc danh mục sản phẩm trực tuyến.</figcaption></figure>
-<figure id="attachment_34243" aria-describedby="caption-attachment-34243" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34243" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Hai trang ruột catalogue khổ vuông giới thiệu nội thất phòng ngủ với ảnh lớn và khối chữ nền tối" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18.jpg" /><noscript><img decoding="async" class="size-full wp-image-34243" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18.jpg" alt="Hai trang ruột catalogue khổ vuông giới thiệu nội thất phòng ngủ với ảnh lớn và khối chữ nền tối" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34243" class="wp-caption-text">Ảnh lớn đi cùng khối chữ nền tối giúp mô tả sản phẩm nổi bật mà không che ảnh.</figcaption></figure>
-<figure id="attachment_34244" aria-describedby="caption-attachment-34244" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34244" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Catalogue khổ vuông bìa mềm màu xanh dương mở ra hai trang ruột" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13.jpg" /><noscript><img decoding="async" class="size-full wp-image-34244" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13.jpg" alt="Catalogue khổ vuông bìa mềm màu xanh dương mở ra hai trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34244" class="wp-caption-text">Khổ vuông cho phép trình bày ảnh lớn, phù hợp catalogue giới thiệu hình ảnh thương hiệu.</figcaption></figure>
-<figure id="attachment_34245" aria-describedby="caption-attachment-34245" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34245" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Hai cuốn catalogue nội thất khổ ngang bìa tím xám in ảnh phòng ngủ phối đỏ đen" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19.jpg" /><noscript><img decoding="async" class="size-full wp-image-34245" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19.jpg" alt="Hai cuốn catalogue nội thất khổ ngang bìa tím xám in ảnh phòng ngủ phối đỏ đen" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34245" class="wp-caption-text">Bìa mềm gáy dán keo, ảnh sản phẩm đặt lệch phải để chừa chỗ cho tiêu đề và logo.</figcaption></figure>
-<p>Nếu cần đối chiếu sát hơn, bạn có thể mang mẫu đang dùng hoặc đến xưởng xem một cuốn có khổ, số trang và kiểu đóng tương tự.</p>
-<h2><strong>Quy trình đặt in catalogue tại In Siêu Tốc</strong></h2>
+<p>Dưới đây là một số mẫu thiết kế catalogue để khách hàng tham khảo phong cách theo ngành, bố cục trang và chất liệu giấy. Quý khách có thể chọn mẫu yêu thích làm hướng tham khảo hoặc yêu cầu thiết kế riêng để tạo ra <a href="https://insieutoc.vn/catalog-dep/"><strong>catalogue đẹp</strong></a>, chuyên nghiệp theo nhu cầu.</p>
+<figure id="attachment_34238" aria-describedby="caption-attachment-34238" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34238" alt="Mẫu catalogue sản phẩm thời trang phối đỏ đen gồm bìa và sáu trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-10.jpg" /><figcaption id="caption-attachment-34238" class="wp-caption-text">Bố cục ruột gồm giới thiệu công ty, sản phẩm mới và quy trình đặt hàng.</figcaption></figure>
+<figure id="attachment_34239" aria-describedby="caption-attachment-34239" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34239" alt="Catalogue du lịch nghỉ dưỡng khổ ngang bìa xanh navy cầm trên tay" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-11.jpg" /><figcaption id="caption-attachment-34239" class="wp-caption-text">Catalogue ngành du lịch ưu tiên ảnh cảnh quan để gợi cảm giác nghỉ dưỡng ngay từ bìa.</figcaption></figure>
+<figure id="attachment_34240" aria-describedby="caption-attachment-34240" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34240" alt="Catalogue spa khổ ngang mở trang ruột với ảnh liệu trình và bảng giá dịch vụ" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-12.jpg" /><figcaption id="caption-attachment-34240" class="wp-caption-text">Catalogue dịch vụ thường kết hợp ảnh lớn với danh mục liệu trình chia cột rõ ràng.</figcaption></figure>
+<figure id="attachment_34241" aria-describedby="caption-attachment-34241" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-34241 size-full" alt="Mẫu catalogue thời trang bìa vàng với trang ruột xếp lưới đồng hồ và giày" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-16.jpg" /><figcaption id="caption-attachment-34241" class="wp-caption-text">Mỗi bộ sưu tập chiếm một nửa trang, kèm tên và giá sản phẩm bên dưới ảnh.</figcaption></figure>
+<figure id="attachment_34242" aria-describedby="caption-attachment-34242" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34242" alt="Mẫu catalogue sản phẩm nội thất tông xanh olive gồm bìa có mã QR và sáu trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-17.jpg" /><figcaption id="caption-attachment-34242" class="wp-caption-text">Mã QR trên bìa dẫn khách đến website hoặc danh mục sản phẩm trực tuyến.</figcaption></figure>
+<figure id="attachment_34243" aria-describedby="caption-attachment-34243" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34243" alt="Hai trang ruột catalogue khổ vuông giới thiệu nội thất phòng ngủ với ảnh lớn và khối chữ nền tối" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-18.jpg" /><figcaption id="caption-attachment-34243" class="wp-caption-text">Ảnh lớn đi cùng khối chữ nền tối giúp mô tả sản phẩm nổi bật mà không che ảnh.</figcaption></figure>
+<figure id="attachment_34244" aria-describedby="caption-attachment-34244" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34244" alt="Catalogue khổ vuông bìa mềm màu xanh dương mở ra hai trang ruột" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-13.jpg" /><figcaption id="caption-attachment-34244" class="wp-caption-text">Khổ vuông cho phép trình bày ảnh lớn, phù hợp catalogue giới thiệu hình ảnh thương hiệu.</figcaption></figure>
+<figure id="attachment_34245" aria-describedby="caption-attachment-34245" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34245" alt="Hai cuốn catalogue nội thất khổ ngang bìa tím xám in ảnh phòng ngủ phối đỏ đen" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-19.jpg" /><figcaption id="caption-attachment-34245" class="wp-caption-text">Bìa mềm gáy dán keo, ảnh sản phẩm đặt lệch phải để chừa chỗ cho tiêu đề và logo.</figcaption></figure>
+<p>Nếu cần đối chiếu sát hơn, bạn có thể mang mẫu đang dùng hoặc đến xưởng xem một cuốn có khổ, số trang và kiểu đóng tương tự.</p></section>
+<section class="ist-ct-sec" aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"><h2 id="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"><strong>Quy trình đặt in catalogue tại In Siêu Tốc</strong></h2>
 <p>Dưới đây là quy trình đặt in catalogue tại Công ty In Siêu Tốc, mang đến sự nhanh chóng, tiện lợi và chất lượng đảm bảo. Quy trình gồm 4 bước như sau:</p>
-<ul>
+<ol class="ist-ct-steps">
 <li><strong>Bước 1:</strong> Tiếp nhận yêu cầu <a href="https://insieutoc.vn/thiet-ke-catalogue/"><strong>thiết kế catalogue</strong></a> và in ấn từ khách hàng qua hotline 0903 79 68 29 (Giang), 0909 229 158 (Ngân), 0907 707 770 (Hưng), 028 39722222 hoặc email sales.insieutoc@gmail.com.</li>
 <li><strong>Bước 2:</strong> Tư vấn về các dịch vụ in, giá cả, đồng thời thỏa thuận các yêu cầu về mẫu thiết kế, số lượng và các chi tiết cần có trong catalogue.</li>
 <li><strong>Bước 3:</strong> Ký hợp đồng và thực hiện thanh toán đặt cọc tại xưởng</li>
 <li><strong>Bước 4:</strong> Xưởng tiến hành in ấn catalogue, kiểm tra chất lượng sản phẩm hoàn chỉnh và bàn giao cho khách hàng đúng hẹn.</li>
-</ul>
-<figure id="attachment_34246" aria-describedby="caption-attachment-34246" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34246" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Infographic quy trình in catalogue tại In Siêu Tốc gồm bốn bước từ tiếp nhận yêu cầu đến bàn giao" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20.jpg" /><noscript><img decoding="async" class="size-full wp-image-34246" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20.jpg" alt="Infographic quy trình in catalogue tại In Siêu Tốc gồm bốn bước từ tiếp nhận yêu cầu đến bàn giao" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34246" class="wp-caption-text">Khách liên hệ hotline 0903.79.68.29 hoặc 028.397.22222, sau đó trải qua tư vấn, ký hợp đồng, đặt cọc, in ấn và nhận hàng đúng hẹn.</figcaption></figure>
-<h2><strong>Cần lưu ý gì khi đặt in catalogue</strong></h2>
+</ol>
+<figure id="attachment_34246" aria-describedby="caption-attachment-34246" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34246" alt="Infographic quy trình in catalogue tại In Siêu Tốc gồm bốn bước từ tiếp nhận yêu cầu đến bàn giao" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-20.jpg" /><figcaption id="caption-attachment-34246" class="wp-caption-text">Khách liên hệ hotline 0903.79.68.29 hoặc 028.397.22222, sau đó trải qua tư vấn, ký hợp đồng, đặt cọc, in ấn và nhận hàng đúng hẹn.</figcaption></figure></section>
+<section class="ist-ct-sec" aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"><h2 id="can-luu-y-gi-khi-dat-in-catalogue"><strong>Cần lưu ý gì khi đặt in catalogue</strong></h2>
 <p>Một cuốn catalogue thành công là sự kết hợp giữa thiết kế sáng tạo và kỹ thuật in ấn chính xác. Để đảm bảo ấn phẩm cuối cùng đạt chất lượng cao nhất và tối ưu chi phí, bạn cần lưu ý:</p>
 <ul>
 <li>File thiết kế bắt buộc phải ở hệ màu CMYK (dành cho in ấn). Tuyệt đối không dùng hệ màu RGB (dành cho màn hình) để tránh tình trạng màu sắc sau in bị xỉn hoặc sai lệch.</li>
@@ -2931,8 +2960,8 @@ sales.insieutoc@gmail.com
 <li>Tổng số trang (tính cả bìa) phải chia hết cho 4 (ví dụ: 12, 16, 20, 24 trang…) để đảm bảo kỹ thuật đóng cuốn, tránh xuất hiện trang trắng thừa.</li>
 <li>Thiết kế cần chừa lề bù xén khoảng 2 – 3mm mỗi cạnh để tránh bị cắt phạm vào nội dung chữ hoặc logo khi gia công.</li>
 <li>Nên xuất file dưới dạng PDF chất lượng cao (High Quality Print) hoặc gửi file gốc (.AI, .CDR) đã convert font chữ để đảm bảo độ chính xác tuyệt đối.</li>
-</ul>
-<h2><strong>Vì sao nên đặt in tại xưởng in trực tiếp?</strong></h2>
+</ul></section>
+<section class="ist-ct-sec" aria-labelledby="vi-sao-nen-dat-in-tai-xuong-in-truc-tiep"><h2 id="vi-sao-nen-dat-in-tai-xuong-in-truc-tiep"><strong>Vì sao nên đặt in tại xưởng in trực tiếp?</strong></h2>
 <p>Khác biệt hoàn toàn với các đơn vị thương mại trung gian, In Siêu Tốc sở hữu lợi thế cạnh tranh tuyệt đối nhờ quy trình sản xuất khép kín. Dưới đây là lý do hàng nghìn khách hàng tại TP.HCM tin chọn chúng tôi:</p>
 <ul>
 <li><strong>Giá rẻ tận xưởng:</strong> Chúng tôi nhập khẩu giấy trực tiếp (Couche, Bristol, Mỹ thuật) và in tại xưởng, giúp loại bỏ mọi chi phí chênh lệch. Cam kết giá in cạnh tranh, không phát sinh chi phí ẩn.</li>
@@ -2943,8 +2972,8 @@ sales.insieutoc@gmail.com
 <li><strong>Chính sách hỗ trợ khách hàng tận tâm:</strong> Chúng tôi bảo hành thành phẩm, hỗ trợ đổi khi có lỗi in và cung cấp tư vấn chuyên nghiệp để khách hàng chọn giải pháp in ấn phù hợp nhất.</li>
 <li><strong>Giao hàng nhanh &amp; Ship COD:</strong> Giao hàng tận nơi tại mọi quận huyện TP.HCM và ship tỉnh toàn quốc. Miễn phí giao hàng nội thành cho đơn lớn và hỗ trợ ship COD linh hoạt cho đơn hàng nhỏ.</li>
 </ul>
-<figure id="attachment_34247" aria-describedby="caption-attachment-34247" style="width: 800px" class="wp-caption aligncenter"><img decoding="async" class="size-full wp-image-34247" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" alt="Nhân viên In Siêu Tốc kiểm tra mẫu catalogue trước khi đưa vào sản xuất" width="800" height="600" data-lazy-srcset="wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao.jpg 800w, wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao-768x576.jpg 768w, wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao.jpg" /><noscript><img decoding="async" class="size-full wp-image-34247" src="wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao.jpg" alt="Nhân viên In Siêu Tốc kiểm tra mẫu catalogue trước khi đưa vào sản xuất" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao.jpg 800w, wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao-768x576.jpg 768w, wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript><figcaption id="caption-attachment-34247" class="wp-caption-text">Bộ phận tư vấn đối chiếu file thiết kế với yêu cầu của khách trước khi in.</figcaption></figure>
-<h2><strong>Câu hỏi thường gặp khi in catalogue</strong></h2>
+<figure id="attachment_34247" aria-describedby="caption-attachment-34247" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34247" alt="Nhân viên In Siêu Tốc kiểm tra mẫu catalogue trước khi đưa vào sản xuất" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao.jpg 800w, wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao-768x576.jpg 768w, wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Sieu-Toc-kiem-soat-chat-luong-catalogue-nhu-the-nao.jpg" /><figcaption id="caption-attachment-34247" class="wp-caption-text">Bộ phận tư vấn đối chiếu file thiết kế với yêu cầu của khách trước khi in.</figcaption></figure></section>
+<section class="ist-ct-sec" aria-labelledby="cau-hoi-thuong-gap-khi-in-catalogue"><h2 id="cau-hoi-thuong-gap-khi-in-catalogue"><strong>Câu hỏi thường gặp khi in catalogue</strong></h2>
 <p>Các câu hỏi dưới đây giúp chốt đúng loại ấn phẩm, thời gian, giấy, số lượng và dữ liệu báo giá trước khi đặt in.</p>
 <h3><strong>Có thể in catalogue số lượng ít không?</strong></h3>
 <p>Có. Tại In Siêu Tốc, chúng tôi hiểu rằng không phải lúc nào bạn cũng cần in hàng nghìn cuốn. Nhờ sở hữu hệ thống máy in nhanh kỹ thuật số hiện đại, chúng tôi nhận in catalogue với số lượng cực ít (thậm chí chỉ từ 01 cuốn). Giải pháp này giúp bạn tiết kiệm chi phí, không lo tồn kho và đặc biệt là có thể lấy ngay trong ngày để kịp tiến độ công việc.</p>
@@ -2983,8 +3012,9 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
 <li><strong>Hotline:</strong> 0903 79 68 29 &#8211; 0907 707 770 hoặc 028 3972 2222</li>
 <li><strong>Email:</strong> sales.insieutoc@gmail.com</li>
 <li><strong>Địa chỉ:</strong> 381 Nguyễn Sơn, phường Phú Thạnh, TP.HCM.</li>
-</ul>
-                </div>
+</ul></section>
+                </article>
+</div>
             </div>
         </div>
     </section>
@@ -3030,7 +3060,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
 
 		<div class="box-image" style="width:22%;">
 						<div class="image-cover" style="padding-top:80px;">
-				<img width="60" height="80" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2080'%3E%3C/svg%3E" class="attachment- size-" alt="" decoding="async" data-lazy-src="wp-content/uploads/2021/11/archive-1.png" /><noscript><img width="60" height="80" src="wp-content/uploads/2021/11/archive-1.png" class="attachment- size-" alt="" decoding="async" /></noscript>											</div>
+				<img loading="lazy" width="60" height="80" class="attachment- size-" alt="" decoding="async" src="wp-content/uploads/2021/11/archive-1.png" />											</div>
 					</div>
 
 		<div class="box-text text-center" >
@@ -3059,7 +3089,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
 
 		<div class="box-image" style="width:21%;">
 						<div class="image-cover" style="padding-top:80px;">
-				<img width="115" height="80" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20115%2080'%3E%3C/svg%3E" class="attachment- size-" alt="" decoding="async" data-lazy-src="wp-content/uploads/2021/11/archive-2.png" /><noscript><img width="115" height="80" src="wp-content/uploads/2021/11/archive-2.png" class="attachment- size-" alt="" decoding="async" /></noscript>											</div>
+				<img loading="lazy" width="115" height="80" class="attachment- size-" alt="" decoding="async" src="wp-content/uploads/2021/11/archive-2.png" />											</div>
 					</div>
 
 		<div class="box-text text-center" >
@@ -3088,14 +3118,14 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
 
 		<div class="box-image" style="width:35%;">
 						<div class="image-cover" style="padding-top:80px;">
-				<img width="80" height="80" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%2080'%3E%3C/svg%3E" class="attachment- size-" alt="" decoding="async" data-lazy-src="wp-content/uploads/2021/11/archive-3.png" /><noscript><img width="80" height="80" src="wp-content/uploads/2021/11/archive-3.png" class="attachment- size-" alt="" decoding="async" /></noscript>											</div>
+				<img loading="lazy" width="80" height="80" class="attachment- size-" alt="" decoding="async" src="wp-content/uploads/2021/11/archive-3.png" />											</div>
 					</div>
 
 		<div class="box-text text-center" >
 			<div class="box-text-inner">
 				
 
-<p style="margin: 15px 0; font-size: 36px; font-weight: bold;"><span style="color: #666600;">8+</span></p>
+<p style="margin: 15px 0; font-size: 36px; font-weight: bold;"><span style="color: #666600;">10+</span></p>
 <p><span style="color: #666600;">Năm kinh nghiệm</span></p>
 
 			</div>
@@ -3146,9 +3176,9 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <div class="icon-box-text p-last-0">
                                         <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>
                                         <div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-                                            <h3>Phương Anh</h3>
+                                            <figure class="ist-rv"><figcaption class="ist-rv-name">Phương Anh</figcaption><blockquote class="ist-rv-quote">
                                             <p style="font-size: 14px;"></p>
-                                            <p>In catalogue tại In Siêu Tốc sử dụng công nghệ in offset 2 mặt nhiều màu siêu nét (tối đa 4 màu). Mực in sử dụng là loại mực Apec cao cấp giúp độ bám tốt, màu sắc trơn bóng, không phai, chống nước. Tôi cảm thấy sản phẩm rất chất lượng</p>
+                                            <p>In catalogue tại In Siêu Tốc sử dụng công nghệ in offset 2 mặt nhiều màu siêu nét (tối đa 4 màu). Mực in sử dụng là loại mực Apec cao cấp giúp độ bám tốt, màu sắc trơn bóng, không phai, chống nước. Tôi cảm thấy sản phẩm rất chất lượng</p></blockquote></figure>
                                         </div>
                                     </div>
                                 </div>
@@ -3163,9 +3193,9 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <div class="icon-box-text p-last-0">
                                         <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>
                                         <div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-                                            <h3>Phúc Lâm </h3>
+                                            <figure class="ist-rv"><figcaption class="ist-rv-name">Phúc Lâm </figcaption><blockquote class="ist-rv-quote">
                                             <p style="font-size: 14px;"></p>
-                                            <p>Tôi vừa nhận được catalogue đặt in từ In Siêu Tốc. Thực sự rất hài lòng. Màu sắc rất sống động, hình ảnh rõ nét, giống với mẫu thiết kế tôi đã gửi cho In Siêu Tốc</p>
+                                            <p>Tôi vừa nhận được catalogue đặt in từ In Siêu Tốc. Thực sự rất hài lòng. Màu sắc rất sống động, hình ảnh rõ nét, giống với mẫu thiết kế tôi đã gửi cho In Siêu Tốc</p></blockquote></figure>
                                         </div>
                                     </div>
                                 </div>
@@ -3180,9 +3210,9 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <div class="icon-box-text p-last-0">
                                         <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>
                                         <div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-                                            <h3>Hoà Lộc</h3>
+                                            <figure class="ist-rv"><figcaption class="ist-rv-name">Hoà Lộc</figcaption><blockquote class="ist-rv-quote">
                                             <p style="font-size: 14px;"></p>
-                                            <p>In Siêu Tốc đã thiết kế cho doanh nghiệp của chúng tôi một bộ catalogue rất chuyên nghiệp, thể hiện đầy đủ thông tin của chúng tôi muốn truyền tải đến khách hàng. Catalogue được thiết kế với bố cục phù hợp, rất dễ nhìn, cầm rất vừa tay, không quá nặng, rất tiên lợi</p>
+                                            <p>In Siêu Tốc đã thiết kế cho doanh nghiệp của chúng tôi một bộ catalogue rất chuyên nghiệp, thể hiện đầy đủ thông tin của chúng tôi muốn truyền tải đến khách hàng. Catalogue được thiết kế với bố cục phù hợp, rất dễ nhìn, cầm rất vừa tay, không quá nặng, rất tiên lợi</p></blockquote></figure>
                                         </div>
                                     </div>
                                 </div>
@@ -3197,9 +3227,9 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <div class="icon-box-text p-last-0">
                                         <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>
                                         <div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-                                            <h3>Thu Ánh</h3>
+                                            <figure class="ist-rv"><figcaption class="ist-rv-name">Thu Ánh</figcaption><blockquote class="ist-rv-quote">
                                             <p style="font-size: 14px;"></p>
-                                            <p>Bên In Siêu Tốc có cung cấp mẫu thiết kế miễn phí và được test màu miễn phí trước khi in số lượng lớn nữa. Tôi thực sự rất yên tâm khi đặt in catalogue tại đây. Ngoài ra còn có các dịch vụ gia công như ép kim với nhũ vàng, nhũ bạc, cắt laser,...nhìn catalogue rất đẹp và chuyên nghiệp</p>
+                                            <p>Bên In Siêu Tốc có cung cấp mẫu thiết kế miễn phí và được test màu miễn phí trước khi in số lượng lớn nữa. Tôi thực sự rất yên tâm khi đặt in catalogue tại đây. Ngoài ra còn có các dịch vụ gia công như ép kim với nhũ vàng, nhũ bạc, cắt laser,...nhìn catalogue rất đẹp và chuyên nghiệp</p></blockquote></figure>
                                         </div>
                                     </div>
                                 </div>
@@ -3214,9 +3244,9 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <div class="icon-box-text p-last-0">
                                         <div class="star-rating"><span style="width:100%"><strong class="rating"></strong></span></div>
                                         <div class="testimonial-text line-height-small italic test_text first-reset last-reset is-italic">
-                                            <h3>Tài Minh</h3>
+                                            <figure class="ist-rv"><figcaption class="ist-rv-name">Tài Minh</figcaption><blockquote class="ist-rv-quote">
                                             <p style="font-size: 14px;"></p>
-                                            <p>In Siêu tốc có nhận in catalogue số lượng ít, số lượng nhiều và theo yêu cầu. Tuy in ít nhưng chất lượng vẫn luôn được đảm bảo, giá cả hợp lý. Tôi vừa in xong, rất hài lòng</p>
+                                            <p>In Siêu tốc có nhận in catalogue số lượng ít, số lượng nhiều và theo yêu cầu. Tuy in ít nhưng chất lượng vẫn luôn được đảm bảo, giá cả hợp lý. Tôi vừa in xong, rất hài lòng</p></blockquote></figure>
                                         </div>
                                     </div>
                                 </div>
@@ -3226,52 +3256,11 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
         </div>
     </section>
 
-    <section class="section section-faqs" >
-        <div class="section-content relative">
-            <div class="row row-small align-equal align-center" >
-                <div class="col mb-2 small-12 large-12">
-                    <div class="col-inner text-center">
-                        <div class="container section-title-container">
-                            <h2 class="section-title section-title-center">
-                                <b></b>
-                                <span class="section-title-main">Câu hỏi thường gặp</span>
-                                <b></b>
-                            </h2>
-                        </div>
-                    </div>
-                </div>
-                <div class="col medium-12 small-12 large-12">
-                    <div class="faqs">
-                                                        <button class="accordion">Có thể in catalogue số lượng ít không?</button>
-                                <div class="panel-content">
-                                    <p><strong>Có. Tại In Siêu Tốc, chúng tôi hiểu rằng không phải lúc nào bạn cũng cần in hàng nghìn cuốn.</strong> Nhờ sở hữu hệ thống máy in nhanh kỹ thuật số hiện đại, chúng tôi nhận in catalogue với số lượng cực ít (thậm chí chỉ từ 01 cuốn). Giải pháp này giúp bạn tiết kiệm chi phí, không lo tồn kho và đặc biệt là có thể lấy ngay trong ngày để kịp tiến độ công việc.</p>
-                                </div>
-                                                            <button class="accordion">Tôi có thể in thử một mẫu trước khi in số lượng lớn được không?</button>
-                                <div class="panel-content">
-                                    <p><strong>Có. Bạn có thể in thử một mẫu trước khi in số lượng lớn.</strong> In Siêu Tốc cung cấp dịch vụ in thử mẫu để khách hàng có thể tham khảo và đánh giá chất lượng trước khi tiến hành in số lượng lớn.</p>
-                                </div>
-                                                            <button class="accordion">Nếu chưa có file thiết kế thì làm thế nào?</button>
-                                <div class="panel-content">
-                                    <p><strong>Bạn chỉ cần nêu ra yêu cầu và cung cấp những thông tin về sản phẩm, doanh nghiệp,</strong> In Siêu Tốc sẽ giúp bạn đưa ra ý tưởng và thiết kế catalogue hoàn toàn miễn phí.</p>
-                                </div>
-                                                            <button class="accordion">Tôi nên chọn loại giấy nào cho bìa và ruột catalogue?</button>
-                                <div class="panel-content">
-                                    <p><strong>Với bìa Catalog nên chọn loại giấy C250 hoặc C300 để đảm bảo cuốn Catalog có độ dày dặn, bền bỉ.</strong> Giấy ruột có thể sử dụng giấy C100, C150 hoặc FO100, FO120 mềm mại và tiết kiệm hơn.</p>
-                                </div>
-                                                            <button class="accordion">Có những hình thức đóng cuốn catalogue nào phổ biến?</button>
-                                <div class="panel-content">
-                                    <p><strong>Có 4 hình thức đóng cuốn catalogue phổ biến</strong>, mỗi loại phù hợp với nhu cầu và số lượng trang khác nhau: Đóng kim giữa (Bấm gáy), đóng gáy keo nhiệt, đóng gáy lò xo, khâu gáy chỉ.</p>
-                                </div>
-                                                </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <div data-rocket-location-hash="959eab9bed6ce08cd3477ce97bb2f9a1" class="an-pham-section">
+    <aside data-rocket-location-hash="959eab9bed6ce08cd3477ce97bb2f9a1" class="an-pham-section" aria-labelledby="dich-vu-khac">
         <div class="row row-small">
             <div class="col medium-12 small-12">
-                <h2 class="section-title section-title-center">
+                <h2 id="dich-vu-khac" class="section-title section-title-center">
                     <b></b>
                     <span class="section-title-main">Dịch vụ khác tại In Siêu Tốc VN</span>
                     <b></b>
@@ -3283,7 +3272,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-decal/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in decal tphcm tại In Siêu Tốc" decoding="async" data-lazy-srcset="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in decal tphcm tại In Siêu Tốc" decoding="async" srcset="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in decal tphcm tại In Siêu Tốc" decoding="async" srcset="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In decal</p>
@@ -3297,7 +3286,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-tem-nhan/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tem nhãn giá rẻ tại In Siêu Tốc" decoding="async" data-lazy-srcset="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg 800w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-768x576.jpg 768w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tem nhãn giá rẻ tại In Siêu Tốc" decoding="async" srcset="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg 800w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-768x576.jpg 768w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tem nhãn giá rẻ tại In Siêu Tốc" decoding="async" srcset="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg 800w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-768x576.jpg 768w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Tem Nhãn</p>
@@ -3311,7 +3300,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-hop-giay/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Nhiều hộp giấy vuông in họa tiết màu pastel đựng trà túi lọc" decoding="async" data-lazy-srcset="wp-content/uploads/2026/10/thumbnail-3.jpg 800w, wp-content/uploads/2026/10/thumbnail-3-768x576.jpg 768w, wp-content/uploads/2026/10/thumbnail-3-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2026/10/thumbnail-3.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2026/10/thumbnail-3.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Nhiều hộp giấy vuông in họa tiết màu pastel đựng trà túi lọc" decoding="async" srcset="wp-content/uploads/2026/10/thumbnail-3.jpg 800w, wp-content/uploads/2026/10/thumbnail-3-768x576.jpg 768w, wp-content/uploads/2026/10/thumbnail-3-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Nhiều hộp giấy vuông in họa tiết màu pastel đựng trà túi lọc" decoding="async" srcset="wp-content/uploads/2026/10/thumbnail-3.jpg 800w, wp-content/uploads/2026/10/thumbnail-3-768x576.jpg 768w, wp-content/uploads/2026/10/thumbnail-3-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/10/thumbnail-3.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Hộp Giấy</p>
@@ -3325,7 +3314,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-tui-giay-gia-re/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="512" height="462" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20512%20462'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in túi giấy" decoding="async" data-lazy-srcset="wp-content/uploads/2020/10/in-tui-giay.jpg 512w, wp-content/uploads/2020/10/in-tui-giay-510x460.jpg 510w" data-lazy-sizes="(max-width: 512px) 100vw, 512px" data-lazy-src="wp-content/uploads/2020/10/in-tui-giay.jpg" /><noscript><img width="512" height="462" src="wp-content/uploads/2020/10/in-tui-giay.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in túi giấy" decoding="async" srcset="wp-content/uploads/2020/10/in-tui-giay.jpg 512w, wp-content/uploads/2020/10/in-tui-giay-510x460.jpg 510w" sizes="(max-width: 512px) 100vw, 512px" /></noscript>                                            
+                                            <img loading="lazy" width="512" height="462" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in túi giấy" decoding="async" srcset="wp-content/uploads/2020/10/in-tui-giay.jpg 512w, wp-content/uploads/2020/10/in-tui-giay-510x460.jpg 510w" sizes="(max-width: 512px) 100vw, 512px" src="wp-content/uploads/2020/10/in-tui-giay.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Túi Giấy Giá Rẻ Tại TPHCM, In Túi Giấy Theo Yêu Cầu, In Nhanh, Lấy Liền</p>
@@ -3339,7 +3328,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-to-roi/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tờ rơi in siêu tốc" decoding="async" data-lazy-srcset="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tờ rơi in siêu tốc" decoding="async" srcset="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tờ rơi in siêu tốc" decoding="async" srcset="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In tờ rơi</p>
@@ -3353,7 +3342,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-bao-thu/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="1137" height="800" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201137%20800'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bao thư" decoding="async" data-lazy-srcset="wp-content/uploads/2021/03/in-bao-thu.jpg 1137w, wp-content/uploads/2021/03/in-bao-thu-510x359.jpg 510w, wp-content/uploads/2021/03/in-bao-thu-768x540.jpg 768w" data-lazy-sizes="(max-width: 1137px) 100vw, 1137px" data-lazy-src="wp-content/uploads/2021/03/in-bao-thu.jpg" /><noscript><img width="1137" height="800" src="wp-content/uploads/2021/03/in-bao-thu.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bao thư" decoding="async" srcset="wp-content/uploads/2021/03/in-bao-thu.jpg 1137w, wp-content/uploads/2021/03/in-bao-thu-510x359.jpg 510w, wp-content/uploads/2021/03/in-bao-thu-768x540.jpg 768w" sizes="(max-width: 1137px) 100vw, 1137px" /></noscript>                                            
+                                            <img loading="lazy" width="1137" height="800" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bao thư" decoding="async" srcset="wp-content/uploads/2021/03/in-bao-thu.jpg 1137w, wp-content/uploads/2021/03/in-bao-thu-510x359.jpg 510w, wp-content/uploads/2021/03/in-bao-thu-768x540.jpg 768w" sizes="(max-width: 1137px) 100vw, 1137px" src="wp-content/uploads/2021/03/in-bao-thu.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In bao thư</p>
@@ -3367,7 +3356,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-bia-ho-so-folder/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="1500" height="1020" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201500%201020'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bìa hồ sơ folder" decoding="async" data-lazy-srcset="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg 1500w, wp-content/uploads/2021/03/in-bia-ho-so-folder-510x347.jpg 510w, wp-content/uploads/2021/03/in-bia-ho-so-folder-768x522.jpg 768w" data-lazy-sizes="(max-width: 1500px) 100vw, 1500px" data-lazy-src="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg" /><noscript><img width="1500" height="1020" src="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bìa hồ sơ folder" decoding="async" srcset="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg 1500w, wp-content/uploads/2021/03/in-bia-ho-so-folder-510x347.jpg 510w, wp-content/uploads/2021/03/in-bia-ho-so-folder-768x522.jpg 768w" sizes="(max-width: 1500px) 100vw, 1500px" /></noscript>                                            
+                                            <img loading="lazy" width="1500" height="1020" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bìa hồ sơ folder" decoding="async" srcset="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg 1500w, wp-content/uploads/2021/03/in-bia-ho-so-folder-510x347.jpg 510w, wp-content/uploads/2021/03/in-bia-ho-so-folder-768x522.jpg 768w" sizes="(max-width: 1500px) 100vw, 1500px" src="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In bìa hồ sơ &#8211; Folder</p>
@@ -3381,7 +3370,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-bieu-mau-carbonless/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="600" height="400" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20600%20400'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" data-lazy-srcset="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg 600w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-510x340.jpg 510w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-300x200.jpg 300w" data-lazy-sizes="(max-width: 600px) 100vw, 600px" data-lazy-src="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg" /><noscript><img width="600" height="400" src="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" srcset="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg 600w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-510x340.jpg 510w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-300x200.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" /></noscript>                                            
+                                            <img loading="lazy" width="600" height="400" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" srcset="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg 600w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-510x340.jpg 510w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-300x200.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" src="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In biểu mẫu</p>
@@ -3395,7 +3384,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-giay-tieu-de-letterhead/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="1588" height="1592" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201588%201592'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in giấy tiêu đề letterhead" decoding="async" data-lazy-srcset="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg 1588w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-100x100.jpg 100w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-510x511.jpg 510w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-768x770.jpg 768w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-1532x1536.jpg 1532w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-120x120.jpg 120w" data-lazy-sizes="(max-width: 1588px) 100vw, 1588px" data-lazy-src="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg" /><noscript><img width="1588" height="1592" src="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in giấy tiêu đề letterhead" decoding="async" srcset="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg 1588w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-100x100.jpg 100w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-510x511.jpg 510w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-768x770.jpg 768w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-1532x1536.jpg 1532w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-120x120.jpg 120w" sizes="(max-width: 1588px) 100vw, 1588px" /></noscript>                                            
+                                            <img loading="lazy" width="1588" height="1592" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in giấy tiêu đề letterhead" decoding="async" srcset="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg 1588w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-100x100.jpg 100w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-510x511.jpg 510w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-768x770.jpg 768w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-1532x1536.jpg 1532w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-120x120.jpg 120w" sizes="(max-width: 1588px) 100vw, 1588px" src="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In giấy tiêu đề &#8211; Letterhead</p>
@@ -3409,7 +3398,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-gift-voucher/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="1999" height="1428" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201999%201428'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in gift voucher" decoding="async" data-lazy-srcset="wp-content/uploads/2021/03/in-gift-voucher.jpg 1999w, wp-content/uploads/2021/03/in-gift-voucher-510x364.jpg 510w, wp-content/uploads/2021/03/in-gift-voucher-768x549.jpg 768w, wp-content/uploads/2021/03/in-gift-voucher-1536x1097.jpg 1536w" data-lazy-sizes="(max-width: 1999px) 100vw, 1999px" data-lazy-src="wp-content/uploads/2021/03/in-gift-voucher.jpg" /><noscript><img width="1999" height="1428" src="wp-content/uploads/2021/03/in-gift-voucher.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in gift voucher" decoding="async" srcset="wp-content/uploads/2021/03/in-gift-voucher.jpg 1999w, wp-content/uploads/2021/03/in-gift-voucher-510x364.jpg 510w, wp-content/uploads/2021/03/in-gift-voucher-768x549.jpg 768w, wp-content/uploads/2021/03/in-gift-voucher-1536x1097.jpg 1536w" sizes="(max-width: 1999px) 100vw, 1999px" /></noscript>                                            
+                                            <img loading="lazy" width="1999" height="1428" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in gift voucher" decoding="async" srcset="wp-content/uploads/2021/03/in-gift-voucher.jpg 1999w, wp-content/uploads/2021/03/in-gift-voucher-510x364.jpg 510w, wp-content/uploads/2021/03/in-gift-voucher-768x549.jpg 768w, wp-content/uploads/2021/03/in-gift-voucher-1536x1097.jpg 1536w" sizes="(max-width: 1999px) 100vw, 1999px" src="wp-content/uploads/2021/03/in-gift-voucher.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Gift / Voucher</p>
@@ -3423,7 +3412,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-lich/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="1000" height="750" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201000%20750'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in lịch" decoding="async" data-lazy-srcset="wp-content/uploads/2021/03/in-lich.jpg 1000w, wp-content/uploads/2021/03/in-lich-510x383.jpg 510w, wp-content/uploads/2021/03/in-lich-768x576.jpg 768w" data-lazy-sizes="(max-width: 1000px) 100vw, 1000px" data-lazy-src="wp-content/uploads/2021/03/in-lich.jpg" /><noscript><img width="1000" height="750" src="wp-content/uploads/2021/03/in-lich.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in lịch" decoding="async" srcset="wp-content/uploads/2021/03/in-lich.jpg 1000w, wp-content/uploads/2021/03/in-lich-510x383.jpg 510w, wp-content/uploads/2021/03/in-lich-768x576.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /></noscript>                                            
+                                            <img loading="lazy" width="1000" height="750" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in lịch" decoding="async" srcset="wp-content/uploads/2021/03/in-lich.jpg 1000w, wp-content/uploads/2021/03/in-lich-510x383.jpg 510w, wp-content/uploads/2021/03/in-lich-768x576.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" src="wp-content/uploads/2021/03/in-lich.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In lịch</p>
@@ -3437,7 +3426,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-menu-thuc-don/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in menu chuyên nghiệp" decoding="async" data-lazy-srcset="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg 800w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-768x576.jpg 768w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in menu chuyên nghiệp" decoding="async" srcset="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg 800w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-768x576.jpg 768w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in menu chuyên nghiệp" decoding="async" srcset="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg 800w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-768x576.jpg 768w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In menu &#8211; thực đơn</p>
@@ -3451,7 +3440,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-name-card/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="800" height="600" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20600'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in name card in siêu tốc" decoding="async" data-lazy-srcset="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-510x383.jpg 510w" data-lazy-sizes="(max-width: 800px) 100vw, 800px" data-lazy-src="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg" /><noscript><img width="800" height="600" src="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in name card in siêu tốc" decoding="async" srcset="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" /></noscript>                                            
+                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in name card in siêu tốc" decoding="async" srcset="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In Name Card</p>
@@ -3465,7 +3454,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-phieu-bao-hanh/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="640" height="320" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20320'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in phiếu bảo hành" decoding="async" data-lazy-srcset="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg 640w, wp-content/uploads/2021/03/in-phieu-bao-hanh-510x255.jpg 510w" data-lazy-sizes="(max-width: 640px) 100vw, 640px" data-lazy-src="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg" /><noscript><img width="640" height="320" src="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in phiếu bảo hành" decoding="async" srcset="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg 640w, wp-content/uploads/2021/03/in-phieu-bao-hanh-510x255.jpg 510w" sizes="(max-width: 640px) 100vw, 640px" /></noscript>                                            
+                                            <img loading="lazy" width="640" height="320" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in phiếu bảo hành" decoding="async" srcset="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg 640w, wp-content/uploads/2021/03/in-phieu-bao-hanh-510x255.jpg 510w" sizes="(max-width: 640px) 100vw, 640px" src="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In phiếu bảo hành</p>
@@ -3479,7 +3468,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-poster/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="1357" height="1999" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201357%201999'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in poster" decoding="async" data-lazy-srcset="wp-content/uploads/2021/03/in-poster.jpg 1357w, wp-content/uploads/2021/03/in-poster-510x751.jpg 510w, wp-content/uploads/2021/03/in-poster-768x1131.jpg 768w, wp-content/uploads/2021/03/in-poster-1043x1536.jpg 1043w" data-lazy-sizes="(max-width: 1357px) 100vw, 1357px" data-lazy-src="wp-content/uploads/2021/03/in-poster.jpg" /><noscript><img width="1357" height="1999" src="wp-content/uploads/2021/03/in-poster.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in poster" decoding="async" srcset="wp-content/uploads/2021/03/in-poster.jpg 1357w, wp-content/uploads/2021/03/in-poster-510x751.jpg 510w, wp-content/uploads/2021/03/in-poster-768x1131.jpg 768w, wp-content/uploads/2021/03/in-poster-1043x1536.jpg 1043w" sizes="(max-width: 1357px) 100vw, 1357px" /></noscript>                                            
+                                            <img loading="lazy" width="1357" height="1999" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in poster" decoding="async" srcset="wp-content/uploads/2021/03/in-poster.jpg 1357w, wp-content/uploads/2021/03/in-poster-510x751.jpg 510w, wp-content/uploads/2021/03/in-poster-768x1131.jpg 768w, wp-content/uploads/2021/03/in-poster-1043x1536.jpg 1043w" sizes="(max-width: 1357px) 100vw, 1357px" src="wp-content/uploads/2021/03/in-poster.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In poster</p>
@@ -3493,7 +3482,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                     <a href="https://insieutoc.vn/in-ve-giu-xe/" rel="nofollow">
                                         <div class="image-box">
 
-                                            <img width="498" height="358" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20498%20358'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in vé giữ xe" decoding="async" data-lazy-src="wp-content/uploads/2021/03/in-ve-giu-xe.jpg" /><noscript><img width="498" height="358" src="wp-content/uploads/2021/03/in-ve-giu-xe.jpg" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in vé giữ xe" decoding="async" /></noscript>                                            
+                                            <img loading="lazy" width="498" height="358" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in vé giữ xe" decoding="async" src="wp-content/uploads/2021/03/in-ve-giu-xe.jpg" />                                            
                                         </div>
                                         <div class="product-info">
                                             <p class="product-name">In vé giữ xe</p>
@@ -3506,7 +3495,7 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                                         </div>
             </div>
         </div>
-    </div>
+    </aside>
 
 
 
@@ -3538,13 +3527,13 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
 	<li><a href="https://insieutoc.vn/hub-page/">Tổng hợp bài viết hay về in ấn</a></li>
 </ul>
 
-<a href="http://online.gov.vn/Home/WebDetails/32867"  target="_blank">
-    <img width="600" height="227" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20600%20227'%3E%3C/svg%3E" style="max-width: 150px" data-lazy-src="wp-content/uploads/2020/10/logoSaleNoti.png"><noscript><img width="600" height="227" src="wp-content/uploads/2020/10/logoSaleNoti.png" style="max-width: 150px"></noscript>
+<a href="http://online.gov.vn/Home/WebDetails/32867" target="_blank" rel="noopener">
+    <img loading="lazy" alt="Đã thông báo Bộ Công Thương" width="600" height="227" style="max-width: 150px" src="wp-content/uploads/2020/10/logoSaleNoti.png">
 </a>
 
 <div class="dmca-badge none">
-    <a href="https://www.dmca.com/Protection/Status.aspx?ID=0d5719a0-4d11-4a92-a181-b289339a5449&amp;refurl=https://insieutoc.vn/in-decal-7-mau/" title="Content Protection by DMCA.com" class="dmca-badge"  target="_blank">
-        <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Content Protection by DMCA.com" data-lazy-src="https://images.dmca.com/Badges/dmca-badge-w100-5x1-03.png?ID=0d5719a0-4d11-4a92-a181-b289339a5449"><noscript><img src="https://images.dmca.com/Badges/dmca-badge-w100-5x1-03.png?ID=0d5719a0-4d11-4a92-a181-b289339a5449" alt="Content Protection by DMCA.com"></noscript>
+    <a href="https://www.dmca.com/Protection/Status.aspx?ID=0d5719a0-4d11-4a92-a181-b289339a5449&amp;refurl=https://insieutoc.vn/in-decal-7-mau/" title="Content Protection by DMCA.com" class="dmca-badge"  target="_blank" rel="noopener">
+        <img loading="lazy" width="100" height="20" alt="Content Protection by DMCA.com" src="https://images.dmca.com/Badges/dmca-badge-w100-5x1-03.png?ID=0d5719a0-4d11-4a92-a181-b289339a5449">
     </a>
     <script type="text/rocketlazyloadscript" data-minify="1" data-rocket-src="wp-content/cache/min/1/Badges/DMCABadgeHelper.min.js?ver=1795678308" data-rocket-defer defer></script>
 </div></div></div><div id="custom_html-12" class="widget_text col pb-0 widget widget_custom_html"><span class="widget-title">Chính sách</span><div class="is-divider small"></div><div class="textwidget custom-html-widget"><ul>
@@ -3674,7 +3663,7 @@ jQuery( document ).ready(function($){
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23955"><a href="https://insieutoc.vn/lien-he/">Liên hệ</a></li>
 <li class="html custom html_topbar_right"><div>
 <a href="tel:0903.79.68.29">
-<img width="31" height="31" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2031%2031'%3E%3C/svg%3E" alt="" data-lazy-src="wp-content/uploads/2021/11/phone-icon.png"><noscript><img width="31" height="31" src="wp-content/uploads/2021/11/phone-icon.png" alt=""></noscript>
+<img loading="lazy" width="31" height="31" alt="" src="wp-content/uploads/2021/11/phone-icon.png">
 0903.79.68.29
 </a>
 </div></li>			</ul>
@@ -3713,8 +3702,8 @@ jQuery( document ).ready(function($){
   theme_color="#DD9933">
       </div>
 <div data-rocket-location-hash="130c78b50c0c7726b2b7a9fa1f70125d" class="zalo-custom">
-   <a href="https://zalo.me/0909229158" target="_blank">
-      <img width="50" height="50" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" alt="zalo" data-lazy-src="wp-content/uploads/2022/01/Logo-1.png"><noscript><img width="50" height="50" src="wp-content/uploads/2022/01/Logo-1.png" alt="zalo"></noscript>
+   <a href="https://zalo.me/0909229158" target="_blank" rel="noopener">
+      <img loading="lazy" width="50" height="50" alt="zalo" src="wp-content/uploads/2022/01/Logo-1.png">
    </a>
 </div>
             <div data-rocket-location-hash="e3a3ecb15ae6ce8af3ef6b077a4f92aa" class="progress-wrap btn-right-side">
@@ -3861,7 +3850,7 @@ var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax
 										   style="background: #007ff7" >
 										
 																					<a class="social-link-custom_one" href="https://zalo.me/0903796829"   target="_blank" rel="noopener"  data-url="https://zalo.me/0903796829" data-tab-setting = 'hover'  data-mobile-behavior="disable" data-flyout="enable" title="Zalo 1">
-																					<img width="90" height="90" class="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E"alt="Custom channel" data-lazy-src="wp-content/uploads/2024/12/zalo-1.png"/><noscript><img width="90" height="90" class="" src="wp-content/uploads/2024/12/zalo-1.png"alt="Custom channel"/></noscript>
+																					<img loading="lazy" width="90" height="90" class=""alt="Custom channel" src="wp-content/uploads/2024/12/zalo-1.png"/>
 																					</a>
 																			</span>									
 																	<span class="mystickyelements-social-text " style= "background: #007ff7;" >
@@ -3878,7 +3867,7 @@ var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax
 		<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
 if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
 images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
-if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img loading="lazy" src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360">',a='<button class="play" aria-label="Play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script>
 <script>var rocket_beacon_data = {"ajax_url":"https:\/\/insieutoc.vn\/wp-admin\/admin-ajax.php","nonce":"f31bfe2918","url":"https:\/\/insieutoc.vn\/in-catalogue","is_mobile":false,"width_threshold":1600,"height_threshold":700,"delay":500,"debug":null,"status":{"atf":true,"lrc":true,"preconnect_external_domain":true},"elements":"img, video, picture, p, main, div, li, svg, section, header, span","lrc_threshold":1800,"preconnect_external_domain_elements":["link","script","iframe"],"preconnect_external_domain_exclusions":["static.cloudflareinsights.com","rel=\"profile\"","rel=\"preconnect\"","rel=\"dns-prefetch\"","rel=\"icon\""]}</script><script data-name="wpr-wpr-beacon" src='wp-content/plugins/wp-rocket/assets/js/wpr-beacon.min.js' async></script><script id="ist-ct-feat5-js">
 /* CHANGE #ct-feat5: dựng lại slider Ấn phẩm nổi bật sau khi theme dựng (theme cố định 3 thẻ) */
 (function () {
