@@ -76,3 +76,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: accordion "Vì sao cần in catalogue" **dùng lại 6 icon cũ** (sao, danh sách, giỏ hàng, nhãn giá, thanh trượt, lưới) trong ô bo góc xanh nhạt thay vòng dấu tích; dòng đang mở ô icon nền xanh, icon trắng (`s2_icon_fix.py`). Ảnh hội chợ (attachment_34226) **bỏ caption, giữ alt** (`fig_nocap_fix.py <id>` — script dùng chung cho ảnh khác).
 - 08/12/2026: accordion "Vì sao cần in" **icon nhỏ lại**: ô 42→34px (mobile 36→30), icon 22→17px (mobile 19→15), mô tả lùi 68px thẳng tiêu đề. Script `s2_icon_small_fix.py`.
 - 08/12/2026: accordion "Vì sao cần in" — tiêu đề 6 lý do **bỏ H3**, dùng `<strong>` (đúng thẻ gốc trên live), giao diện giữ (17px, đậm 700, #0B4FA8). Script `s2_noh3_fix.py`.
+- 08/12/2026: "Vì sao cần in" — ảnh cột phải **căn giữa dọc theo cột accordion** (≥850px, thôi dính), tự căn lại khi mở/đóng dòng. Script `s2_img_center_fix.py`.
