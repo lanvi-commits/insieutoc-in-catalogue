@@ -2621,6 +2621,17 @@ section.ist-vs-blk.ist-vs-alt{background:var(--brand-panel); border-top-color:tr
 html.ist-toc-pinned #header .header-wrapper.stuck{transform:translateY(-110%)!important; box-shadow:none!important; pointer-events:none}
 @media (prefers-reduced-motion:reduce){ .ist-toc, .ist-toc-btn, #header .header-wrapper{transition:none} .ist-toc .ist-toc-list{scroll-behavior:auto} }
 </style>
+<style id="ist-toc-pill-css">
+/* CHANGE #ct-toc-pill: mục đang đọc = viên bo tròn nền xanh nhạt (user 08/12) */
+.ist-toc .ist-toc-list{gap:4px; padding:8px 0}
+.ist-toc-list a{padding:8px 16px; border-radius:999px; transition:background-color .2s ease-out, color .2s ease-out}
+.ist-toc-list a::after{content:none}
+.ist-toc-list a:hover{background:#F2F7FD}
+.ist-toc-list a[aria-current="true"]{background:#E3EEFC; color:var(--brand-primary-dark); font-weight:600}
+.ist-toc-list a:focus-visible{outline-offset:2px; border-radius:999px}
+@media (max-width:767px){ .ist-toc .ist-toc-list{padding:6px 0} .ist-toc-list a{padding:7px 12px} }
+@media (prefers-reduced-motion:reduce){ .ist-toc-list a{transition:none} }
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
