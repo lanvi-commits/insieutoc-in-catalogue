@@ -119,3 +119,7 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: Dịch vụ khác — **bỏ rel="nofollow"** ở 16 link, **bỏ 2 nút Chi tiết / Báo giá**; link tiêu đề phủ cả thẻ (bấm chỗ nào trên thẻ cũng mở trang dịch vụ), dải tối đáy thấp lại. Script `dv_simple_fix.py`.
 - 08/12/2026: "Vì sao nên đặt in tại xưởng" — **gọn hơn để vừa 1 màn hình** (desktop): đệm dòng 16→11px, tiêu đề 18→16,5px, mô tả 15px, bớt khoảng dưới lead và trên nút. Khối cao 583–667px tùy mục mở (trước 687–814): vừa 1440×900 / 1920×1080 với mọi mục; 1366×768 vừa khi mở mục 1, mục dài nhất thừa ~67px. Script `wc_compact_fix.py`.
 - 08/12: Quy cách › 2. Kích thước in catalogue — đoạn mở đầu dưới tiêu đề desktop (≥850px) 15px (trước 16px); mobile giữ 16px; các tab khác không đổi (`spec_lead15_fix.py`).
+- 08/12: Quy cách › 4. Công nghệ in — đoạn mở đầu dưới tiêu đề desktop 15px; mobile giữ 16px (`cnin_lead15_fix.py`).
+- 08/12: Quy cách › 2. Kích thước — gọn trên 1 màn hình desktop: tab + khung 840 → 725px (vừa 1440×900). Chữ giữ nguyên; thu khoảng đệm, hình khổ giấy thu cùng tỉ lệ 0,68, chữ 4 thẻ 14,5px, 2 đoạn cuối 15px; mobile giữ nguyên (`size_fit_fix.py`).
+- 08/12: Cần lưu ý — 5 thẻ có hiệu ứng rê chuột: nhấc 4px, viền + bóng xanh lá, ô icon nền đặc; tắt khi không có chuột / giảm chuyển động (`checks_hover_fix.py`).
+- 08/12: Dịch vụ khác — rê chuột / focus hiện mô tả (nguyên văn từ thẻ trang chủ) + dải tối dâng cao; mobile/cảm ứng giữ chỉ tiêu đề (`dv_desc_fix.py`).
