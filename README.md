@@ -115,3 +115,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: Quy cách > Gia công sau in — **2 cột đều: chữ | ảnh**; 4 công đoạn (Cắt xén / Cán màng / Đóng cuốn / Phủ UV) từ thẻ có icon → **danh sách đánh số thường**, chữ giữ nguyên. Script `gcsi_fix.py`.
 - 08/12/2026: caption ảnh 6 loại catalogue **cách viền thẻ** (đệm 12px trên, 16px trái/phải/dưới). Script `cap_pad_fix.py`.
 - 08/12/2026: Quy cách > Công nghệ in — **bỏ ảnh máy in offset Komori Lithrone G37** (34236, kèm chú thích); đoạn "Ngoài ra…" trải hết chiều ngang. Script `img_rm_34236_fix.py`.
+- 08/12/2026: ảnh khối In số lượng ít **thêm logo watermark In Siêu Tốc** góc trên-trái như các ảnh khác (ghép logo header `2024/12/Logo.gif`, rộng 26% ảnh) → file mới `2020/10/in-catalogue-tphcm-insieutoc.jpg`, ảnh gốc giữ nguyên; khung neo trái-trên để không cắt logo. Script `logo_wm_fix.py` (cần Pillow, chạy python3 thường).
