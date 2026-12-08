@@ -104,3 +104,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: Quy trình đặt in — **bỏ ảnh infographic quy trình 4 bước** (34246, kèm chú thích). Script `img_rm_34246_fix.py`.
 - 08/12/2026: **mọi H2 in hoa** (13 H2: bảng giá + 11 block + Dịch vụ khác) bằng text-transform, chữ HTML giữ nguyên. Script `h2_upper_fix.py`.
 - 08/12/2026: **hiệu ứng zoom cho mọi ảnh nội dung** như trang chủ (rê chuột phóng 1.04 trong 0,5s, khung giữ nguyên; chỉ máy có chuột, tắt khi giảm chuyển động). Script `img_zoom_fix.py`.
+- 08/12/2026: Cần lưu ý gì khi đặt in — **5 thẻ trên 1 dòng** (≥1024px; dưới đó giữ bố cục cũ). Script `checks5_fix.py`.
