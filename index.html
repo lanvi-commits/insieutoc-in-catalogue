@@ -2174,6 +2174,20 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-ct-fdots span.is-on{width:16px}
 }
 </style>
+<style id="ist-ct-intro-css">
+/* CHANGE #ct-intro: mở bài trong hero — đoạn 1 + "Xem thêm" (user 08/12) */
+.ist-ct-hero .ist-ct-lead{margin-bottom:12px}
+.ist-ct-lead p{margin:0 0 10px; font-size:inherit; line-height:inherit; color:inherit}
+.ist-ct-lead > p:last-of-type, .ist-ct-more p:last-child{margin-bottom:0}
+.ist-ct-more{margin-top:10px}
+.ist-ct-more-btn{display:inline-flex; align-items:center; gap:6px; min-height:44px; margin:0; padding:0; border:0; background:none; box-shadow:none; color:var(--brand-primary-dark); font:inherit; font-size:15px; font-weight:700; text-transform:none; letter-spacing:0; cursor:pointer}
+.ist-ct-more-btn:hover{color:var(--brand-primary); background:none}
+.ist-ct-more-btn:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px; border-radius:4px}
+.ist-ct-more-btn svg{width:18px; height:18px; transition:transform .2s ease-out}
+.ist-ct-more-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+@media (max-width:767px){ .ist-ct-more-btn{font-size:14px} }
+@media (prefers-reduced-motion:reduce){ .ist-ct-more-btn svg{transition:none} }
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2395,7 +2409,14 @@ sales.insieutoc@gmail.com
     <div class="ist-ct-text">
       <p class="ist-ct-rating"><span class="ist-g"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="ist-g-label">Đánh giá Google</span></span><span class="ist-score"><span>Điểm <strong>5,0/5</strong> (<a href="https://maps.app.goo.gl/TiiY1ZoHibLPGK7Q7" target="_blank" rel="nofollow noopener" aria-label="364 lượt đánh giá trên Google Maps (mở tab mới)">364 lượt đánh giá</a>)</span><span class="ist-stars" aria-hidden="true">★★★★★</span></span></p>
       <h1 id="ist-ct-h1" class="main-title">In Catalogue giá rẻ, số lượng ít tại TPHCM</h1><!-- CHANGE #ct-h1: user 08/12 -->
-      <p class="ist-ct-lead">In Siêu Tốc chuyên nhận in catalogue đáp ứng mọi nhu cầu từ số lượng ít (1 cuốn) đến số lượng lớn chạy máy Offset. Chúng tôi đảm bảo sản phẩm in ấn sắc nét, đúng tiến độ với chi phí tối ưu, mang đến cho bạn giải pháp in catalogue chuyên nghiệp và linh hoạt!</p>
+      <div class="ist-ct-lead"><!-- CHANGE #ct-intro: 3 đoạn mở bài chuyển từ thân bài lên hero (user 08/12) -->
+        <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói cho doanh nghiệp, bao gồm thiết kế file, in offset cho số lượng lớn hoặc in kỹ thuật số cho số lượng ít, gia công đóng cuốn và giao hàng tận nơi.</p>
+        <div id="ist-ct-more" class="ist-ct-more" hidden>
+          <p>In Siêu Tốc nhận in catalogue cho nhiều ngành hàng như thời trang, nội thất, spa&#8230; với đa dạng khổ in, chất liệu giấy và kiểu đóng cuốn. Giá in catalogue dao động từ 14.150đ/cuốn đến 70.700đ/cuốn, phụ thuộc vào số trang, số lượng, kích thước, loại giấy, công nghệ in và phương pháp gia công. Số lượng in càng lớn, đơn giá mỗi cuốn càng giảm. In Siêu Tốc cũng nhận in số lượng ít, kể cả 1 cuốn bằng công nghệ in kỹ thuật số, đồng thời hỗ trợ in lấy nhanh trong ngày tại TP.HCM giúp khách hàng tiết kiệm chi phí và chủ động thời gian nhận hàng.</p>
+          <p>Với hơn 10 năm hoạt động, thành lập từ ngày 15/01/2015, In Siêu Tốc đã hoàn thành hơn 200.000 đơn hàng và phục vụ trên 50.000 khách hàng. Bài viết dưới đây sẽ giúp bạn tìm hiểu các loại catalogue, bảng giá, quy cách in, cách đặt đơn số lượng ít, dịch vụ in lấy nhanh và những mẫu catalogue thực tế do In Siêu Tốc thực hiện.</p>
+        </div>
+        <button type="button" class="ist-ct-more-btn" aria-expanded="false" aria-controls="ist-ct-more"><span>Xem thêm</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
       <ul class="ist-ct-trust"><!-- CHANGE #ct-trust: 4 trust badge + tooltip, câu lấy từ thân trang (user 08/12) -->
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>In từ 1 cuốn</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-1" aria-label="Chi tiết: In từ 1 cuốn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-1">In Siêu Tốc nhận in số lượng ít, kể cả 1 cuốn bằng công nghệ in kỹ thuật số.</span></span></li>
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lấy nhanh trong ngày</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-2" aria-label="Chi tiết: Lấy nhanh trong ngày"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-2">In kỹ thuật số có thể lấy ngay trong ngày tại TP.HCM. Sản xuất tiêu chuẩn tại xưởng khoảng 2–4 ngày làm việc; cần gấp, kỹ thuật viên sẽ kiểm tra lịch máy và xác nhận thời gian trả hàng.</span></span></li>
@@ -2525,9 +2546,6 @@ sales.insieutoc@gmail.com
 
                 <div class="why-scroll">
 <article class="ist-ct-article">
-                    <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói cho doanh nghiệp, bao gồm thiết kế file, in offset cho số lượng lớn hoặc in kỹ thuật số cho số lượng ít, gia công đóng cuốn và giao hàng tận nơi.</p>
-<p>In Siêu Tốc nhận in catalogue cho nhiều ngành hàng như thời trang, nội thất, spa&#8230; với đa dạng khổ in, chất liệu giấy và kiểu đóng cuốn. Giá in catalogue dao động từ 14.150đ/cuốn đến 70.700đ/cuốn, phụ thuộc vào số trang, số lượng, kích thước, loại giấy, công nghệ in và phương pháp gia công. Số lượng in càng lớn, đơn giá mỗi cuốn càng giảm. In Siêu Tốc cũng nhận in số lượng ít, kể cả 1 cuốn bằng công nghệ in kỹ thuật số, đồng thời hỗ trợ in lấy nhanh trong ngày tại TP.HCM giúp khách hàng tiết kiệm chi phí và chủ động thời gian nhận hàng.</p>
-<p>Với hơn 10 năm hoạt động, thành lập từ ngày 15/01/2015, In Siêu Tốc đã hoàn thành hơn 200.000 đơn hàng và phục vụ trên 50.000 khách hàng. Bài viết dưới đây sẽ giúp bạn tìm hiểu các loại catalogue, bảng giá, quy cách in, cách đặt đơn số lượng ít, dịch vụ in lấy nhanh và những mẫu catalogue thực tế do In Siêu Tốc thực hiện.</p>
 <figure id="attachment_34224" aria-describedby="caption-attachment-34224" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34224" alt="In catalogue theo yêu cầu tại TP.HCM với bìa catalogue" width="800" height="600" srcset="wp-content/uploads/2026/11/Thumbnail.jpg 800w, wp-content/uploads/2026/11/Thumbnail-768x576.jpg 768w, wp-content/uploads/2026/11/Thumbnail-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/Thumbnail.jpg" /><figcaption id="caption-attachment-34224" class="wp-caption-text">Catalogue bìa mềm in offset nhiều màu, thiết kế riêng theo từng thương hiệu.</figcaption></figure>
 <section class="ist-ct-sec" aria-labelledby="catalogue-la-gi"><h2 id="catalogue-la-gi"><strong>Catalogue là gì?</strong></h2>
 <p><strong>Catalogue là ấn phẩm nhiều trang được đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ và trình bày bằng hình ảnh, thông tin theo bố cục rõ ràng, giúp khách hàng dễ dàng tra cứu</strong>.</p>
@@ -4007,6 +4025,19 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     }
     render();
   }, 400);
+})();
+</script>
+<script id="ist-ct-intro-js">
+/* CHANGE #ct-intro: nút Xem thêm / Thu gọn mở bài hero */
+(function(){
+  var b=document.querySelector('.ist-ct-more-btn'), box=document.getElementById('ist-ct-more');
+  if(!b||!box) return;
+  b.addEventListener('click',function(){
+    var open=b.getAttribute('aria-expanded')!=='true';
+    b.setAttribute('aria-expanded', open?'true':'false');
+    box.hidden=!open;
+    b.querySelector('span').textContent=open?'Thu gọn':'Xem thêm';
+  });
 })();
 </script>
 </body>
