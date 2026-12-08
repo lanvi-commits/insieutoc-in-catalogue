@@ -18,3 +18,7 @@ Kiểm 08/12/2026: chiều cao desktop 1366px = 32.951px, mobile 390px = 39.988p
 ## Sửa trang
 
 Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
+
+## Đã chỉnh
+
+- 08/12/2026: bỏ khối **Mẫu thiết kế** (slider 8 ảnh giữa "Ấn phẩm nổi bật" và khung nội dung chính). JS theme vẫn gọi slick trên `.design-slide` nhưng không còn phần tử nên không lỗi. Trang ngắn lại 453px desktop / 386px mobile. Script `mau_fix.py` (ngoài repo, chạy sau `patch.py`).
