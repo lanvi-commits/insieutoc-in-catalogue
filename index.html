@@ -3909,6 +3909,37 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeTips(); });
 })();
 </script>
+<script id="ist-ct-feat-auto-js">
+/* CHANGE #ct-feat-auto: Ấn phẩm nổi bật tự trượt 5s, hết quay về đầu */
+(function () {
+  var el = document.querySelector('#an-pham-noi-bat .product-slide');
+  if (!el || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  var DELAY = 5000, REST = 8000, hover = false, visible = true, auto = false, lastManual = 0;
+  el.addEventListener('mouseenter', function () { hover = true; });
+  el.addEventListener('mouseleave', function () { hover = false; });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }, { threshold: 0.3 }).observe(el);
+  }
+  var boundTo = null;  /* feat5_fix unslick + slick lại → instance mới, gắn lại handler */
+  function bind(s) {
+    if (boundTo === s || !window.jQuery) return;
+    boundTo = s;
+    jQuery(el).off('beforeChange.istauto').on('beforeChange.istauto', function () { if (!auto) lastManual = Date.now(); });
+  }
+  setInterval(function () {
+    var s = el.slick;
+    if (!s || !el.classList.contains('slick-initialized')) return;
+    bind(s);
+    if (hover || !visible || document.hidden) return;
+    if (el.querySelector(':focus-visible')) return;
+    if (Date.now() - lastManual < REST) return;
+    var last = Math.max(0, s.slideCount - s.options.slidesToShow);
+    auto = true;
+    if (s.currentSlide >= last) s.slickGoTo(0); else s.slickNext();
+    auto = false;
+  }, DELAY);
+})();
+</script>
 </body>
 
 </html>
