@@ -2358,7 +2358,7 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
 .ist-vs ul > li, .ist-vs ol > li{list-style:none}
 .ist-vs figure.wp-caption figcaption{font-style:normal; background:none}
 /* mỗi H2 = 1 block riêng của trang (user 08/12 "đừng để chung 1 block") */
-section.ist-vs-blk{display:block; margin:0; padding:48px 0; border-top:1px solid var(--brand-line); background:var(--brand-surface); scroll-margin-top:90px}
+section.ist-vs-blk{display:block; margin:0; padding:32px 0; border-top:1px solid var(--brand-line); background:var(--brand-surface); scroll-margin-top:90px}  /* CHANGE #ct-sec-gap: 48→32px, bớt khoảng trắng giữa section (user 08/12) */
 section.ist-vs-blk .col{padding-bottom:0}
 .ist-vs-in{padding:0 20px}  /* thẳng hàng chữ với khối bảng giá (.why-scroll lề 20px) */
 section.ist-vs-blk.ist-vs-alt{background:var(--brand-panel); border-top-color:transparent}
@@ -2537,7 +2537,7 @@ section.ist-vs-blk.ist-vs-alt{background:var(--brand-panel); border-top-color:tr
   .ist-vs-step-n{flex:none; margin:0}
 }
 @media (max-width:767px){
-  section.ist-vs-blk{padding:32px 0}
+  section.ist-vs-blk{padding:24px 0}  /* CHANGE #ct-sec-gap: bớt khoảng trắng giữa section (user 08/12) */
   .ist-vs ul.ist-vs-c2, .ist-vs ul.ist-vs-checks, .ist-vs ul.ist-vs-req{grid-template-columns:minmax(0,1fr)}
   .ist-vs ol.ist-vs-specnav{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ist-vs-gallery{grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
