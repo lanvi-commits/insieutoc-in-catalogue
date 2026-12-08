@@ -2083,6 +2083,34 @@ table th, table td {
 @media (max-width:768px){#an-pham-noi-bat .ist-ct-feat-title{margin-bottom:20px}}  /* như .an-pham-section .section-title của theme */
 @media (max-width:549px){#an-pham-noi-bat .ist-ct-feat-title{font-size:1.2em}}    /* như h2 của Flatsome */
 </style>
+<style id="ist-ct-trust-css">
+/* CHANGE #ct-zalo-text: nút Zalo nền trắng, viền xanh, chữ xanh đậm, không icon (ảnh mẫu user 08/12) */
+.ist-ct-hero .ist-ct-zalo{background:#FFFFFF; border-color:var(--brand-primary); color:var(--brand-primary-dark)}
+.ist-ct-hero .ist-ct-zalo:hover, .ist-ct-hero .ist-ct-zalo:focus-visible{background:#F2F8FF; color:var(--brand-primary-dark)}
+/* CHANGE #ct-trust: 4 badge 2 cột dưới nút CTA */
+.ist-ct-trust{--brand-ok:#1A9E5C; --brand-muted:#5B6470; list-style:none; display:grid; grid-template-columns:repeat(2, max-content); gap:12px 32px; margin:22px 0 0; padding:0}
+.ist-ct-trust li{display:flex; align-items:center; gap:8px; margin:0; font-size:15px; font-weight:700; line-height:1.3; color:var(--brand-ink)}
+.ist-ct-trust .ist-ct-check{flex:none; width:22px; height:22px; color:var(--brand-ok)}
+.ist-ct-tip{position:relative; display:inline-flex; margin-left:-2px}
+.ist-ct-tip button{display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; min-height:0; margin:0; padding:0; border:0; border-radius:50%; background:transparent; color:var(--brand-muted); cursor:help; box-shadow:none}
+.ist-ct-tip button:hover{color:var(--brand-primary)}
+.ist-ct-tip button:focus-visible{outline:2px solid var(--brand-primary); outline-offset:1px}
+.ist-ct-tip button svg{width:16px; height:16px}
+.ist-ct-tip [role=tooltip]{position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(calc(-50% + var(--tip-dx, 0px))); width:260px; max-width:calc(100vw - 16px); padding:10px 12px; border-radius:10px; background:var(--brand-ink); color:#FFFFFF; font-size:13px; font-weight:400; line-height:1.5; text-align:left; opacity:0; visibility:hidden; pointer-events:none; z-index:20; transition:opacity .15s ease-out}
+.ist-ct-tip:hover [role=tooltip], .ist-ct-tip button:focus-visible + [role=tooltip], .ist-ct-tip.is-open [role=tooltip]{opacity:1; visibility:visible}
+@media (max-width:1023px){
+  .ist-ct-trust{grid-template-columns:1fr; gap:10px; margin-top:18px}
+  .ist-ct-trust li{font-size:14px}
+}
+@media (max-width:767px){
+  /* nút Zalo có chữ → 2 nút xếp dọc, rộng hết (thay 1 hàng + Zalo chỉ icon) */
+  .ist-ct-hero .ist-ct-acts{flex-direction:column}
+  .ist-ct-hero .ist-ct-btn{width:100%}
+  .ist-ct-hero .ist-ct-zalo{flex:none; padding:0 22px}
+  /* 1 cột: 2 cột ở 390px làm "Giá từ 14.150đ/cuốn" gãy dòng */
+  .ist-ct-trust{order:3; grid-template-columns:1fr; gap:8px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2305,8 +2333,14 @@ sales.insieutoc@gmail.com
       <p class="ist-ct-lead">In Siêu Tốc chuyên nhận in catalogue đáp ứng mọi nhu cầu từ số lượng ít (1 cuốn) đến số lượng lớn chạy máy Offset. Chúng tôi đảm bảo sản phẩm in ấn sắc nét, đúng tiến độ với chi phí tối ưu, mang đến cho bạn giải pháp in catalogue chuyên nghiệp và linh hoạt!</p>
       <div class="ist-ct-acts">
         <a class="ist-ct-btn ist-ct-quote" href="tel:0903796829"><i class="icon-phone" aria-hidden="true"></i>Báo giá: 0903 79 68 29</a>
-        <a class="ist-ct-btn ist-ct-zalo" href="https://zalo.me/0903796829" target="_blank" rel="noopener"><img src="wp-content/uploads/2024/12/zalo-1.png" width="30" height="30" alt=""><span class="ist-ct-zalo-text">Chat Zalo</span></a>
+        <a class="ist-ct-btn ist-ct-zalo" href="https://zalo.me/0903796829" target="_blank" rel="noopener">Chat Zalo nhận báo giá</a><!-- CHANGE #ct-zalo-text: theo ảnh mẫu user 08/12 -->
       </div>
+      <ul class="ist-ct-trust"><!-- CHANGE #ct-trust: 4 trust badge + tooltip, câu lấy từ thân trang (user 08/12) -->
+        <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>In từ 1 cuốn</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-1" aria-label="Chi tiết: In từ 1 cuốn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-1">In Siêu Tốc nhận in số lượng ít, kể cả 1 cuốn bằng công nghệ in kỹ thuật số.</span></span></li>
+        <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lấy nhanh trong ngày</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-2" aria-label="Chi tiết: Lấy nhanh trong ngày"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-2">In kỹ thuật số có thể lấy ngay trong ngày tại TP.HCM. Sản xuất tiêu chuẩn tại xưởng khoảng 2–4 ngày làm việc; cần gấp, kỹ thuật viên sẽ kiểm tra lịch máy và xác nhận thời gian trả hàng.</span></span></li>
+        <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Giá từ 14.150đ/cuốn</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-3" aria-label="Chi tiết: Giá từ 14.150đ/cuốn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-3">Catalogue A4 từ 14.150đ đến 70.700đ/cuốn khi in 200 cuốn, tuỳ số trang, giấy, công nghệ in và gia công.</span></span></li>
+        <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Đổi khi có lỗi in</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-4" aria-label="Chi tiết: Đổi khi có lỗi in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-4">In Siêu Tốc bảo hành thành phẩm và hỗ trợ đổi khi có lỗi in.</span></span></li>
+      </ul>
     </div>
     <figure class="ist-ct-media"><img src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM_.jpg" width="800" height="600" alt="Catalogue nội thất bìa đen vàng với trang ruột xếp lưới ảnh sản phẩm giường" fetchpriority="high" decoding="async"></figure>
   </div>
@@ -3858,6 +3892,25 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
   var obs = new MutationObserver(redo);
   obs.observe(el, { attributes: true, attributeFilter: ['class'] });
   redo();
+})();
+</script>
+<script id="ist-ct-tip-js">
+/* CHANGE #ct-trust: tooltip không tràn màn hình; chạm để mở trên mobile, Esc / chạm ngoài để đóng (như trang Giới thiệu) */
+(function(){
+  var tips=[].slice.call(document.querySelectorAll('.ist-ct-tip'));
+  function fit(tp){ var b=tp.querySelector('[role=tooltip]'); b.style.setProperty('--tip-dx','0px');
+    var r=b.getBoundingClientRect(), dx=0, m=8;
+    if(r.right>innerWidth-m) dx=innerWidth-m-r.right; if(r.left+dx<m) dx=m-r.left;
+    b.style.setProperty('--tip-dx', dx+'px'); }
+  function closeTips(except){ tips.forEach(function(x){ if(x!==except) x.classList.remove('is-open'); }); }
+  tips.forEach(function(tp){
+    tp.addEventListener('mouseenter',function(){ fit(tp); });
+    var btn=tp.querySelector('button');
+    btn.addEventListener('focus',function(){ fit(tp); });
+    btn.addEventListener('click',function(e){ e.stopPropagation(); closeTips(tp); if(tp.classList.toggle('is-open')) fit(tp); });
+  });
+  document.addEventListener('click',function(){ closeTips(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeTips(); });
 })();
 </script>
 </body>
