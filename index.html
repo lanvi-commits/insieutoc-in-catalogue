@@ -2213,6 +2213,20 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
 #an-pham-noi-bat .product-slide .product-item .product-info h2.product-name{padding:0; letter-spacing:normal; text-transform:none; font-family:inherit; text-align:center}
 @media (max-width:767px){ #an-pham-noi-bat .ist-ct-feat-title .section-title-main{font-size:16px!important} }
 </style>
+<style id="ist-ct-trust-m3-css">
+/* CHANGE #ct-trust-m3: mobile lưới 2 cột thẳng hàng, đổi chỗ 2 badge hàng dưới (user 08/12) */
+@media (max-width:767px){
+  .ist-ct-hero .ist-ct-trust{display:grid; grid-template-columns:repeat(2, max-content); justify-content:space-between; gap:8px 6px}
+  .ist-ct-hero .ist-ct-trust li{font-size:12px; gap:4px}
+  .ist-ct-hero .ist-ct-trust li:nth-child(3){order:4}
+  .ist-ct-hero .ist-ct-trust li:nth-child(4){order:3}
+}
+@media (max-width:389px){
+  .ist-ct-hero .ist-ct-trust{column-gap:4px}
+  .ist-ct-hero .ist-ct-tip button{width:20px; height:20px}
+  .ist-ct-hero .ist-ct-tip button svg{width:14px; height:14px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
