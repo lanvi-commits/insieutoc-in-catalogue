@@ -2314,6 +2314,20 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-ct-pb-side{position:static; order:-1}
 }
 </style>
+<style id="ist-ct-price-scroll-css">
+/* CHANGE #ct-price-scroll: khung bảng cố định cao, cuộn dọc + ngang như /in-decal/ (user 08/12) */
+.ist-ct-pb .ist-ct-tscroll{max-height:380px; overflow:auto; overscroll-behavior:contain; border:1px solid #DDDDDD; border-radius:8px; scrollbar-width:thin}
+.ist-ct-pb .ist-ct-tscroll table{margin:0; border:0; border-collapse:separate; border-spacing:0}
+.ist-ct-pb .ist-ct-tscroll thead th{position:sticky; top:0; z-index:2; background:#FFFFFF; box-shadow:inset 0 -1px 0 #DDDDDD}
+.ist-ct-pb .ist-ct-tscroll tbody th{position:sticky; left:0; z-index:1; background:#FFFFFF; box-shadow:inset -1px 0 0 #DDDDDD}
+.ist-ct-pb .ist-ct-tscroll thead th:first-child{left:0; z-index:3}
+.ist-ct-pb .ist-ct-tscroll td, .ist-ct-pb .ist-ct-tscroll th{border-top:0; border-left:0}
+/* caption 3 dòng chiếm ~120/380px → gọn lại để thấy nhiều hàng giá hơn */
+.ist-ct-pb .ist-ct-tscroll table.ist-ct-price caption{padding:6px 8px; font-size:12px; line-height:1.45; border:0; border-bottom:1px solid #DDDDDD}
+.ist-ct-pb .ist-ct-tscroll table.ist-ct-price caption p{margin:0}
+.ist-ct-pb .ist-ct-tscroll:focus-visible{outline:2px solid #1673DD; outline-offset:2px}
+@media (max-width:767px){ .ist-ct-pb .ist-ct-tscroll{max-height:340px} }
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2569,7 +2583,7 @@ sales.insieutoc@gmail.com
 <div class="ist-ct-pb-tables">
 <details class="ist-ct-acc" open><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A4 dọc</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
 <div class="ist-ct-acc-body"><p>Tại In Siêu Tốc, giá in catalogue kích thước A4 dọc (21×29.7cm) hoặc A4 thành phẩm (thường là 20.5 x 29.5cm sau khi xén) dao động từ 14.150đ/ cuốn – 70.700đ/cuốn khi mua 200 cuốn catalog:</p>
-<div class="ist-ct-tscroll"><table class="ist-ct-price">
+<div class="ist-ct-tscroll" tabindex="0" role="region" aria-label="Bảng giá, cuộn để xem thêm"><table class="ist-ct-price">
 <caption class="ist-ct-cap"><p>BẢNG GIÁ IN ẤN CATALOGUE A4 DỌC (21 x 29.7 cm)</p><p>In Kỹ Thuật Số</p><p>Bìa Couche 300gsm/250gsm cán mờ, Ruột Couche 150gsm, Đồng quyển ghim long – Đơn vị tính: đ/cuốn</p></caption>
 <thead>
 <tr>
@@ -2732,7 +2746,7 @@ sales.insieutoc@gmail.com
 </table></div></div></details>
 <details class="ist-ct-acc"><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A5</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
 <div class="ist-ct-acc-body"><p>Tại công ty in ấn catalogue In Siêu Tốc, dịch vụ in catalogue khổ A5 (14.8×21 cm) có giá từ 19.940đ/cuốn – 28.560đ/cuốn khi in 500 cuốn (tùy số trang). Bảng dưới ghi tổng tiền cả đơn:</p>
-<div class="ist-ct-tscroll"><table class="ist-ct-price">
+<div class="ist-ct-tscroll" tabindex="0" role="region" aria-label="Bảng giá, cuộn để xem thêm"><table class="ist-ct-price">
 <caption class="ist-ct-cap"><p>BÁO GIÁ IN CATALOGUE KHỔ A5 DỌC (14.5 x 20.5 cm )</p><p>Đóng quyển ghim lồng. Bìa Couche 250gsm cán mờ. Ruột Couche 150gsm (Đơn vị: tổng tiền cả đơn, đồng)</p></caption>
 <thead>
 <tr>
