@@ -2292,6 +2292,28 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-ct-acc-body{padding:12px 12px 2px}
 }
 </style>
+<style id="ist-ct-price2col-css">
+/* CHANGE #ct-price-2col: bảng giá trái, tính giá phải (user 08/12) */
+.ist-ct-pb-grid{display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:24px; align-items:start; margin:6px 0 16px}
+.ist-ct-pb-tables .ist-ct-acc:last-child{margin-bottom:0}
+.ist-ct-pb-side{position:sticky; top:90px}
+.ist-ct-pb-side .ist-ct-calc{margin:0}
+.ist-ct-pb-side .ist-ct-calc-f{grid-template-columns:1fr 1fr}
+.ist-ct-pb-side .ist-ct-calc-f label:first-child{grid-column:1 / -1}
+.ist-ct-pb-side .ist-ct-calc-out{gap:8px 28px}
+.ist-ct-pb-side .ist-ct-calc-btn{width:100%}
+.ist-ct-pb .ist-ct-tscroll table{min-width:600px}
+/* cột bảng hẹp hơn khung cũ → ô gọn lại để bảng A4 vừa khít không cuộn ngang ở 1366 */
+.ist-ct-pb-tables .ist-ct-acc-body{padding:12px 14px 2px}
+.ist-ct-pb-tables table.ist-ct-price{font-size:13.5px}
+.ist-ct-pb-tables table.ist-ct-price th, .ist-ct-pb-tables table.ist-ct-price td{padding:7px 5px; font-size:13.5px; white-space:nowrap}
+.ist-ct-pb-tables table.ist-ct-price thead th{white-space:normal}  /* "100 CUỐN" in hoa + giãn chữ quyết định bề rộng cột → cho tiêu đề xuống dòng */
+.ist-ct-pb-tables table.ist-ct-price caption{font-size:13.5px}
+@media (max-width:1023px){
+  .ist-ct-pb-grid{grid-template-columns:minmax(0,1fr); gap:16px}
+  .ist-ct-pb-side{position:static; order:-1}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2543,20 +2565,8 @@ sales.insieutoc@gmail.com
 <section class="ist-ct-sec" aria-labelledby="bang-bao-gia-in-catalogue-moi-nhat"><h2 id="bang-bao-gia-in-catalogue-moi-nhat"><strong>Bảng báo giá in catalogue mới nhất</strong></h2>
 <p>Giá in catalogue phụ thuộc vào nhiều yếu tố như: số lượng đặt in, kích thước (A4, A5), số trang, loại giấy và kỹ thuật gia công. Tại In Siêu Tốc, chúng tôi cam kết mức giá cạnh tranh nhất thị trường nhờ quy trình sản xuất trực tiếp không qua trung gian.</p>
 <p>Dưới đây là bảng giá in catalogue giá rẻ cho bạn tham khảo (Lưu ý: Giá có thể thay đổi tùy theo thời điểm và yêu cầu cụ thể của quý khách):</p>
-<div class="ist-ct-calc" role="group" aria-labelledby="ist-ct-calc-h"><!-- CHANGE #ct-calc: tính giá nhanh từ 2 bảng giá (user 08/12) -->
-  <p class="ist-ct-calc-h" id="ist-ct-calc-h">Tính giá nhanh</p>
-  <div class="ist-ct-calc-f">
-    <label>Khổ<select id="ist-ct-c-size"><option value="A4">A4 dọc</option><option value="A5">A5 dọc</option></select></label>
-    <label>Số trang<select id="ist-ct-c-pages"></select></label>
-    <label>Số lượng<select id="ist-ct-c-qty"></select></label>
-  </div>
-  <div class="ist-ct-calc-out" aria-live="polite">
-    <p><span>Đơn giá</span><strong id="ist-ct-c-unit">–</strong></p>
-    <p><span>Tổng tiền</span><strong id="ist-ct-c-total">–</strong></p>
-  </div>
-  <p class="ist-ct-calc-note" id="ist-ct-c-spec"></p>
-  <a class="ist-ct-calc-btn" href="https://zalo.me/0903796829" target="_blank" rel="noopener">Báo giá chính xác qua Zalo</a>
-</div>
+<div class="ist-ct-pb-grid"><!-- CHANGE #ct-price-2col: trái bảng giá, phải tính giá như /in-decal/ (user 08/12) -->
+<div class="ist-ct-pb-tables">
 <details class="ist-ct-acc" open><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A4 dọc</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
 <div class="ist-ct-acc-body"><p>Tại In Siêu Tốc, giá in catalogue kích thước A4 dọc (21×29.7cm) hoặc A4 thành phẩm (thường là 20.5 x 29.5cm sau khi xén) dao động từ 14.150đ/ cuốn – 70.700đ/cuốn khi mua 200 cuốn catalog:</p>
 <div class="ist-ct-tscroll"><table class="ist-ct-price">
@@ -2873,6 +2883,24 @@ sales.insieutoc@gmail.com
 </tr>
 </tbody>
 </table></div></div></details>
+</div>
+<div class="ist-ct-pb-side">
+<div class="ist-ct-calc" role="group" aria-labelledby="ist-ct-calc-h"><!-- CHANGE #ct-calc: tính giá nhanh từ 2 bảng giá (user 08/12) -->
+  <p class="ist-ct-calc-h" id="ist-ct-calc-h">Tính giá nhanh</p>
+  <div class="ist-ct-calc-f">
+    <label>Khổ<select id="ist-ct-c-size"><option value="A4">A4 dọc</option><option value="A5">A5 dọc</option></select></label>
+    <label>Số trang<select id="ist-ct-c-pages"></select></label>
+    <label>Số lượng<select id="ist-ct-c-qty"></select></label>
+  </div>
+  <div class="ist-ct-calc-out" aria-live="polite">
+    <p><span>Đơn giá</span><strong id="ist-ct-c-unit">–</strong></p>
+    <p><span>Tổng tiền</span><strong id="ist-ct-c-total">–</strong></p>
+  </div>
+  <p class="ist-ct-calc-note" id="ist-ct-c-spec"></p>
+  <a class="ist-ct-calc-btn" href="https://zalo.me/0903796829" target="_blank" rel="noopener">Báo giá chính xác qua Zalo</a>
+</div>
+</div>
+</div>
 <p>Để dễ dàng so sánh và dự toán chi phí chính xác cho mọi tùy chọn in ấn, mời bạn tham khảo <a href="https://insieutoc.vn/bang-bao-gia-in-catalogue/"><strong>báo giá in catalogue</strong></a> giá rẻ chi tiết của chúng tôi.</p></section>
 </div></div></div></div>
     <nav data-rocket-location-hash="8cde3c6842ca9f8054e2a47e52fe9c57" id="an-pham-noi-bat" class="an-pham-section" aria-labelledby="an-pham-noi-bat-title">
