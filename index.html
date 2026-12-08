@@ -2249,6 +2249,49 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-ct-hero h1{text-align:center}
 }
 </style>
+<style id="ist-ct-price-css">
+/* CHANGE #ct-price-top: khối bảng giá + tính giá ngay dưới hero (user 08/12) */
+.ist-ct-pb{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470; --brand-line:#D9E2EC; --brand-panel:#EEF5FD; --brand-red:#E53935; --brand-red-dark:#C4161C; padding-top:24px}
+.ist-ct-pb .why-scroll{overflow:visible}
+.ist-ct-pb h2{margin-top:0}
+.ist-ct-calc{margin:6px 0 20px; padding:18px 20px 20px; border:1px solid var(--brand-line); border-radius:14px; background:var(--brand-panel)}
+.ist-ct-calc-h{margin:0 0 12px; font-size:17px; font-weight:700; color:var(--brand-ink)}
+.ist-ct-calc-f{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px}
+.ist-ct-calc-f label{display:flex; flex-direction:column; gap:6px; margin:0; font-size:14px; font-weight:600; color:var(--brand-text)}
+.ist-ct-calc-f select{height:46px; margin:0; padding:0 12px; border:1px solid var(--brand-line); border-radius:10px; background-color:#FFFFFF; font-size:15px; color:var(--brand-ink); box-shadow:none}
+.ist-ct-calc-f select:focus-visible{outline:2px solid var(--brand-primary); outline-offset:1px}
+.ist-ct-calc-out{display:flex; flex-wrap:wrap; gap:8px 40px; margin:16px 0 6px}
+.ist-ct-calc-out p{display:flex; flex-direction:column; margin:0}
+.ist-ct-calc-out span{font-size:13px; color:var(--brand-muted)}
+.ist-ct-calc-out strong{font-size:24px; font-weight:800; line-height:1.25; color:var(--brand-primary-dark)}
+.ist-ct-calc-note{margin:0 0 14px; font-size:13px; line-height:1.5; color:var(--brand-muted)}
+.ist-ct-calc-btn{display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border-radius:12px; background:linear-gradient(90deg,var(--brand-red),var(--brand-red-dark)); color:#FFFFFF; font-size:15px; font-weight:700; text-decoration:none}
+.ist-ct-calc-btn:hover, .ist-ct-calc-btn:focus-visible{background:var(--brand-red-dark); color:#FFFFFF}
+.ist-ct-calc-btn:focus-visible{outline:2px solid var(--brand-primary-dark); outline-offset:2px}
+.ist-ct-acc{margin:0 0 12px; border:1px solid var(--brand-line); border-radius:12px; background:#FFFFFF}
+.ist-ct-acc > summary{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 18px; border-radius:12px; background:var(--brand-panel); cursor:pointer; list-style:none}
+.ist-ct-acc > summary::-webkit-details-marker{display:none}
+.ist-ct-acc > summary:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
+.ist-ct-acc > summary h3{margin:0; font-size:17px}
+.ist-ct-acc > summary svg{flex:none; width:22px; height:22px; color:var(--brand-ink); transition:transform .2s ease-out}
+.ist-ct-acc[open] > summary{border-radius:12px 12px 0 0}
+.ist-ct-acc[open] > summary svg{transform:rotate(180deg)}
+.ist-ct-acc-body{padding:14px 18px 4px}
+.ist-ct-tscroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin-bottom:12px}
+.ist-ct-tscroll table{min-width:640px; margin-bottom:0}
+@media (prefers-reduced-motion:reduce){ .ist-ct-acc > summary svg{transition:none} }
+@media (max-width:767px){
+  .ist-ct-pb{padding-top:18px}
+  .ist-ct-calc{padding:14px 14px 16px}
+  .ist-ct-calc-f{grid-template-columns:1fr 1fr}
+  .ist-ct-calc-f label:first-child{grid-column:1 / -1}
+  .ist-ct-calc-out strong{font-size:20px}
+  .ist-ct-calc-btn{width:100%}
+  .ist-ct-acc > summary{padding:12px 14px}
+  .ist-ct-acc > summary h3{font-size:15px}
+  .ist-ct-acc-body{padding:12px 12px 2px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2494,6 +2537,344 @@ sales.insieutoc@gmail.com
 </section>
 	
 
+
+<div class="service-main-content ist-ct-pb"><!-- CHANGE #ct-price-top: mục bảng giá chuyển từ thân bài lên đầu (user 08/12) -->
+<div class="row row-small"><div class="col large-12"><div class="why-scroll">
+<section class="ist-ct-sec" aria-labelledby="bang-bao-gia-in-catalogue-moi-nhat"><h2 id="bang-bao-gia-in-catalogue-moi-nhat"><strong>Bảng báo giá in catalogue mới nhất</strong></h2>
+<p>Giá in catalogue phụ thuộc vào nhiều yếu tố như: số lượng đặt in, kích thước (A4, A5), số trang, loại giấy và kỹ thuật gia công. Tại In Siêu Tốc, chúng tôi cam kết mức giá cạnh tranh nhất thị trường nhờ quy trình sản xuất trực tiếp không qua trung gian.</p>
+<p>Dưới đây là bảng giá in catalogue giá rẻ cho bạn tham khảo (Lưu ý: Giá có thể thay đổi tùy theo thời điểm và yêu cầu cụ thể của quý khách):</p>
+<div class="ist-ct-calc" role="group" aria-labelledby="ist-ct-calc-h"><!-- CHANGE #ct-calc: tính giá nhanh từ 2 bảng giá (user 08/12) -->
+  <p class="ist-ct-calc-h" id="ist-ct-calc-h">Tính giá nhanh</p>
+  <div class="ist-ct-calc-f">
+    <label>Khổ<select id="ist-ct-c-size"><option value="A4">A4 dọc</option><option value="A5">A5 dọc</option></select></label>
+    <label>Số trang<select id="ist-ct-c-pages"></select></label>
+    <label>Số lượng<select id="ist-ct-c-qty"></select></label>
+  </div>
+  <div class="ist-ct-calc-out" aria-live="polite">
+    <p><span>Đơn giá</span><strong id="ist-ct-c-unit">–</strong></p>
+    <p><span>Tổng tiền</span><strong id="ist-ct-c-total">–</strong></p>
+  </div>
+  <p class="ist-ct-calc-note" id="ist-ct-c-spec"></p>
+  <a class="ist-ct-calc-btn" href="https://zalo.me/0903796829" target="_blank" rel="noopener">Báo giá chính xác qua Zalo</a>
+</div>
+<details class="ist-ct-acc" open><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A4 dọc</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+<div class="ist-ct-acc-body"><p>Tại In Siêu Tốc, giá in catalogue kích thước A4 dọc (21×29.7cm) hoặc A4 thành phẩm (thường là 20.5 x 29.5cm sau khi xén) dao động từ 14.150đ/ cuốn – 70.700đ/cuốn khi mua 200 cuốn catalog:</p>
+<div class="ist-ct-tscroll"><table class="ist-ct-price">
+<caption class="ist-ct-cap"><p>BẢNG GIÁ IN ẤN CATALOGUE A4 DỌC (21 x 29.7 cm)</p><p>In Kỹ Thuật Số</p><p>Bìa Couche 300gsm/250gsm cán mờ, Ruột Couche 150gsm, Đồng quyển ghim long – Đơn vị tính: đ/cuốn</p></caption>
+<thead>
+<tr>
+<th scope="col"><span style="font-weight: 400;">Số Trang</span></th>
+<th scope="col"><span style="font-weight: 400;">1 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">2-4 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">5 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">10 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">20 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">50 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">100 CUỐN</span></th>
+<th scope="col"><span style="font-weight: 400;">200 CUỐN</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><span style="font-weight: 400;">8 trang</span></th>
+<td><span style="font-weight: 400;">52,000đ</span></td>
+<td><span style="font-weight: 400;">35,250đ</span></td>
+<td><span style="font-weight: 400;">29,400đ</span></td>
+<td><span style="font-weight: 400;">26,600đ</span></td>
+<td><span style="font-weight: 400;">22,950đ</span></td>
+<td><span style="font-weight: 400;">18,900đ</span></td>
+<td><span style="font-weight: 400;">15,180đ</span></td>
+<td><span style="font-weight: 400;">14,150đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">12 trang</span></th>
+<td><span style="font-weight: 400;">80,000đ</span></td>
+<td><span style="font-weight: 400;">54,000đ</span></td>
+<td><span style="font-weight: 400;">44,800đ</span></td>
+<td><span style="font-weight: 400;">37,800đ</span></td>
+<td><span style="font-weight: 400;">31,725đ</span></td>
+<td><span style="font-weight: 400;">28,350đ</span></td>
+<td><span style="font-weight: 400;">22,440đ</span></td>
+<td><span style="font-weight: 400;">21,300đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">16 trang</span></th>
+<td><span style="font-weight: 400;">96,000đ</span></td>
+<td><span style="font-weight: 400;">66,000đ</span></td>
+<td><span style="font-weight: 400;">56,000đ</span></td>
+<td><span style="font-weight: 400;">51,800đ</span></td>
+<td><span style="font-weight: 400;">44,550đ</span></td>
+<td><span style="font-weight: 400;">36,450đ</span></td>
+<td><span style="font-weight: 400;">30,360đ</span></td>
+<td><span style="font-weight: 400;">26,500đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">20 trang</span></th>
+<td><span style="font-weight: 400;">120,000đ</span></td>
+<td><span style="font-weight: 400;">83,250đ</span></td>
+<td><span style="font-weight: 400;">71,400đ</span></td>
+<td><span style="font-weight: 400;">63,000đ</span></td>
+<td><span style="font-weight: 400;">52,650đ</span></td>
+<td><span style="font-weight: 400;">45,900đ</span></td>
+<td><span style="font-weight: 400;">36,960đ</span></td>
+<td><span style="font-weight: 400;">33,000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">24 trang</span></th>
+<td><span style="font-weight: 400;">144,000đ</span></td>
+<td><span style="font-weight: 400;">100,500đ</span></td>
+<td><span style="font-weight: 400;">86,800đ</span></td>
+<td><span style="font-weight: 400;">75,600đ</span></td>
+<td><span style="font-weight: 400;">60,750đ</span></td>
+<td><span style="font-weight: 400;">54,000đ</span></td>
+<td><span style="font-weight: 400;">43,560đ</span></td>
+<td><span style="font-weight: 400;">36,900đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">28 trang</span></th>
+<td><span style="font-weight: 400;">168,000đ</span></td>
+<td><span style="font-weight: 400;">114,000đ</span></td>
+<td><span style="font-weight: 400;">95,200đ</span></td>
+<td><span style="font-weight: 400;">82,600đ</span></td>
+<td><span style="font-weight: 400;">72,900đ</span></td>
+<td><span style="font-weight: 400;">59,400đ</span></td>
+<td><span style="font-weight: 400;">50,160đ</span></td>
+<td><span style="font-weight: 400;">40,800đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">32 trang</span></th>
+<td><span style="font-weight: 400;">192,000đ</span></td>
+<td><span style="font-weight: 400;">130,500đ</span></td>
+<td><span style="font-weight: 400;">109,200đ</span></td>
+<td><span style="font-weight: 400;">93,800đ</span></td>
+<td><span style="font-weight: 400;">81,000đ</span></td>
+<td><span style="font-weight: 400;">66,150đ</span></td>
+<td><span style="font-weight: 400;">54,120đ</span></td>
+<td><span style="font-weight: 400;">44,700đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">36 trang</span></th>
+<td><span style="font-weight: 400;">216,000đ</span></td>
+<td><span style="font-weight: 400;">147,000đ</span></td>
+<td><span style="font-weight: 400;">123,200đ</span></td>
+<td><span style="font-weight: 400;">107,800đ</span></td>
+<td><span style="font-weight: 400;">90,450đ</span></td>
+<td><span style="font-weight: 400;">71,550đ</span></td>
+<td><span style="font-weight: 400;">58,740đ</span></td>
+<td><span style="font-weight: 400;">48,600đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">40 trang</span></th>
+<td><span style="font-weight: 400;">240,000đ</span></td>
+<td><span style="font-weight: 400;">163,500đ</span></td>
+<td><span style="font-weight: 400;">137,200đ</span></td>
+<td><span style="font-weight: 400;">116,200đ</span></td>
+<td><span style="font-weight: 400;">97,200đ</span></td>
+<td><span style="font-weight: 400;">76,950đ</span></td>
+<td><span style="font-weight: 400;">64,680đ</span></td>
+<td><span style="font-weight: 400;">52,500đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">44 trang</span></th>
+<td><span style="font-weight: 400;">256,000đ</span></td>
+<td><span style="font-weight: 400;">175,500đ</span></td>
+<td><span style="font-weight: 400;">148,400đ</span></td>
+<td><span style="font-weight: 400;">123,200đ</span></td>
+<td><span style="font-weight: 400;">106,650đ</span></td>
+<td><span style="font-weight: 400;">82,350đ</span></td>
+<td><span style="font-weight: 400;">68,640đ</span></td>
+<td><span style="font-weight: 400;">57,700đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">48 trang</span></th>
+<td><span style="font-weight: 400;">268,000đ</span></td>
+<td><span style="font-weight: 400;">184,500đ</span></td>
+<td><span style="font-weight: 400;">156,800đ</span></td>
+<td><span style="font-weight: 400;">131,600đ</span></td>
+<td><span style="font-weight: 400;">113,400đ</span></td>
+<td><span style="font-weight: 400;">87,750đ</span></td>
+<td><span style="font-weight: 400;">73,920đ</span></td>
+<td><span style="font-weight: 400;">62,250đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">52 trang</span></th>
+<td><span style="font-weight: 400;">280,000đ</span></td>
+<td><span style="font-weight: 400;">195,000đ</span></td>
+<td><span style="font-weight: 400;">168,000đ</span></td>
+<td><span style="font-weight: 400;">135,800đ</span></td>
+<td><span style="font-weight: 400;">118,800đ</span></td>
+<td><span style="font-weight: 400;">93,150đ</span></td>
+<td><span style="font-weight: 400;">77,880đ</span></td>
+<td><span style="font-weight: 400;">66,800đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">56 trang</span></th>
+<td><span style="font-weight: 400;">300,000đ</span></td>
+<td><span style="font-weight: 400;">208,500đ</span></td>
+<td><span style="font-weight: 400;">179,200đ</span></td>
+<td><span style="font-weight: 400;">140,000đ</span></td>
+<td><span style="font-weight: 400;">124,200đ</span></td>
+<td><span style="font-weight: 400;">98,550đ</span></td>
+<td><span style="font-weight: 400;">81,840đ</span></td>
+<td><span style="font-weight: 400;">70,700đ</span></td>
+</tr>
+</tbody>
+</table></div></div></details>
+<details class="ist-ct-acc"><!-- CHANGE #ct-acc: bảng giá dạng accordion (user 08/12) --><summary><h3><strong>Bảng giá in catalogue khổ A5</strong></h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+<div class="ist-ct-acc-body"><p>Tại công ty in ấn catalogue In Siêu Tốc, dịch vụ in catalogue khổ A5 (14.8×21 cm) có giá từ 19.940đ/cuốn – 28.560đ/cuốn khi in 500 cuốn (tùy số trang). Bảng dưới ghi tổng tiền cả đơn:</p>
+<div class="ist-ct-tscroll"><table class="ist-ct-price">
+<caption class="ist-ct-cap"><p>BÁO GIÁ IN CATALOGUE KHỔ A5 DỌC (14.5 x 20.5 cm )</p><p>Đóng quyển ghim lồng. Bìa Couche 250gsm cán mờ. Ruột Couche 150gsm (Đơn vị: tổng tiền cả đơn, đồng)</p></caption>
+<thead>
+<tr>
+<th scope="col"><span style="font-weight: 400;">Số trang</span></th>
+<th scope="col"><span style="font-weight: 400;">20 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">30 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">40 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">50 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">70 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">100 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">200 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">300 cuốn</span></th>
+<th scope="col"><span style="font-weight: 400;">500 cuốn</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><span style="font-weight: 400;">12 trang</span></th>
+<td><span style="font-weight: 400;">960.000đ</span></td>
+<td><span style="font-weight: 400;">1.146.000đ</span></td>
+<td><span style="font-weight: 400;">1.336.000đ</span></td>
+<td><span style="font-weight: 400;">1.525.000đ</span></td>
+<td><span style="font-weight: 400;">1.897.000đ</span></td>
+<td><span style="font-weight: 400;">2.530.000đ</span></td>
+<td><span style="font-weight: 400;">4.390.000đ</span></td>
+<td><span style="font-weight: 400;">6.250.000đ</span></td>
+<td><span style="font-weight: 400;">9.970.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">16 trang</span></th>
+<td><span style="font-weight: 400;">1.352.000đ</span></td>
+<td><span style="font-weight: 400;">1.584.000đ</span></td>
+<td><span style="font-weight: 400;">1.816.000đ</span></td>
+<td><span style="font-weight: 400;">2.050.000đ</span></td>
+<td><span style="font-weight: 400;">2.422.000đ</span></td>
+<td><span style="font-weight: 400;">3.280.000đ</span></td>
+<td><span style="font-weight: 400;">5.140.000đ</span></td>
+<td><span style="font-weight: 400;">7.000.000đ</span></td>
+<td><span style="font-weight: 400;">10.720.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">20 trang</span></th>
+<td><span style="font-weight: 400;">1.324.000đ</span></td>
+<td><span style="font-weight: 400;">1.602.000đ</span></td>
+<td><span style="font-weight: 400;">1.880.000đ</span></td>
+<td><span style="font-weight: 400;">2.260.000đ</span></td>
+<td><span style="font-weight: 400;">2.632.000đ</span></td>
+<td><span style="font-weight: 400;">3.680.000đ</span></td>
+<td><span style="font-weight: 400;">5.540.000đ</span></td>
+<td><span style="font-weight: 400;">7.400.000đ</span></td>
+<td><span style="font-weight: 400;">11.120.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">24 trang</span></th>
+<td><span style="font-weight: 400;">1.436.000đ</span></td>
+<td><span style="font-weight: 400;">1.758.000đ</span></td>
+<td><span style="font-weight: 400;">2.080.000đ</span></td>
+<td><span style="font-weight: 400;">2.400.000đ</span></td>
+<td><span style="font-weight: 400;">2.772.000đ</span></td>
+<td><span style="font-weight: 400;">4.080.000đ</span></td>
+<td><span style="font-weight: 400;">5.940.000đ</span></td>
+<td><span style="font-weight: 400;">7.800.000đ</span></td>
+<td><span style="font-weight: 400;">11.520.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">28 trang</span></th>
+<td><span style="font-weight: 400;">1.548.000đ</span></td>
+<td><span style="font-weight: 400;">1.914.000đ</span></td>
+<td><span style="font-weight: 400;">2.280.000đ</span></td>
+<td><span style="font-weight: 400;">2.650.000đ</span></td>
+<td><span style="font-weight: 400;">3.022.000đ</span></td>
+<td><span style="font-weight: 400;">4.480.000đ</span></td>
+<td><span style="font-weight: 400;">6.340.000đ</span></td>
+<td><span style="font-weight: 400;">8.200.000đ</span></td>
+<td><span style="font-weight: 400;">11.920.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">32 trang</span></th>
+<td><span style="font-weight: 400;">1.660.000đ</span></td>
+<td><span style="font-weight: 400;">2.073.000đ</span></td>
+<td><span style="font-weight: 400;">2.484.000đ</span></td>
+<td><span style="font-weight: 400;">2.895.000đ</span></td>
+<td><span style="font-weight: 400;">3.267.000đ</span></td>
+<td><span style="font-weight: 400;">4.951.000đ</span></td>
+<td><span style="font-weight: 400;">6.811.000đ</span></td>
+<td><span style="font-weight: 400;">8.671.000đ</span></td>
+<td><span style="font-weight: 400;">12.391.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">36 trang</span></th>
+<td><span style="font-weight: 400;">1.772.000đ</span></td>
+<td><span style="font-weight: 400;">2.229.000đ</span></td>
+<td><span style="font-weight: 400;">2.684.000đ</span></td>
+<td><span style="font-weight: 400;">3.140.000đ</span></td>
+<td><span style="font-weight: 400;">3.512.000đ</span></td>
+<td><span style="font-weight: 400;">5.160.000đ</span></td>
+<td><span style="font-weight: 400;">7.020.000đ</span></td>
+<td><span style="font-weight: 400;">8.880.000đ</span></td>
+<td><span style="font-weight: 400;">12.600.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">40 trang</span></th>
+<td><span style="font-weight: 400;">1.884.000đ</span></td>
+<td><span style="font-weight: 400;">2.385.000đ</span></td>
+<td><span style="font-weight: 400;">2.888.000đ</span></td>
+<td><span style="font-weight: 400;">3.385.000đ</span></td>
+<td><span style="font-weight: 400;">3.757.000đ</span></td>
+<td><span style="font-weight: 400;">5.305.000đ</span></td>
+<td><span style="font-weight: 400;">7.210.000đ</span></td>
+<td><span style="font-weight: 400;">9.070.000đ</span></td>
+<td><span style="font-weight: 400;">12.790.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">44 trang</span></th>
+<td><span style="font-weight: 400;">2.088.000đ</span></td>
+<td><span style="font-weight: 400;">2.670.000đ</span></td>
+<td><span style="font-weight: 400;">3.252.000đ</span></td>
+<td><span style="font-weight: 400;">3.835.000đ</span></td>
+<td><span style="font-weight: 400;">4.207.000đ</span></td>
+<td><span style="font-weight: 400;">5.980.000đ</span></td>
+<td><span style="font-weight: 400;">7.840.000đ</span></td>
+<td><span style="font-weight: 400;">9.700.000đ</span></td>
+<td><span style="font-weight: 400;">13.420.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">48 trang</span></th>
+<td><span style="font-weight: 400;">2.208.000đ</span></td>
+<td><span style="font-weight: 400;">2.838.000đ</span></td>
+<td><span style="font-weight: 400;">3.472.000đ</span></td>
+<td><span style="font-weight: 400;">3.900.000đ</span></td>
+<td><span style="font-weight: 400;">4.272.000đ</span></td>
+<td><span style="font-weight: 400;">6.410.000đ</span></td>
+<td><span style="font-weight: 400;">8.270.000đ</span></td>
+<td><span style="font-weight: 400;">10.130.000đ</span></td>
+<td><span style="font-weight: 400;">13.850.000đ</span></td>
+</tr>
+<tr>
+<th scope="row"><span style="font-weight: 400;">52 trang</span></th>
+<td><span style="font-weight: 400;">2.328.000đ</span></td>
+<td><span style="font-weight: 400;">3.009.000đ</span></td>
+<td><span style="font-weight: 400;">3.688.000đ</span></td>
+<td><span style="font-weight: 400;">4.130.000đ</span></td>
+<td><span style="font-weight: 400;">4.502.000đ</span></td>
+<td><span style="font-weight: 400;">6.840.000đ</span></td>
+<td><span style="font-weight: 400;">8.700.000đ</span></td>
+<td><span style="font-weight: 400;">10.560.000đ</span></td>
+<td><span style="font-weight: 400;">14.280.000đ</span></td>
+</tr>
+</tbody>
+</table></div></div></details>
+<p>Để dễ dàng so sánh và dự toán chi phí chính xác cho mọi tùy chọn in ấn, mời bạn tham khảo <a href="https://insieutoc.vn/bang-bao-gia-in-catalogue/"><strong>báo giá in catalogue</strong></a> giá rẻ chi tiết của chúng tôi.</p></section>
+</div></div></div></div>
     <nav data-rocket-location-hash="8cde3c6842ca9f8054e2a47e52fe9c57" id="an-pham-noi-bat" class="an-pham-section" aria-labelledby="an-pham-noi-bat-title">
         <div class="row row-small">
             <div class="col medium-12 small-12">
@@ -2659,326 +3040,7 @@ sales.insieutoc@gmail.com
 <p>Tại In Siêu Tốc, catalogue A5 được thiết kế và in theo số trang, chất liệu giấy, kiểu đóng cùng số lượng thực tế, giúp doanh nghiệp có ấn phẩm gọn nhẹ để giới thiệu sản phẩm, dịch vụ và hỗ trợ bán hàng.</p>
 <figure id="attachment_34232" aria-describedby="caption-attachment-34232" style="width: 800px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-34232" alt="Trang ruột catalogue khổ ngang giới thiệu đội ngũ với bốn ảnh chân dung và hai cột thông tin" width="800" height="600" srcset="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg 800w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-768x576.jpg 768w, wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/11/In-Catalogue-Theo-Yeu-Cau-Tai-TP.HCM-14.jpg" /><figcaption id="caption-attachment-34232" class="wp-caption-text">Trang giới thiệu nhân sự giúp catalogue doanh nghiệp tạo thêm sự tin cậy với khách hàng.</figcaption></figure></article>
 </section>
-<section class="ist-ct-sec" aria-labelledby="bang-bao-gia-in-catalogue-moi-nhat"><h2 id="bang-bao-gia-in-catalogue-moi-nhat"><strong>Bảng báo giá in catalogue mới nhất</strong></h2>
-<p>Giá in catalogue phụ thuộc vào nhiều yếu tố như: số lượng đặt in, kích thước (A4, A5), số trang, loại giấy và kỹ thuật gia công. Tại In Siêu Tốc, chúng tôi cam kết mức giá cạnh tranh nhất thị trường nhờ quy trình sản xuất trực tiếp không qua trung gian.</p>
-<p>Dưới đây là bảng giá in catalogue giá rẻ cho bạn tham khảo (Lưu ý: Giá có thể thay đổi tùy theo thời điểm và yêu cầu cụ thể của quý khách):</p>
-<h3><strong>Bảng giá in catalogue khổ A4 dọc</strong></h3>
-<p>Tại In Siêu Tốc, giá in catalogue kích thước A4 dọc (21×29.7cm) hoặc A4 thành phẩm (thường là 20.5 x 29.5cm sau khi xén) dao động từ 14.150đ/ cuốn – 70.700đ/cuốn khi mua 200 cuốn catalog:</p>
-<table class="ist-ct-price">
-<caption class="ist-ct-cap"><p>BẢNG GIÁ IN ẤN CATALOGUE A4 DỌC (21 x 29.7 cm)</p><p>In Kỹ Thuật Số</p><p>Bìa Couche 300gsm/250gsm cán mờ, Ruột Couche 150gsm, Đồng quyển ghim long – Đơn vị tính: đ/cuốn</p></caption>
-<thead>
-<tr>
-<th scope="col"><span style="font-weight: 400;">Số Trang</span></th>
-<th scope="col"><span style="font-weight: 400;">1 CUỐN</span></th>
-<th scope="col"><span style="font-weight: 400;">2-4 CUỐN</span></th>
-<th scope="col"><span style="font-weight: 400;">5 CUỐN</span></th>
-<th scope="col"><span style="font-weight: 400;">10 CUỐN</span></th>
-<th scope="col"><span style="font-weight: 400;">20 CUỐN</span></th>
-<th scope="col"><span style="font-weight: 400;">50 CUỐN</span></th>
-<th scope="col"><span style="font-weight: 400;">100 CUỐN</span></th>
-<th scope="col"><span style="font-weight: 400;">200 CUỐN</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row"><span style="font-weight: 400;">8 trang</span></th>
-<td><span style="font-weight: 400;">52,000đ</span></td>
-<td><span style="font-weight: 400;">35,250đ</span></td>
-<td><span style="font-weight: 400;">29,400đ</span></td>
-<td><span style="font-weight: 400;">26,600đ</span></td>
-<td><span style="font-weight: 400;">22,950đ</span></td>
-<td><span style="font-weight: 400;">18,900đ</span></td>
-<td><span style="font-weight: 400;">15,180đ</span></td>
-<td><span style="font-weight: 400;">14,150đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">12 trang</span></th>
-<td><span style="font-weight: 400;">80,000đ</span></td>
-<td><span style="font-weight: 400;">54,000đ</span></td>
-<td><span style="font-weight: 400;">44,800đ</span></td>
-<td><span style="font-weight: 400;">37,800đ</span></td>
-<td><span style="font-weight: 400;">31,725đ</span></td>
-<td><span style="font-weight: 400;">28,350đ</span></td>
-<td><span style="font-weight: 400;">22,440đ</span></td>
-<td><span style="font-weight: 400;">21,300đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">16 trang</span></th>
-<td><span style="font-weight: 400;">96,000đ</span></td>
-<td><span style="font-weight: 400;">66,000đ</span></td>
-<td><span style="font-weight: 400;">56,000đ</span></td>
-<td><span style="font-weight: 400;">51,800đ</span></td>
-<td><span style="font-weight: 400;">44,550đ</span></td>
-<td><span style="font-weight: 400;">36,450đ</span></td>
-<td><span style="font-weight: 400;">30,360đ</span></td>
-<td><span style="font-weight: 400;">26,500đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">20 trang</span></th>
-<td><span style="font-weight: 400;">120,000đ</span></td>
-<td><span style="font-weight: 400;">83,250đ</span></td>
-<td><span style="font-weight: 400;">71,400đ</span></td>
-<td><span style="font-weight: 400;">63,000đ</span></td>
-<td><span style="font-weight: 400;">52,650đ</span></td>
-<td><span style="font-weight: 400;">45,900đ</span></td>
-<td><span style="font-weight: 400;">36,960đ</span></td>
-<td><span style="font-weight: 400;">33,000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">24 trang</span></th>
-<td><span style="font-weight: 400;">144,000đ</span></td>
-<td><span style="font-weight: 400;">100,500đ</span></td>
-<td><span style="font-weight: 400;">86,800đ</span></td>
-<td><span style="font-weight: 400;">75,600đ</span></td>
-<td><span style="font-weight: 400;">60,750đ</span></td>
-<td><span style="font-weight: 400;">54,000đ</span></td>
-<td><span style="font-weight: 400;">43,560đ</span></td>
-<td><span style="font-weight: 400;">36,900đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">28 trang</span></th>
-<td><span style="font-weight: 400;">168,000đ</span></td>
-<td><span style="font-weight: 400;">114,000đ</span></td>
-<td><span style="font-weight: 400;">95,200đ</span></td>
-<td><span style="font-weight: 400;">82,600đ</span></td>
-<td><span style="font-weight: 400;">72,900đ</span></td>
-<td><span style="font-weight: 400;">59,400đ</span></td>
-<td><span style="font-weight: 400;">50,160đ</span></td>
-<td><span style="font-weight: 400;">40,800đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">32 trang</span></th>
-<td><span style="font-weight: 400;">192,000đ</span></td>
-<td><span style="font-weight: 400;">130,500đ</span></td>
-<td><span style="font-weight: 400;">109,200đ</span></td>
-<td><span style="font-weight: 400;">93,800đ</span></td>
-<td><span style="font-weight: 400;">81,000đ</span></td>
-<td><span style="font-weight: 400;">66,150đ</span></td>
-<td><span style="font-weight: 400;">54,120đ</span></td>
-<td><span style="font-weight: 400;">44,700đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">36 trang</span></th>
-<td><span style="font-weight: 400;">216,000đ</span></td>
-<td><span style="font-weight: 400;">147,000đ</span></td>
-<td><span style="font-weight: 400;">123,200đ</span></td>
-<td><span style="font-weight: 400;">107,800đ</span></td>
-<td><span style="font-weight: 400;">90,450đ</span></td>
-<td><span style="font-weight: 400;">71,550đ</span></td>
-<td><span style="font-weight: 400;">58,740đ</span></td>
-<td><span style="font-weight: 400;">48,600đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">40 trang</span></th>
-<td><span style="font-weight: 400;">240,000đ</span></td>
-<td><span style="font-weight: 400;">163,500đ</span></td>
-<td><span style="font-weight: 400;">137,200đ</span></td>
-<td><span style="font-weight: 400;">116,200đ</span></td>
-<td><span style="font-weight: 400;">97,200đ</span></td>
-<td><span style="font-weight: 400;">76,950đ</span></td>
-<td><span style="font-weight: 400;">64,680đ</span></td>
-<td><span style="font-weight: 400;">52,500đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">44 trang</span></th>
-<td><span style="font-weight: 400;">256,000đ</span></td>
-<td><span style="font-weight: 400;">175,500đ</span></td>
-<td><span style="font-weight: 400;">148,400đ</span></td>
-<td><span style="font-weight: 400;">123,200đ</span></td>
-<td><span style="font-weight: 400;">106,650đ</span></td>
-<td><span style="font-weight: 400;">82,350đ</span></td>
-<td><span style="font-weight: 400;">68,640đ</span></td>
-<td><span style="font-weight: 400;">57,700đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">48 trang</span></th>
-<td><span style="font-weight: 400;">268,000đ</span></td>
-<td><span style="font-weight: 400;">184,500đ</span></td>
-<td><span style="font-weight: 400;">156,800đ</span></td>
-<td><span style="font-weight: 400;">131,600đ</span></td>
-<td><span style="font-weight: 400;">113,400đ</span></td>
-<td><span style="font-weight: 400;">87,750đ</span></td>
-<td><span style="font-weight: 400;">73,920đ</span></td>
-<td><span style="font-weight: 400;">62,250đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">52 trang</span></th>
-<td><span style="font-weight: 400;">280,000đ</span></td>
-<td><span style="font-weight: 400;">195,000đ</span></td>
-<td><span style="font-weight: 400;">168,000đ</span></td>
-<td><span style="font-weight: 400;">135,800đ</span></td>
-<td><span style="font-weight: 400;">118,800đ</span></td>
-<td><span style="font-weight: 400;">93,150đ</span></td>
-<td><span style="font-weight: 400;">77,880đ</span></td>
-<td><span style="font-weight: 400;">66,800đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">56 trang</span></th>
-<td><span style="font-weight: 400;">300,000đ</span></td>
-<td><span style="font-weight: 400;">208,500đ</span></td>
-<td><span style="font-weight: 400;">179,200đ</span></td>
-<td><span style="font-weight: 400;">140,000đ</span></td>
-<td><span style="font-weight: 400;">124,200đ</span></td>
-<td><span style="font-weight: 400;">98,550đ</span></td>
-<td><span style="font-weight: 400;">81,840đ</span></td>
-<td><span style="font-weight: 400;">70,700đ</span></td>
-</tr>
-</tbody>
-</table>
-<h3><strong>Bảng giá in catalogue khổ A5</strong></h3>
-<p>Tại công ty in ấn catalogue In Siêu Tốc, dịch vụ in catalogue khổ A5 (14.8×21 cm) có giá từ 19.940đ/cuốn – 28.560đ/cuốn khi in 500 cuốn (tùy số trang). Bảng dưới ghi tổng tiền cả đơn:</p>
-<table class="ist-ct-price">
-<caption class="ist-ct-cap"><p>BÁO GIÁ IN CATALOGUE KHỔ A5 DỌC (14.5 x 20.5 cm )</p><p>Đóng quyển ghim lồng. Bìa Couche 250gsm cán mờ. Ruột Couche 150gsm (Đơn vị: tổng tiền cả đơn, đồng)</p></caption>
-<thead>
-<tr>
-<th scope="col"><span style="font-weight: 400;">Số trang</span></th>
-<th scope="col"><span style="font-weight: 400;">20 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">30 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">40 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">50 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">70 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">100 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">200 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">300 cuốn</span></th>
-<th scope="col"><span style="font-weight: 400;">500 cuốn</span></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row"><span style="font-weight: 400;">12 trang</span></th>
-<td><span style="font-weight: 400;">960.000đ</span></td>
-<td><span style="font-weight: 400;">1.146.000đ</span></td>
-<td><span style="font-weight: 400;">1.336.000đ</span></td>
-<td><span style="font-weight: 400;">1.525.000đ</span></td>
-<td><span style="font-weight: 400;">1.897.000đ</span></td>
-<td><span style="font-weight: 400;">2.530.000đ</span></td>
-<td><span style="font-weight: 400;">4.390.000đ</span></td>
-<td><span style="font-weight: 400;">6.250.000đ</span></td>
-<td><span style="font-weight: 400;">9.970.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">16 trang</span></th>
-<td><span style="font-weight: 400;">1.352.000đ</span></td>
-<td><span style="font-weight: 400;">1.584.000đ</span></td>
-<td><span style="font-weight: 400;">1.816.000đ</span></td>
-<td><span style="font-weight: 400;">2.050.000đ</span></td>
-<td><span style="font-weight: 400;">2.422.000đ</span></td>
-<td><span style="font-weight: 400;">3.280.000đ</span></td>
-<td><span style="font-weight: 400;">5.140.000đ</span></td>
-<td><span style="font-weight: 400;">7.000.000đ</span></td>
-<td><span style="font-weight: 400;">10.720.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">20 trang</span></th>
-<td><span style="font-weight: 400;">1.324.000đ</span></td>
-<td><span style="font-weight: 400;">1.602.000đ</span></td>
-<td><span style="font-weight: 400;">1.880.000đ</span></td>
-<td><span style="font-weight: 400;">2.260.000đ</span></td>
-<td><span style="font-weight: 400;">2.632.000đ</span></td>
-<td><span style="font-weight: 400;">3.680.000đ</span></td>
-<td><span style="font-weight: 400;">5.540.000đ</span></td>
-<td><span style="font-weight: 400;">7.400.000đ</span></td>
-<td><span style="font-weight: 400;">11.120.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">24 trang</span></th>
-<td><span style="font-weight: 400;">1.436.000đ</span></td>
-<td><span style="font-weight: 400;">1.758.000đ</span></td>
-<td><span style="font-weight: 400;">2.080.000đ</span></td>
-<td><span style="font-weight: 400;">2.400.000đ</span></td>
-<td><span style="font-weight: 400;">2.772.000đ</span></td>
-<td><span style="font-weight: 400;">4.080.000đ</span></td>
-<td><span style="font-weight: 400;">5.940.000đ</span></td>
-<td><span style="font-weight: 400;">7.800.000đ</span></td>
-<td><span style="font-weight: 400;">11.520.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">28 trang</span></th>
-<td><span style="font-weight: 400;">1.548.000đ</span></td>
-<td><span style="font-weight: 400;">1.914.000đ</span></td>
-<td><span style="font-weight: 400;">2.280.000đ</span></td>
-<td><span style="font-weight: 400;">2.650.000đ</span></td>
-<td><span style="font-weight: 400;">3.022.000đ</span></td>
-<td><span style="font-weight: 400;">4.480.000đ</span></td>
-<td><span style="font-weight: 400;">6.340.000đ</span></td>
-<td><span style="font-weight: 400;">8.200.000đ</span></td>
-<td><span style="font-weight: 400;">11.920.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">32 trang</span></th>
-<td><span style="font-weight: 400;">1.660.000đ</span></td>
-<td><span style="font-weight: 400;">2.073.000đ</span></td>
-<td><span style="font-weight: 400;">2.484.000đ</span></td>
-<td><span style="font-weight: 400;">2.895.000đ</span></td>
-<td><span style="font-weight: 400;">3.267.000đ</span></td>
-<td><span style="font-weight: 400;">4.951.000đ</span></td>
-<td><span style="font-weight: 400;">6.811.000đ</span></td>
-<td><span style="font-weight: 400;">8.671.000đ</span></td>
-<td><span style="font-weight: 400;">12.391.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">36 trang</span></th>
-<td><span style="font-weight: 400;">1.772.000đ</span></td>
-<td><span style="font-weight: 400;">2.229.000đ</span></td>
-<td><span style="font-weight: 400;">2.684.000đ</span></td>
-<td><span style="font-weight: 400;">3.140.000đ</span></td>
-<td><span style="font-weight: 400;">3.512.000đ</span></td>
-<td><span style="font-weight: 400;">5.160.000đ</span></td>
-<td><span style="font-weight: 400;">7.020.000đ</span></td>
-<td><span style="font-weight: 400;">8.880.000đ</span></td>
-<td><span style="font-weight: 400;">12.600.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">40 trang</span></th>
-<td><span style="font-weight: 400;">1.884.000đ</span></td>
-<td><span style="font-weight: 400;">2.385.000đ</span></td>
-<td><span style="font-weight: 400;">2.888.000đ</span></td>
-<td><span style="font-weight: 400;">3.385.000đ</span></td>
-<td><span style="font-weight: 400;">3.757.000đ</span></td>
-<td><span style="font-weight: 400;">5.305.000đ</span></td>
-<td><span style="font-weight: 400;">7.210.000đ</span></td>
-<td><span style="font-weight: 400;">9.070.000đ</span></td>
-<td><span style="font-weight: 400;">12.790.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">44 trang</span></th>
-<td><span style="font-weight: 400;">2.088.000đ</span></td>
-<td><span style="font-weight: 400;">2.670.000đ</span></td>
-<td><span style="font-weight: 400;">3.252.000đ</span></td>
-<td><span style="font-weight: 400;">3.835.000đ</span></td>
-<td><span style="font-weight: 400;">4.207.000đ</span></td>
-<td><span style="font-weight: 400;">5.980.000đ</span></td>
-<td><span style="font-weight: 400;">7.840.000đ</span></td>
-<td><span style="font-weight: 400;">9.700.000đ</span></td>
-<td><span style="font-weight: 400;">13.420.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">48 trang</span></th>
-<td><span style="font-weight: 400;">2.208.000đ</span></td>
-<td><span style="font-weight: 400;">2.838.000đ</span></td>
-<td><span style="font-weight: 400;">3.472.000đ</span></td>
-<td><span style="font-weight: 400;">3.900.000đ</span></td>
-<td><span style="font-weight: 400;">4.272.000đ</span></td>
-<td><span style="font-weight: 400;">6.410.000đ</span></td>
-<td><span style="font-weight: 400;">8.270.000đ</span></td>
-<td><span style="font-weight: 400;">10.130.000đ</span></td>
-<td><span style="font-weight: 400;">13.850.000đ</span></td>
-</tr>
-<tr>
-<th scope="row"><span style="font-weight: 400;">52 trang</span></th>
-<td><span style="font-weight: 400;">2.328.000đ</span></td>
-<td><span style="font-weight: 400;">3.009.000đ</span></td>
-<td><span style="font-weight: 400;">3.688.000đ</span></td>
-<td><span style="font-weight: 400;">4.130.000đ</span></td>
-<td><span style="font-weight: 400;">4.502.000đ</span></td>
-<td><span style="font-weight: 400;">6.840.000đ</span></td>
-<td><span style="font-weight: 400;">8.700.000đ</span></td>
-<td><span style="font-weight: 400;">10.560.000đ</span></td>
-<td><span style="font-weight: 400;">14.280.000đ</span></td>
-</tr>
-</tbody>
-</table>
-<p>Để dễ dàng so sánh và dự toán chi phí chính xác cho mọi tùy chọn in ấn, mời bạn tham khảo <a href="https://insieutoc.vn/bang-bao-gia-in-catalogue/"><strong>báo giá in catalogue</strong></a> giá rẻ chi tiết của chúng tôi.</p></section>
+
 <section class="ist-ct-sec" aria-labelledby="quy-cach-in-catalogue"><h2 id="quy-cach-in-catalogue"><strong>Quy cách in catalogue</strong></h2>
 <p><a href="https://insieutoc.vn/cach-in-catalogue/"><strong>Quy cách in catalogue</strong></a> chuẩn bao gồm các thông số về cấu tạo và số trang, kích thước thành phẩm, chất liệu giấy và định lượng, công nghệ in, cùng phương án gia công sau in. Các thông số này quyết định chi phí, trải nghiệm sử dụng và thời gian sản xuất; doanh nghiệp nên xác nhận đầy đủ trước khi duyệt báo giá.</p>
 <h3><strong>Cấu tạo và độ dày số trang</strong></h3>
@@ -4099,6 +4161,31 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     box.hidden=!open;
     b.querySelector('span').textContent=open?'Thu gọn':'Xem thêm';
   });
+})();
+</script>
+<script type="application/json" id="ist-ct-calc-data">{"A4": {"label": "A4 dọc (21 × 29,7 cm)", "unit": "per", "spec": "In Kỹ Thuật Số Bìa Couche 300gsm/250gsm cán mờ, Ruột Couche 150gsm, Đóng quyển ghim lồng", "qty": [[0, 1], [1, 2], [1, 3], [1, 4], [2, 5], [3, 10], [4, 20], [5, 50], [6, 100], [7, 200]], "pages": [8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56], "price": [[52000, 35250, 29400, 26600, 22950, 18900, 15180, 14150], [80000, 54000, 44800, 37800, 31725, 28350, 22440, 21300], [96000, 66000, 56000, 51800, 44550, 36450, 30360, 26500], [120000, 83250, 71400, 63000, 52650, 45900, 36960, 33000], [144000, 100500, 86800, 75600, 60750, 54000, 43560, 36900], [168000, 114000, 95200, 82600, 72900, 59400, 50160, 40800], [192000, 130500, 109200, 93800, 81000, 66150, 54120, 44700], [216000, 147000, 123200, 107800, 90450, 71550, 58740, 48600], [240000, 163500, 137200, 116200, 97200, 76950, 64680, 52500], [256000, 175500, 148400, 123200, 106650, 82350, 68640, 57700], [268000, 184500, 156800, 131600, 113400, 87750, 73920, 62250], [280000, 195000, 168000, 135800, 118800, 93150, 77880, 66800], [300000, 208500, 179200, 140000, 124200, 98550, 81840, 70700]]}, "A5": {"label": "A5 dọc (14,5 × 20,5 cm)", "unit": "total", "spec": "Đóng quyển ghim lồng. Bìa Couche 250gsm cán mờ. Ruột Couche 150gsm", "qty": [[0, 20], [1, 30], [2, 40], [3, 50], [4, 70], [5, 100], [6, 200], [7, 300], [8, 500]], "pages": [12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52], "price": [[960000, 1146000, 1336000, 1525000, 1897000, 2530000, 4390000, 6250000, 9970000], [1352000, 1584000, 1816000, 2050000, 2422000, 3280000, 5140000, 7000000, 10720000], [1324000, 1602000, 1880000, 2260000, 2632000, 3680000, 5540000, 7400000, 11120000], [1436000, 1758000, 2080000, 2400000, 2772000, 4080000, 5940000, 7800000, 11520000], [1548000, 1914000, 2280000, 2650000, 3022000, 4480000, 6340000, 8200000, 11920000], [1660000, 2073000, 2484000, 2895000, 3267000, 4951000, 6811000, 8671000, 12391000], [1772000, 2229000, 2684000, 3140000, 3512000, 5160000, 7020000, 8880000, 12600000], [1884000, 2385000, 2888000, 3385000, 3757000, 5305000, 7210000, 9070000, 12790000], [2088000, 2670000, 3252000, 3835000, 4207000, 5980000, 7840000, 9700000, 13420000], [2208000, 2838000, 3472000, 3900000, 4272000, 6410000, 8270000, 10130000, 13850000], [2328000, 3009000, 3688000, 4130000, 4502000, 6840000, 8700000, 10560000, 14280000]]}}</script>
+<script id="ist-ct-calc-js">
+/* CHANGE #ct-calc: tính giá chỉ theo đúng ô trong bảng, không nội suy */
+(function(){
+  var D=JSON.parse(document.getElementById('ist-ct-calc-data').textContent);
+  var sz=document.getElementById('ist-ct-c-size'), pg=document.getElementById('ist-ct-c-pages'), qt=document.getElementById('ist-ct-c-qty');
+  var oU=document.getElementById('ist-ct-c-unit'), oT=document.getElementById('ist-ct-c-total'), oS=document.getElementById('ist-ct-c-spec');
+  if(!sz||!pg||!qt) return;
+  function vnd(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'đ'; }
+  function fill(sel, items, keep){ var old=keep?sel.value:null; sel.innerHTML='';
+    items.forEach(function(it){ var o=document.createElement('option'); o.value=it[0]; o.textContent=it[1]; sel.appendChild(o); });
+    if(old!==null && [].some.call(sel.options,function(o){return o.value===old;})) sel.value=old; }
+  function build(){ var d=D[sz.value];
+    fill(pg, d.pages.map(function(p,i){ return [i, p+' trang']; }), false);
+    fill(qt, d.qty.map(function(q,i){ return [i, q[1]+' cuốn']; }), false);
+    qt.value=String(d.qty.length-1);
+    oS.textContent=d.label+' · '+d.spec+'. Giá tham khảo theo bảng, có thể thay đổi tùy thời điểm và yêu cầu.';
+    calc(); }
+  function calc(){ var d=D[sz.value], r=d.price[+pg.value], q=d.qty[+qt.value], cell=r[q[0]], n=q[1];
+    var unit=d.unit==='per'?cell:cell/n, total=d.unit==='per'?cell*n:cell;
+    oU.textContent=(d.unit==='per'||unit%1===0?'':'≈ ')+vnd(unit)+'/cuốn'; oT.textContent=vnd(total); }
+  sz.addEventListener('change',build); pg.addEventListener('change',calc); qt.addEventListener('change',calc);
+  build();
 })();
 </script>
 </body>
