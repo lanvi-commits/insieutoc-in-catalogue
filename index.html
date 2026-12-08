@@ -2227,6 +2227,28 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-ct-hero .ist-ct-tip button svg{width:14px; height:14px}
 }
 </style>
+<style id="ist-ct-hero-tweak-css">
+/* CHANGE #ct-topbar-m: mobile ẩn thanh email trên cùng như trang chủ / Giới thiệu (user 08/12) */
+@media (max-width:849px){ #top-bar{display:none!important} }
+/* CHANGE #ct-hero-compact: hero gọn thêm, H1 desktop giữ 36px (user 08/12) */
+.ist-ct-hero{padding:26px 0 30px}
+.ist-ct-hero h1{font-size:36px; margin-bottom:12px}
+.ist-ct-hero .ist-ct-rating{margin-bottom:12px}
+.ist-ct-hero .ist-ct-lead{margin-bottom:6px}
+.ist-ct-hero .ist-ct-more-btn{min-height:40px}
+.ist-ct-hero .ist-ct-trust{margin-bottom:18px; row-gap:10px}
+@media (max-width:1199px){ .ist-ct-hero h1{font-size:30px} }
+@media (max-width:1023px){ .ist-ct-hero h1{font-size:28px} }
+@media (max-width:767px){
+  .ist-ct-hero{padding:18px 0 22px}
+  .ist-ct-hero h1{font-size:22px; margin-bottom:10px}
+  .ist-ct-hero .ist-ct-media{margin-bottom:14px}
+  .ist-ct-hero .ist-ct-trust{margin-bottom:14px; row-gap:8px}
+  .ist-ct-hero .ist-ct-acts{gap:10px}
+  /* CHANGE #ct-h1-m-center: H1 mobile căn giữa (user 08/12) */
+  .ist-ct-hero h1{text-align:center}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
