@@ -2146,6 +2146,34 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-ct-bgart img{display:block; width:100%; height:100%; object-fit:cover; opacity:.14}
 }
 </style>
+<style id="ist-lcp-ist-ct-bgart-css">
+/* CHANGE #lcp-bgart: <picture> không tạo hộp riêng, CSS cũ của ảnh nền giữ nguyên (08/12) */
+.ist-ct-bgart picture{display:contents}
+</style>
+<style id="ist-ct-feat-nav-css">
+/* CHANGE #ct-feat-nav: nút slide giống trang chủ (.ist-svc-nav) — tròn ‹ · chấm · tròn › dưới slider */
+#an-pham-noi-bat{--brand-primary:#1673DD; --brand-surface:#FFFFFF; --brand-line:#D9E2EC; --brand-dot-off:#7891B0}
+#an-pham-noi-bat .product-slide .slick-arrow, #an-pham-noi-bat .product-slide .slick-dots{display:none!important}
+.ist-ct-fnav{display:flex; align-items:center; justify-content:center; gap:16px; margin-top:6px; visibility:hidden}  /* 6 + đệm dưới slick-list 16 = 22px như trang chủ */
+.ist-ct-fnav.is-ready{visibility:visible}
+.ist-ct-fnav.is-one{display:none}
+.ist-ct-farrow{display:flex; align-items:center; justify-content:center; width:44px; height:44px; min-height:0; margin:0; padding:0; border:1px solid var(--brand-line); border-radius:50%;
+  background:var(--brand-surface); color:var(--brand-primary); box-shadow:0 4px 14px rgba(11,79,168,.12); cursor:pointer}
+.ist-ct-farrow svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round}
+.ist-ct-farrow:hover{background:var(--brand-primary); border-color:var(--brand-primary); color:var(--brand-surface)}
+.ist-ct-farrow:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
+.ist-ct-farrow[aria-disabled=true]{opacity:.35; cursor:default; pointer-events:none}
+.ist-ct-fdots{display:flex; align-items:center; gap:10px; padding:10px 14px; border-radius:999px; background:var(--brand-surface); box-shadow:0 4px 14px rgba(11,79,168,.12)}
+.ist-ct-fdots span{width:8px; height:8px; border-radius:999px; background:var(--brand-dot-off)}
+.ist-ct-fdots span.is-on{width:26px; background:var(--brand-primary)}
+@media (prefers-reduced-motion:no-preference){.ist-ct-fdots span, .ist-ct-farrow{transition:width .25s ease-out, background-color .25s ease-out, border-color .25s ease-out, color .25s ease-out}}
+@media (max-width:767px){
+  .ist-ct-fnav{gap:8px}
+  .ist-ct-fdots{gap:5px; padding:8px 9px}
+  .ist-ct-fdots span{width:6px; height:6px}
+  .ist-ct-fdots span.is-on{width:16px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2362,11 +2390,11 @@ sales.insieutoc@gmail.com
 		<main data-rocket-location-hash="bd73b599510e3c4ba22a673838291c53" id="main" class="">
 <section class="ist-ct-hero" aria-labelledby="ist-ct-h1"><!-- CHANGE #ct-hero: thay div.service-banner (ảnh nền decal, H1 50px IN HOA) -->
 <!-- CHANGE #ct-bgart: 1 ảnh ghép (2 ảnh catalogue) chìm dưới nền hero (user 08/12) -->
-<div class="ist-ct-bgart" aria-hidden="true"><img src="wp-content/uploads/2026/12/in-catalogue-hero-nen-chim.webp" alt="" width="1600" height="560" loading="lazy" decoding="async"></div>
+<div class="ist-ct-bgart" aria-hidden="true"><picture><source media="(max-width:1199px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="wp-content/uploads/2026/12/in-catalogue-hero-nen-chim.webp" alt="" width="1600" height="560" fetchpriority="low" decoding="async"></picture><!-- CHANGE #lcp-bgart: ảnh nền là phần tử LCP desktop → tải ngay; <1200px không tải (08/12) --></div>
   <div class="ist-ct-wrap">
     <div class="ist-ct-text">
       <p class="ist-ct-rating"><span class="ist-g"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span class="ist-g-label">Đánh giá Google</span></span><span class="ist-score"><span>Điểm <strong>5,0/5</strong> (<a href="https://maps.app.goo.gl/TiiY1ZoHibLPGK7Q7" target="_blank" rel="nofollow noopener" aria-label="364 lượt đánh giá trên Google Maps (mở tab mới)">364 lượt đánh giá</a>)</span><span class="ist-stars" aria-hidden="true">★★★★★</span></span></p>
-      <h1 id="ist-ct-h1" class="main-title">In Catalogue giá rẻ số lượng ít TPHCM | Xưởng in Catalogue chuyên nghiệp TPHCM</h1>
+      <h1 id="ist-ct-h1" class="main-title">In Catalogue giá rẻ, số lượng ít tại TPHCM</h1><!-- CHANGE #ct-h1: user 08/12 -->
       <p class="ist-ct-lead">In Siêu Tốc chuyên nhận in catalogue đáp ứng mọi nhu cầu từ số lượng ít (1 cuốn) đến số lượng lớn chạy máy Offset. Chúng tôi đảm bảo sản phẩm in ấn sắc nét, đúng tiến độ với chi phí tối ưu, mang đến cho bạn giải pháp in catalogue chuyên nghiệp và linh hoạt!</p>
       <ul class="ist-ct-trust"><!-- CHANGE #ct-trust: 4 trust badge + tooltip, câu lấy từ thân trang (user 08/12) -->
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>In từ 1 cuốn</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-1" aria-label="Chi tiết: In từ 1 cuốn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-1">In Siêu Tốc nhận in số lượng ít, kể cả 1 cuốn bằng công nghệ in kỹ thuật số.</span></span></li>
@@ -2480,6 +2508,7 @@ sales.insieutoc@gmail.com
                                     </a>
                                 </div>
                                         </div>
+                <div class="ist-ct-fnav"><button type="button" class="ist-ct-farrow" data-dir="-1" aria-label="Xem ấn phẩm trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="ist-ct-fdots" aria-hidden="true"></div><button type="button" class="ist-ct-farrow" data-dir="1" aria-label="Xem thêm ấn phẩm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
             </div>
         </div>
     </nav>
@@ -3938,6 +3967,46 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
     if (s.currentSlide >= last) s.slickGoTo(0); else s.slickNext();
     auto = false;
   }, DELAY);
+})();
+</script>
+<script id="ist-ct-feat-nav-js">
+/* CHANGE #ct-feat-nav: nút ‹ › + chấm điều khiển slick của Ấn phẩm nổi bật */
+(function () {
+  var el = document.querySelector('#an-pham-noi-bat .product-slide');
+  var nav = document.querySelector('#an-pham-noi-bat .ist-ct-fnav');
+  if (!el || !nav) return;
+  var dots = nav.querySelector('.ist-ct-fdots'), arrows = nav.querySelectorAll('.ist-ct-farrow');
+  function S() { return el.classList.contains('slick-initialized') && el.slick; }
+  function last(s) { return Math.max(0, s.slideCount - s.options.slidesToShow); }
+  function render() {
+    var s = S();
+    if (!s) return;
+    var L = last(s), n = L + 1, cur = Math.min(s.currentSlide, L);
+    if (dots.children.length !== n) { dots.innerHTML = new Array(n + 1).join('<span></span>'); }
+    for (var k = 0; k < n; k++) dots.children[k].className = k === cur ? 'is-on' : '';
+    arrows[0].setAttribute('aria-disabled', cur <= 0 ? 'true' : 'false');
+    arrows[1].setAttribute('aria-disabled', 'false');  /* cuối → về đầu */
+    nav.classList.toggle('is-one', n <= 1);
+    nav.classList.add('is-ready');
+  }
+  [].forEach.call(arrows, function (b) {
+    b.addEventListener('click', function () {
+      var s = S();
+      if (!s) return;
+      var L = last(s), cur = Math.min(s.currentSlide, L);
+      if (+b.getAttribute('data-dir') > 0) s.slickGoTo(cur >= L ? 0 : cur + 1);
+      else s.slickGoTo(Math.max(0, cur - 1));
+    });
+  });
+  var boundTo = null;  /* feat5_fix dựng slick lại → gắn lại theo instance mới */
+  setInterval(function () {
+    var s = S();
+    if (s && boundTo !== s && window.jQuery) {
+      boundTo = s;
+      jQuery(el).off('.istnav').on('afterChange.istnav breakpoint.istnav setPosition.istnav', render);
+    }
+    render();
+  }, 400);
 })();
 </script>
 </body>
