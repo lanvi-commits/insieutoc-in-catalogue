@@ -114,3 +114,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: tab 6 loại catalogue — **mọi ảnh slider có caption bám đúng loại**: 6 ảnh đầu khôi phục nguyên văn caption gốc của site, 36 ảnh thêm có caption viết theo nội dung ảnh + loại catalogue; ALT giữ nguyên. Script `s3_caption_fix.py`.
 - 08/12/2026: Quy cách > Gia công sau in — **2 cột đều: chữ | ảnh**; 4 công đoạn (Cắt xén / Cán màng / Đóng cuốn / Phủ UV) từ thẻ có icon → **danh sách đánh số thường**, chữ giữ nguyên. Script `gcsi_fix.py`.
 - 08/12/2026: caption ảnh 6 loại catalogue **cách viền thẻ** (đệm 12px trên, 16px trái/phải/dưới). Script `cap_pad_fix.py`.
+- 08/12/2026: Quy cách > Công nghệ in — **bỏ ảnh máy in offset Komori Lithrone G37** (34236, kèm chú thích); đoạn "Ngoài ra…" trải hết chiều ngang. Script `img_rm_34236_fix.py`.
