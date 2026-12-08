@@ -2333,6 +2333,17 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
 .ist-ct-pb table.ist-ct-price thead th, .ist-ct-pb table.ist-ct-price thead th *,
 .ist-ct-pb table.ist-ct-price tbody th, .ist-ct-pb table.ist-ct-price tbody th *{font-weight:700!important; color:#111111}
 </style>
+<style id="ist-ct-calc-cta-css">
+/* CHANGE #ct-calc-cta: nút "Tính giá nhanh" → khối tính giá (user 08/12) */
+.ist-ct-quote svg{width:18px; height:18px; flex:0 0 18px}
+#tinh-gia-nhanh{scroll-margin-top:100px}
+@media (max-width:849px){ #tinh-gia-nhanh{scroll-margin-top:80px} }
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  #tinh-gia-nhanh:target{animation:ist-ct-calc-ping 1.6s ease-out .4s 1}
+}
+@keyframes ist-ct-calc-ping{0%{box-shadow:0 0 0 0 rgba(196,22,28,.45)} 100%{box-shadow:0 0 0 14px rgba(196,22,28,0)}}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -2569,7 +2580,7 @@ sales.insieutoc@gmail.com
         <li><svg class="ist-ct-check" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Đổi khi có lỗi in</span><span class="ist-ct-tip"><button type="button" aria-describedby="ist-ct-tip-4" aria-label="Chi tiết: Đổi khi có lỗi in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5.5M12 7.6v.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><span role="tooltip" id="ist-ct-tip-4">In Siêu Tốc bảo hành thành phẩm và hỗ trợ đổi khi có lỗi in.</span></span></li>
       </ul>
       <div class="ist-ct-acts">
-        <a class="ist-ct-btn ist-ct-quote" href="tel:0903796829"><i class="icon-phone" aria-hidden="true"></i>Báo giá: 0903 79 68 29</a>
+        <a class="ist-ct-btn ist-ct-quote" href="#tinh-gia-nhanh"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="2.5" width="16" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="5.5" width="10" height="4" rx="1" fill="currentColor"/><circle cx="8.5" cy="13" r="1.2" fill="currentColor"/><circle cx="12" cy="13" r="1.2" fill="currentColor"/><circle cx="15.5" cy="13" r="1.2" fill="currentColor"/><circle cx="8.5" cy="17" r="1.2" fill="currentColor"/><circle cx="12" cy="17" r="1.2" fill="currentColor"/><circle cx="15.5" cy="17" r="1.2" fill="currentColor"/></svg>Tính giá nhanh</a><!-- CHANGE #ct-calc-cta: nút đỏ nhảy xuống khối tính giá (user 08/12) -->
         <a class="ist-ct-btn ist-ct-zalo" href="https://zalo.me/0903796829" target="_blank" rel="noopener">Chat Zalo nhận báo giá</a><!-- CHANGE #ct-zalo-text: theo ảnh mẫu user 08/12 -->
       </div>
     </div>
@@ -2904,7 +2915,7 @@ sales.insieutoc@gmail.com
 </table></div></div></details>
 </div>
 <div class="ist-ct-pb-side">
-<div class="ist-ct-calc" role="group" aria-labelledby="ist-ct-calc-h"><!-- CHANGE #ct-calc: tính giá nhanh từ 2 bảng giá (user 08/12) -->
+<div class="ist-ct-calc" id="tinh-gia-nhanh" role="group" aria-labelledby="ist-ct-calc-h"><!-- CHANGE #ct-calc: tính giá nhanh từ 2 bảng giá (user 08/12) -->
   <p class="ist-ct-calc-h" id="ist-ct-calc-h">Tính giá nhanh</p>
   <div class="ist-ct-calc-f">
     <label>Khổ<select id="ist-ct-c-size"><option value="A4">A4 dọc</option><option value="A5">A5 dọc</option></select></label>
