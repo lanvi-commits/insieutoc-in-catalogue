@@ -95,3 +95,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: **FAQ — mở câu này thì câu đang mở tự gập lại** (10 câu chung `name="ist-vs-faq"`). Script `faq_excl_fix.py`.
 - 08/12/2026: **FAQ căn giữa** (khung 960px trước dính lề trái của khối 1193px). Sửa trong `vs_sections.css.html` + `vs_css_refresh.py`.
 - 08/12/2026: câu **Lưu ý bảng giá chuyển lên cột phải, ngay dưới ô Tính giá nhanh** (15px, nghiêng, xám, căn giữa theo ô). Script `pb_note_side_fix.py`.
+- 08/12/2026: tab 6 loại catalogue — **đánh số 1–6** (vòng tròn xanh như 5 ô Quy cách, 26px; mobile 22px). Script `s3_num_fix.py`.
