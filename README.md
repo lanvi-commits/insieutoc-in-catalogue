@@ -96,3 +96,5 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: **FAQ căn giữa** (khung 960px trước dính lề trái của khối 1193px). Sửa trong `vs_sections.css.html` + `vs_css_refresh.py`.
 - 08/12/2026: câu **Lưu ý bảng giá chuyển lên cột phải, ngay dưới ô Tính giá nhanh** (15px, nghiêng, xám, căn giữa theo ô). Script `pb_note_side_fix.py`.
 - 08/12/2026: tab 6 loại catalogue — **đánh số 1–6** (vòng tròn xanh như 5 ô Quy cách, 26px; mobile 22px). Script `s3_num_fix.py`.
+- 08/12/2026: **"Vì sao nên đặt in tại xưởng in trực tiếp?" làm giống khối "Tại sao chọn In Siêu Tốc VN?" của trang chủ** — trái ảnh lớn (ảnh sẵn có, giữ chú thích), phải accordion đánh số 1–7 (mục mở nền trắng + vạch xanh trái, mũi tên; mở mục này mục khác gập), cuối nút đỏ "Nhận báo giá nhanh" → Zalo. Tiêu đề không thành H3, chữ giữ nguyên. Mobile: ảnh trên, accordion dưới, nút rộng hết. Script `wc_acc_fix.py`.
+- 08/12/2026: Quy cách > Kích thước — **bỏ ảnh sơ đồ kích thước** (34234, kèm chú thích); 2 đoạn văn cạnh ảnh trải hết chiều ngang. Script `img_rm_34234_fix.py`.
