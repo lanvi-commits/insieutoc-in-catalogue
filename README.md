@@ -93,3 +93,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12/2026: tab 6 loại catalogue — **đoạn văn 2 cột đều như tab Thời trang**: mỗi đoạn nằm trọn 1 cột (không còn câu bị cắt sang cột bên); Nội thất / Spa / Bìa cứng tách đoạn dài ngay chỗ hết câu để 2 cột gần bằng nhau (chênh ≤ ~1,5 dòng, chữ giữ nguyên 100%); Khổ A4 / A5 chỉ 2 đoạn ngắn → giữ nguyên. Script `s3_balance_fix.py`.
 - 08/12/2026: **bỏ 2 khối theme cuối trang: "Thành tựu đạt được" (200.000+ / 50.000+ / 10+) và "Cảm nhận khách hàng"** (slider đánh giá). Script `stats_testi_rm_fix.py`.
 - 08/12/2026: **FAQ — mở câu này thì câu đang mở tự gập lại** (10 câu chung `name="ist-vs-faq"`). Script `faq_excl_fix.py`.
+- 08/12/2026: **FAQ căn giữa** (khung 960px trước dính lề trái của khối 1193px). Sửa trong `vs_sections.css.html` + `vs_css_refresh.py`.
