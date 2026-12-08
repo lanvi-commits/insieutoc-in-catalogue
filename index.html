@@ -2351,7 +2351,12 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
 </style>
 <style id="ist-vs-css">
 /* CHANGE #ct-vs-sections: 11 section visual semantic dưới bảng giá (user 08/12) */
-.ist-vs{--vs-gap:24px; color:var(--brand-text)}
+/* token theme chỉ khai báo trong từng khối (.ist-ct-pb…) → khai lại cho khối này, cùng giá trị */
+.ist-vs{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-ink:#111111; --brand-text:#2B2B2B; --brand-muted:#5B6470;
+  --brand-line:#D9E2EC; --brand-line-strong:#7B8794; --brand-panel:#EEF5FD; --brand-red:#E53935; --brand-red-dark:#C4161C;
+  --brand-ok:#1A9E5C; --brand-surface:#FFFFFF; color:var(--brand-text)}
+.ist-vs ul > li, .ist-vs ol > li{list-style:none}
+.ist-vs figure.wp-caption figcaption{font-style:normal; background:none}
 .ist-vs .ist-ct-sec{padding:44px 0; scroll-margin-top:90px}
 .ist-vs .ist-ct-sec:nth-of-type(even){background:var(--brand-panel); box-shadow:0 0 0 100vmax var(--brand-panel); clip-path:inset(0 -100vmax)}
 .ist-vs .ist-ct-sec > h2{position:relative; margin:0 0 22px; padding-bottom:12px}
@@ -2381,6 +2386,7 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
 /* thẻ icon (②, ⑥, ⑩) */
 .ist-vs ul.ist-vs-cards{display:grid; gap:14px; margin:0; padding:0; list-style:none}
 .ist-vs ul.ist-vs-c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ist-vs ul.ist-vs-c2 > li:last-child:nth-child(odd){grid-column:1 / -1}  /* thẻ lẻ cuối trải 2 cột, khỏi hụt ô */
 .ist-vs ul.ist-vs-c3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .ist-vs ul.ist-vs-cards > li{display:flex; gap:14px; align-items:flex-start; margin:0; padding:18px; border:1px solid var(--brand-line); border-radius:14px; background:var(--brand-surface); font-size:15px; line-height:1.6}
 .ist-vs ul.ist-vs-cards > li strong:first-child{display:block; margin-bottom:4px; font-size:16px; color:var(--brand-ink)}
@@ -2397,6 +2403,7 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
 .ist-vs-typenav a{display:inline-block; padding:7px 14px; border-radius:999px; background:var(--brand-panel); font-size:14px; font-weight:600; text-decoration:none}
 .ist-vs-typenav a:hover, .ist-vs-typenav a:focus-visible{background:var(--brand-primary); color:var(--brand-surface)}
 .ist-vs .ist-vs-type{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); gap:32px; align-items:start; padding:26px 0; border-top:1px solid var(--brand-line)}
+.ist-vs .ist-vs-type:nth-of-type(even){grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
 .ist-vs .ist-vs-type:nth-of-type(even) .ist-vs-type-media{order:2}
 .ist-vs-type-media{position:sticky; top:96px}
 .ist-vs-tag{display:inline-block; margin-bottom:8px; padding:3px 10px; border-radius:999px; background:#FDECEC; color:var(--brand-red-dark); font-size:12px; font-weight:700}
@@ -2474,8 +2481,9 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
 .ist-vs-step-n{position:relative; display:grid; place-items:center; width:46px; height:46px; margin:0 auto 12px; border-radius:50%; background:var(--brand-primary); color:var(--brand-surface); font-size:18px; font-weight:800; box-shadow:0 0 0 6px var(--brand-panel)}
 .ist-vs ol.ist-vs-steps > li > div > strong:first-child{display:block; color:var(--brand-red-dark); text-transform:uppercase; font-size:13px; letter-spacing:.05em}
 /* ⑨ lưu ý */
-.ist-vs ul.ist-vs-checks{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:0; padding:0; list-style:none}
-.ist-vs ul.ist-vs-checks > li{margin:0; padding:18px; border-radius:14px; border:1px solid var(--brand-line); background:var(--brand-surface); font-size:15px; line-height:1.6}
+.ist-vs ul.ist-vs-checks{display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:14px; margin:0; padding:0; list-style:none}
+.ist-vs ul.ist-vs-checks > li{grid-column:span 2; margin:0; padding:18px; border-radius:14px; border:1px solid var(--brand-line); background:var(--brand-surface); font-size:15px; line-height:1.6}
+.ist-vs ul.ist-vs-checks > li:nth-child(n+4){grid-column:span 3}
 .ist-vs ul.ist-vs-checks .ist-vs-ico{background:#E2F5EA; color:var(--brand-ok)}
 .ist-vs-key{display:block; margin:10px 0 4px; font-size:17px; font-weight:800; color:var(--brand-ink)}
 /* ⑪ FAQ */
@@ -2502,6 +2510,8 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-vs ul.ist-vs-sizes, .ist-vs ul.ist-vs-papers{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ist-vs-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
   .ist-vs ul.ist-vs-checks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ist-vs ul.ist-vs-checks > li, .ist-vs ul.ist-vs-checks > li:nth-child(n+4){grid-column:auto}
+  .ist-vs ul.ist-vs-checks > li:last-child{grid-column:1 / -1}
   .ist-vs ul.ist-vs-c3{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:849px){
@@ -2530,8 +2540,16 @@ table.ist-ct-price th{font-weight:400; text-transform:none; letter-spacing:norma
   .ist-vs-faq > summary h3{font-size:15px}
   .ist-vs-faq-a{padding:0 14px 14px}
 }
-@media (max-width:389px){
+@media (max-width:767px){
+  /* kích thước + giấy: 1 cột, hình minh hoạ bên trái chữ (2 cột ở 390px bóp chữ còn ~110px) */
   .ist-vs ul.ist-vs-sizes, .ist-vs ul.ist-vs-papers{grid-template-columns:minmax(0,1fr)}
+  .ist-vs ul.ist-vs-sizes > li, .ist-vs ul.ist-vs-papers > li{display:grid; grid-template-columns:96px minmax(0,1fr); gap:14px; align-items:start}
+  .ist-vs-sizes-v{height:auto; margin:0; padding:0; border:0}
+  .ist-vs-swatch{height:72px; margin:0}
+  .ist-vs ol.ist-vs-specnav{display:flex; flex-wrap:wrap; gap:8px}
+  .ist-vs-specnav a{padding:8px 12px 8px 8px; font-size:13.5px}
+  .ist-vs-specnav .ist-vs-num{width:24px; height:24px; font-size:12px}
+  .ist-vs ul.ist-vs-checks > li:last-child{grid-column:auto}
 }
 </style>
 </head>
