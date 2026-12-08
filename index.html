@@ -2968,6 +2968,60 @@ section[aria-labelledby="vi-sao-nen-dat-in-tai-xuong-in-truc-tiep"] .ist-vs-wc-m
 @media (max-width:849px){ section[aria-labelledby="vi-sao-nen-dat-in-tai-xuong-in-truc-tiep"] .ist-vs-wc-media{min-height:0; aspect-ratio:4/3} }
 @media (prefers-reduced-motion:no-preference){ section[aria-labelledby="vi-sao-nen-dat-in-tai-xuong-in-truc-tiep"] .ist-vs-wc-media img.ist-vs-wc-img{transition:opacity .35s ease-out, transform .5s ease-out} }
 </style>
+<style id="ist-dv-css">
+/* CHANGE #ct-svc-cards: Dịch vụ khác = thẻ ảnh dọc như trang chủ, 4 thẻ/khung; bớt khoảng trống phía trên (user 08/12) */
+.an-pham-section{--brand-primary:#1673DD; --brand-primary-dark:#0B4FA8; --brand-surface:#FFFFFF; --brand-line:#D9E2EC; --brand-dot-off:#C9D6E6; --dv-gap:16px; padding-top:8px!important; margin-top:0!important}
+.an-pham-section .section-title{margin-bottom:22px}
+.ist-dv-track{display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 3*var(--dv-gap))/4); gap:var(--dv-gap); overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; padding:4px 2px 6px}
+.ist-dv-track::-webkit-scrollbar{display:none}
+.ist-dv-track:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px; border-radius:18px}
+.ist-dv-card{position:relative; z-index:0; display:flex; flex-direction:column; justify-content:flex-end; aspect-ratio:.87; overflow:hidden; border:1px solid var(--brand-line); border-radius:18px;
+  background:#0B1F3A; scroll-snap-align:start; isolation:isolate}
+.ist-dv-card img{position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; object-position:0 0}
+.ist-dv-card::before{content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(to top, rgba(6,22,46,.88) 0%, rgba(6,22,46,.55) 24%, rgba(6,22,46,0) 46%)}
+.ist-dv-body{padding:16px 16px 18px}
+.an-pham-section .ist-dv-title{margin:0 0 12px; font-size:18px; line-height:1.25; font-weight:800; letter-spacing:.02em; text-transform:uppercase; text-shadow:0 1px 10px rgba(6,22,46,.45)}
+.an-pham-section .ist-dv-title a{color:var(--brand-surface); text-decoration:none}
+.an-pham-section .ist-dv-title a:focus-visible{outline:2px solid var(--brand-surface); outline-offset:2px; border-radius:4px}
+.ist-dv-acts{display:flex; gap:8px}
+html body .an-pham-section button.ist-dv-btn{flex:1 1 0; min-height:40px; margin:0; padding:8px 10px; border:1px solid rgba(255,255,255,.85); border-radius:999px; background:transparent; color:var(--brand-surface);
+  font:inherit; font-size:14.5px; font-weight:700; line-height:1.2; letter-spacing:normal; text-transform:none; cursor:pointer; box-shadow:none}
+html body .an-pham-section button.ist-dv-btn-q{border-color:var(--brand-primary); background:var(--brand-primary); box-shadow:0 6px 16px rgba(22,115,221,.35)}
+html body .an-pham-section button.ist-dv-btn:hover{background:rgba(255,255,255,.16)}
+html body .an-pham-section button.ist-dv-btn-q:hover{background:var(--brand-primary-dark); border-color:var(--brand-primary-dark)}
+html body .an-pham-section button.ist-dv-btn:focus-visible{outline:2px solid var(--brand-surface); outline-offset:2px}
+.ist-dv-nav{display:flex; align-items:center; justify-content:center; gap:16px; margin-top:20px}
+html body .an-pham-section button.ist-dv-arrow{display:flex; align-items:center; justify-content:center; width:44px; height:44px; min-height:0; margin:0; padding:0; border:1px solid var(--brand-line); border-radius:50%;
+  background:var(--brand-surface); color:var(--brand-primary); box-shadow:0 4px 14px rgba(11,79,168,.12); cursor:pointer}
+.ist-dv-arrow svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round}
+html body .an-pham-section button.ist-dv-arrow:hover{background:var(--brand-primary); border-color:var(--brand-primary); color:var(--brand-surface)}
+html body .an-pham-section button.ist-dv-arrow:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
+html body .an-pham-section button.ist-dv-arrow[aria-disabled=true]{opacity:.35; cursor:default}
+.ist-dv-dots{display:flex; align-items:center; gap:10px; padding:10px 14px; border-radius:999px; background:var(--brand-surface); box-shadow:0 4px 14px rgba(11,79,168,.12)}
+.ist-dv-dots span{width:8px; height:8px; border-radius:999px; background:var(--brand-dot-off)}
+.ist-dv-dots span.is-on{width:26px; background:var(--brand-primary)}
+@media (prefers-reduced-motion:no-preference){
+  .ist-dv-track{scroll-behavior:smooth}
+  .ist-dv-dots span{transition:width .25s ease-out, background-color .2s ease-out}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .ist-dv-card img{transition:transform .5s ease-out}
+  .ist-dv-card:hover img{transform:scale(1.04)}
+  .ist-dv-card{transition:border-color .2s ease-out}
+  .ist-dv-card:hover{border-color:var(--brand-primary)}
+}
+@media (max-width:1023px){ .ist-dv-track{grid-auto-columns:calc((100% - 2*var(--dv-gap))/3)} }
+@media (max-width:767px){
+  .an-pham-section{--dv-gap:12px}
+  .ist-dv-track{grid-auto-columns:calc((100% - var(--dv-gap)) / 2.18)}
+  .ist-dv-card{aspect-ratio:4/5; border-radius:16px}
+  .ist-dv-card::before{background:linear-gradient(to top, rgba(6,22,46,.92) 0%, rgba(6,22,46,.72) 48%, rgba(6,22,46,0) 78%)}  /* thẻ nhỏ: chữ + 2 nút chiếm gần nửa thẻ */
+  .ist-dv-body{padding:12px}
+  .an-pham-section .ist-dv-title{font-size:14.5px; margin-bottom:10px}
+  .ist-dv-acts{flex-direction:column; gap:6px}
+  html body .an-pham-section button.ist-dv-btn{flex:none; min-height:36px; font-size:13.5px; padding:6px 8px}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -3598,235 +3652,10 @@ Catalogue là cách viết Anh – Anh, còn catalog là cách viết Anh – M�
                 </h2>
             </div>
             <div class="col medium-12 small-12">
-                <div class="product-slide">
-                                                    <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-decal/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in decal tphcm tại In Siêu Tốc" decoding="async" srcset="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/dich-vu-in-decal-tphcm-tai-In-Sieu-Toc.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In decal</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-tem-nhan/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tem nhãn giá rẻ tại In Siêu Tốc" decoding="async" srcset="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg 800w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-768x576.jpg 768w, wp-content/uploads/2025/02/in-tem-nhan-gia-re-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/in-tem-nhan-gia-re.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In Tem Nhãn</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-hop-giay/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Nhiều hộp giấy vuông in họa tiết màu pastel đựng trà túi lọc" decoding="async" srcset="wp-content/uploads/2026/10/thumbnail-3.jpg 800w, wp-content/uploads/2026/10/thumbnail-3-768x576.jpg 768w, wp-content/uploads/2026/10/thumbnail-3-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2026/10/thumbnail-3.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In Hộp Giấy</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-tui-giay-gia-re/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="512" height="462" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in túi giấy" decoding="async" srcset="wp-content/uploads/2020/10/in-tui-giay.jpg 512w, wp-content/uploads/2020/10/in-tui-giay-510x460.jpg 510w" sizes="(max-width: 512px) 100vw, 512px" src="wp-content/uploads/2020/10/in-tui-giay.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In Túi Giấy Giá Rẻ Tại TPHCM, In Túi Giấy Theo Yêu Cầu, In Nhanh, Lấy Liền</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-to-roi/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="dịch vụ in tờ rơi in siêu tốc" decoding="async" srcset="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/dich-vu-in-to-roi-in-sieu-toc.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In tờ rơi</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-bao-thu/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="1137" height="800" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bao thư" decoding="async" srcset="wp-content/uploads/2021/03/in-bao-thu.jpg 1137w, wp-content/uploads/2021/03/in-bao-thu-510x359.jpg 510w, wp-content/uploads/2021/03/in-bao-thu-768x540.jpg 768w" sizes="(max-width: 1137px) 100vw, 1137px" src="wp-content/uploads/2021/03/in-bao-thu.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In bao thư</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-bia-ho-so-folder/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="1500" height="1020" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in bìa hồ sơ folder" decoding="async" srcset="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg 1500w, wp-content/uploads/2021/03/in-bia-ho-so-folder-510x347.jpg 510w, wp-content/uploads/2021/03/in-bia-ho-so-folder-768x522.jpg 768w" sizes="(max-width: 1500px) 100vw, 1500px" src="wp-content/uploads/2021/03/in-bia-ho-so-folder.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In bìa hồ sơ &#8211; Folder</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-bieu-mau-carbonless/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="600" height="400" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="" decoding="async" srcset="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg 600w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-510x340.jpg 510w, wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm-300x200.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" src="wp-content/uploads/2017/07/in-bieu-mau-carbonless-gia-re-thiet-ke-theo-yeu-cau-tphcm.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In biểu mẫu</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-giay-tieu-de-letterhead/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="1588" height="1592" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in giấy tiêu đề letterhead" decoding="async" srcset="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg 1588w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-100x100.jpg 100w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-510x511.jpg 510w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-768x770.jpg 768w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-1532x1536.jpg 1532w, wp-content/uploads/2021/03/in-giay-tieu-de-letterhead-120x120.jpg 120w" sizes="(max-width: 1588px) 100vw, 1588px" src="wp-content/uploads/2021/03/in-giay-tieu-de-letterhead.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In giấy tiêu đề &#8211; Letterhead</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-gift-voucher/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="1999" height="1428" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in gift voucher" decoding="async" srcset="wp-content/uploads/2021/03/in-gift-voucher.jpg 1999w, wp-content/uploads/2021/03/in-gift-voucher-510x364.jpg 510w, wp-content/uploads/2021/03/in-gift-voucher-768x549.jpg 768w, wp-content/uploads/2021/03/in-gift-voucher-1536x1097.jpg 1536w" sizes="(max-width: 1999px) 100vw, 1999px" src="wp-content/uploads/2021/03/in-gift-voucher.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In Gift / Voucher</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-lich/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="1000" height="750" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in lịch" decoding="async" srcset="wp-content/uploads/2021/03/in-lich.jpg 1000w, wp-content/uploads/2021/03/in-lich-510x383.jpg 510w, wp-content/uploads/2021/03/in-lich-768x576.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" src="wp-content/uploads/2021/03/in-lich.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In lịch</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-menu-thuc-don/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in menu chuyên nghiệp" decoding="async" srcset="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg 800w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-768x576.jpg 768w, wp-content/uploads/2024/09/in-menu-chuyen-nghiep-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2024/09/in-menu-chuyen-nghiep.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In menu &#8211; thực đơn</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-name-card/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="800" height="600" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in name card in siêu tốc" decoding="async" srcset="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg 800w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-768x576.jpg 768w, wp-content/uploads/2025/02/in-name-card-in-sieu-toc-510x383.jpg 510w" sizes="(max-width: 800px) 100vw, 800px" src="wp-content/uploads/2025/02/in-name-card-in-sieu-toc.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In Name Card</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-phieu-bao-hanh/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="640" height="320" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in phiếu bảo hành" decoding="async" srcset="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg 640w, wp-content/uploads/2021/03/in-phieu-bao-hanh-510x255.jpg 510w" sizes="(max-width: 640px) 100vw, 640px" src="wp-content/uploads/2021/03/in-phieu-bao-hanh.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In phiếu bảo hành</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-poster/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="1357" height="1999" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in poster" decoding="async" srcset="wp-content/uploads/2021/03/in-poster.jpg 1357w, wp-content/uploads/2021/03/in-poster-510x751.jpg 510w, wp-content/uploads/2021/03/in-poster-768x1131.jpg 768w, wp-content/uploads/2021/03/in-poster-1043x1536.jpg 1043w" sizes="(max-width: 1357px) 100vw, 1357px" src="wp-content/uploads/2021/03/in-poster.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In poster</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                                        <div class="product-item">
-                                    <a href="https://insieutoc.vn/in-ve-giu-xe/" rel="nofollow">
-                                        <div class="image-box">
-
-                                            <img loading="lazy" width="498" height="358" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="in vé giữ xe" decoding="async" src="wp-content/uploads/2021/03/in-ve-giu-xe.jpg" />                                            
-                                        </div>
-                                        <div class="product-info">
-                                            <p class="product-name">In vé giữ xe</p>
-                                            <!-- <div class="product-desc">
-                                                <p>In catalogue là dịch vụ thiết kế và in ấn một ấn phẩm nhiều trang đóng thành cuốn, tập hợp danh mục sản phẩm hoặc dịch vụ, trình bày đầy đủ thông tin và hình ảnh của doanh nghiệp đến khách hàng tiềm năng. In Siêu Tốc cung cấp giải pháp in ấn trọn gói [&#8230;]
-                                            </div> -->
-                                        </div>
-                                    </a>
-                                </div>
-                                        </div>
-            </div>
-        </div>
-    </aside>
+                <div class="ist-dv"><!-- CHANGE #ct-svc-cards: thẻ ảnh dọc như khối Dịch vụ trang chủ, 4 thẻ/khung (user 08/12) --><div class="ist-dv-track" tabindex="0" role="region" aria-label="16 dịch vụ in ấn khác, cuộn ngang để xem thêm"><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/in-decal.jpg" alt="In decal tem nhãn dán chống nước, chất lượng bền màu" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-decal/" rel="nofollow">In decal</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-decal/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/tem-nhan.jpg" alt="In tem nhãn sản phẩm, nhãn dán thương hiệu theo số lượng" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-tem-nhan/" rel="nofollow">In Tem Nhãn</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-tem-nhan/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2021/10/thiet-ke-mau-va-in-hop-giay-my-pham-.jpg" alt="hộp giấy mỹ phẩm số lượng ít" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-hop-giay/" rel="nofollow">In Hộp Giấy</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-hop-giay/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/tui-giay.jpg" alt="In túi giấy đựng hàng theo kích thước, in logo thương hiệu" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-tui-giay-gia-re/" rel="nofollow">In túi giấy</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-tui-giay-gia-re/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/to-roi.jpg" alt="In tờ rơi quảng cáo, tờ gấp giá rẻ, giao hàng nhanh" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-to-roi/" rel="nofollow">In tờ rơi</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-to-roi/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/thu-moi.jpg" alt="In thư mời sự kiện, thiệp mời trang trọng theo yêu cầu" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-bao-thu/" rel="nofollow">In bao thư</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-bao-thu/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2021/10/in-bia-kep-ho-so-folder.jpg" alt="In bìa hồ sơ" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-bia-ho-so-folder/" rel="nofollow">In bìa hồ sơ – Folder</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-bia-ho-so-folder/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/bieu-mau.jpg" alt="In biểu mẫu theo yêu cầu - nhanh chóng, giá rẻ tại insieutoc.vn" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-bieu-mau-carbonless/" rel="nofollow">In biểu mẫu</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-bieu-mau-carbonless/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/in-giay-tieu-de.jpg" alt="In giấy tiêu đề công ty (letterhead) chuyên nghiệp, số lượng lớn" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-giay-tieu-de-letterhead/" rel="nofollow">In giấy tiêu đề – Letterhead</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-giay-tieu-de-letterhead/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/gift-voucher.jpg" alt="In gift voucher phiếu quà tặng cao cấp theo yêu cầu" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-gift-voucher/" rel="nofollow">In Gift / Voucher</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-gift-voucher/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/in-lich.jpg" alt="In lịch tết, lịch treo tường theo yêu cầu giá rẻ tại insieutoc.vn" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-lich/" rel="nofollow">In lịch</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-lich/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/menu-1.jpg" alt="In menu nhà hàng, quán ăn đẹp, sang trọng theo yêu cầu" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-menu-thuc-don/" rel="nofollow">In menu – thực đơn</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-menu-thuc-don/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/name-card.jpg" alt="In name card danh thiếp nhanh giá rẻ, nhiều loại chất liệu" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-name-card/" rel="nofollow">In Name Card</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-name-card/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2021/10/in-nhanh-name-card.jpg" alt="In phiếu bảo hành" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-phieu-bao-hanh/" rel="nofollow">In phiếu bảo hành</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-phieu-bao-hanh/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/Poster.jpg" alt="In poster quảng cáo khổ lớn, màu sắc sắc nét, giá rẻ" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-poster/" rel="nofollow">In poster</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-poster/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article><article class="ist-dv-card"><img src="wp-content/uploads/2026/03/phieu-giu-xe.jpg" alt="In phiếu giữ xe cuộn, phiếu đỗ xe theo yêu cầu" width="800" height="600" loading="lazy" decoding="async"><div class="ist-dv-body"><p class="ist-dv-title"><a href="https://insieutoc.vn/in-ve-giu-xe/" rel="nofollow">In vé giữ xe</a></p><div class="ist-dv-acts"><button type="button" class="ist-dv-btn" onclick="location.href='https://insieutoc.vn/in-ve-giu-xe/'">Chi tiết</button><button type="button" class="ist-dv-btn ist-dv-btn-q" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')">Báo giá</button></div></div></article></div><div class="ist-dv-nav"><button type="button" class="ist-dv-arrow" data-dir="-1" aria-label="Dịch vụ trước"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6"/></svg></button><div class="ist-dv-dots" aria-hidden="true"></div><button type="button" class="ist-dv-arrow" data-dir="1" aria-label="Dịch vụ sau"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+</div>
+</div>
+</aside>
 
 
 
@@ -4412,6 +4241,29 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
   var ds=[].slice.call(box.querySelectorAll('.ist-vs-wc-i')), imgs=box.querySelectorAll('.ist-vs-wc-img');
   ds.forEach(function(d,k){ d.addEventListener('toggle',function(){ if(!d.open) return;
     [].forEach.call(imgs,function(im,j){ var on=j===k; im.classList.toggle('is-on',on); if(on){ im.removeAttribute('aria-hidden'); im.loading='eager'; } else im.setAttribute('aria-hidden','true'); }); }); });
+})();
+</script>
+<script id="ist-dv-js">
+/* CHANGE #ct-svc-cards: mũi tên, chấm trang, tự trượt 5s (dừng khi rê chuột/focus; tắt khi giảm chuyển động) (user 08/12) */
+(function(){
+  var root=document.querySelector('.ist-dv'); if(!root) return;
+  var t=root.querySelector('.ist-dv-track'), dots=root.querySelector('.ist-dv-dots'), arrows=root.querySelectorAll('.ist-dv-arrow');
+  var reduce=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, hold=false, seen=false;
+  function per(){ var c=t.firstElementChild; return c ? Math.max(1, Math.round(t.clientWidth/(c.getBoundingClientRect().width+parseFloat(getComputedStyle(t).columnGap||0)))) : 1; }
+  function pages(){ return Math.max(1, Math.ceil(t.children.length/per())); }
+  function cur(){ return t.scrollLeft+t.clientWidth>=t.scrollWidth-4 ? pages()-1 : Math.round(t.scrollLeft/t.clientWidth); }
+  function go(i){ var n=pages(); i=(i+n)%n; var c=t.children[Math.min(i*per(), t.children.length-1)]; t.scrollTo({left:c.offsetLeft-t.firstElementChild.offsetLeft, behavior:reduce?'auto':'smooth'}); }
+  function draw(){ var n=pages(), k=cur();
+    if(dots.children.length!==n){ dots.innerHTML=''; for(var i=0;i<n;i++) dots.appendChild(document.createElement('span')); }
+    [].forEach.call(dots.children,function(d,i){ d.classList.toggle('is-on', i===k); });
+    arrows[0].setAttribute('aria-disabled', k<=0); arrows[1].setAttribute('aria-disabled', k>=n-1); }
+  [].forEach.call(arrows,function(b){ b.addEventListener('click',function(){ go(cur()+(+b.getAttribute('data-dir'))); }); });
+  t.addEventListener('scroll',function(){ requestAnimationFrame(draw); },{passive:true});
+  root.addEventListener('mouseenter',function(){ hold=true; }); root.addEventListener('mouseleave',function(){ hold=false; });
+  root.addEventListener('focusin',function(){ hold=true; }); root.addEventListener('focusout',function(){ hold=false; });
+  if('IntersectionObserver' in window) new IntersectionObserver(function(es){ seen=es[0].isIntersecting; },{threshold:.4}).observe(t); else seen=true;
+  if(!reduce) setInterval(function(){ if(seen && !hold && !document.hidden) go(cur()+1); }, 5000);
+  window.addEventListener('resize',draw); draw();
 })();
 </script>
 </body>
