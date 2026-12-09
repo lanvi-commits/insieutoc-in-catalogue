@@ -156,3 +156,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: In số lượng ít — 2 ô giá chỉ hiện nhãn + giá; mô tả gập trong `<details>` "Xem chi tiết" (không JS, chữ vẫn trong HTML); ô không giãn theo ô bên cạnh (`slit_stat_more_fix.py`).
 - 09/12: Mẫu thiết kế — 2 mẫu/hàng, tối đa 2 hàng; desktop ≥1024px thẻ nằm ngang (ảnh trái, chữ phải), tablet thẻ dọc 2 cột, mobile 2 thẻ/hàng; câu "Nếu cần đối chiếu sát hơn…" → blockquote (`mau_2col_fix.py`).
 - 09/12: Mẫu thiết kế — thẻ mẫu về dạng dọc (ảnh trên, tên + mô tả dưới), vẫn 2 mẫu/hàng, tối đa 2 hàng (`mau_vert_fix.py`).
+- 09/12: Mẫu thiết kế — lưới 2×2 thành slide trượt ngang (mũi tên + chấm trang, ẩn khi chỉ 1 trang; ngành ≤2 mẫu 1 hàng); thêm 5 ảnh mẫu còn lại của /catalog-dep/: Nội thất 4 → 6, Thời trang 4 → 7 (cắt 4:3 + logo; tên/mô tả viết mới) (`mau_slide_fix.py`).
