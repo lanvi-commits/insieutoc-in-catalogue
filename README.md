@@ -125,3 +125,5 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12: Dịch vụ khác — rê chuột / focus hiện mô tả (nguyên văn từ thẻ trang chủ) + dải tối dâng cao; mobile/cảm ứng giữ chỉ tiêu đề (`dv_desc_fix.py`).
 - 09/12: Mô tả dưới heading (10 đoạn: 9 `.ist-vs-lead` + đoạn mở đầu Bảng báo giá) — mobile ≤767px 14px, tablet 768–849px 15px (≥850px đã 15px); chữ thân bài giữ 16px (`lead_mobile_fix.py`).
 - 09/12: Quy cách › 3. Chất liệu giấy — đoạn mở đầu desktop 15px như tab 2 + 4; mobile giữ 16px (`paper_lead15_fix.py`).
+- 09/12: Quy cách › 3. Chất liệu giấy — bỏ ảnh so sánh 4 loại giấy (34235), thay 2 ảnh giấy Ivory + giấy Ford cạnh nhau, nhãn tên loại giấy; ảnh thật từ bài /cac-loai-giay-in-catalogue/ (`paper_img_fix.py`).
+- 09/12: Quy cách — đoạn mở đầu cả 5 tab đồng bộ mô tả dưới heading: desktop + tablet 15px, mobile 14px (tab 5 là đoạn đầu cột trái) (`spec_lead_sync_fix.py`).
