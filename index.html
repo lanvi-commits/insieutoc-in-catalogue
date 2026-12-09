@@ -3514,6 +3514,23 @@ html body .ist-mau-arw[aria-disabled=true]{opacity:.35; cursor:default}
   html body section.ist-vs-blk .ist-vs-in .ist-mau-tabs .ist-mau-nav{margin-top:12px}
 }
 </style>
+<style id="ist-vs-msize-css">
+@media (max-width:767px){
+  /* CHANGE #ct-gap-6loai: tab ẩn không giữ padding → bớt 30px trắng trước Quy cách (user 09/12) */
+  html body section[aria-labelledby="6-loai-catalogue-pho-bien-tai-in-sieu-toc"] .ist-vs-tabs-panels > article.ist-vs-tp[hidden]{padding:0}
+  /* CHANGE #ct-msize: 4 thẻ khổ giấy trượt ngang (user 09/12) */
+  html body section.ist-vs-blk #kich-thuoc-in-catalogue ul.ist-vs-sizes{display:grid; grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:80%; gap:12px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scrollbar-width:none; padding:2px 2px 6px; margin-bottom:0}
+  html body section.ist-vs-blk #kich-thuoc-in-catalogue ul.ist-vs-sizes::-webkit-scrollbar{display:none}
+  html body section.ist-vs-blk #kich-thuoc-in-catalogue ul.ist-vs-sizes > li{display:block; scroll-snap-align:start}
+  html body section.ist-vs-blk #kich-thuoc-in-catalogue ul.ist-vs-sizes .ist-vs-sizes-v{display:flex; align-items:flex-end; justify-content:center; height:132px; margin:0 0 10px; padding-bottom:6px; border-bottom:1px dashed var(--brand-line)}
+  html body section.ist-vs-blk #kich-thuoc-in-catalogue ul.ist-vs-sizes + .ist-vs-mdots{margin:10px 0 14px}
+}
+@media (max-width:767px) and (prefers-reduced-motion:no-preference){ html body section.ist-vs-blk #kich-thuoc-in-catalogue ul.ist-vs-sizes{scroll-behavior:smooth} }
+</style>
+<style id="ist-mau-m1col-css">
+/* CHANGE #ct-mau-m1col: mobile 1 mẫu mỗi hàng (user 09/12) */
+@media (max-width:767px){ html body .ist-vs .ist-mau-tabs .ist-mau-grid{grid-auto-columns:100%; gap:12px} }
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -4847,6 +4864,20 @@ function istCalcTry(size,pages,qty){
     new MutationObserver(upd).observe(g,{attributes:true,attributeFilter:['hidden']});  /* panel vừa mở thì đo lại */
     upd();
   });
+})();
+</script>
+<script id="ist-vs-msize-js">
+/* CHANGE #ct-msize: chấm vị trí cho slide 4 khổ giấy trên mobile (user 09/12) */
+(function(){
+  var tr=document.querySelector('#kich-thuoc-in-catalogue ul.ist-vs-sizes'); if(!tr) return;
+  var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+  [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới khổ '+(k+1));
+    b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+  tr.parentNode.insertBefore(nav,tr.nextSibling);
+  var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+    k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+    [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
 })();
 </script>
 </body>
