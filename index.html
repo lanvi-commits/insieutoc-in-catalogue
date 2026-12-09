@@ -3554,6 +3554,16 @@ html body .ist-mau-arw[aria-disabled=true]{opacity:.35; cursor:default}
 }
 @media (max-width:767px) and (prefers-reduced-motion:no-preference){ html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs{scroll-behavior:smooth} }
 </style>
+<style id="ist-vs-paper2-morder-css">
+/* CHANGE #ct-paper2-morder: mobile 2 ảnh Ivory/Ford chèn giữa đoạn văn và blockquote (user 09/12) */
+@media (max-width:767px){
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue .ist-vs-split:has(> .ist-vs-paper2){display:flex; flex-direction:column; gap:14px}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue .ist-vs-split:has(> .ist-vs-paper2) > .ist-vs-main{display:contents}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue .ist-vs-split:has(> .ist-vs-paper2) > .ist-vs-main > p{order:1; margin:0}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue .ist-vs-split:has(> .ist-vs-paper2) > .ist-vs-paper2{order:2; margin:0}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue .ist-vs-split:has(> .ist-vs-paper2) > .ist-vs-main > .ist-vs-quote{order:3; margin:0}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
