@@ -142,3 +142,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Chất liệu giấy › 4 thẻ Couche/Bristol/mỹ thuật/Kraft — thanh mặt giấy → ảnh cận cảnh tờ giấy thật (từ bài /giay-couche/, /giay-bristol/, /giay-my-thuat/, /giay-kraft/) + nhãn chỉ điểm link về bài như ảnh Ivory/Ford; desktop khung 3:2, mobile ảnh nhỏ 96px không nhãn. Tab 707 → 838px (`paper_card_img_fix.py`).
 - 09/12: Gia công sau in — bỏ caption ảnh máy xén (34237), giữ ALT (`gcsi_cap_rm_fix.py`).
 - 09/12: Ngắt dòng dễ đọc toàn trang (chỉ CSS): đoạn văn/gạch đầu dòng/chú thích `text-wrap:pretty`, H2/H3 + mô tả căn giữa + tiêu đề thẻ `text-wrap:balance`. Đoạn có dòng cuối 1 chữ lẻ: desktop 15 → 4 / 103, mobile 21 → 4 / 131 (`readability_fix.py`).
+- 09/12: Cần lưu ý — icon 5 thẻ xanh lá → xanh dương như các thẻ khác; hiệu ứng rê chuột đổi theo sang xanh dương (`checks_blue_fix.py`).
