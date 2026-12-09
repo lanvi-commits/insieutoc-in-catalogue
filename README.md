@@ -139,3 +139,5 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Quy cách › 1. Cấu tạo — thêm sơ đồ "2 cách tính số trang" (16 trang tính cả bìa = 16 / bìa 4 + ruột 16 = 20) + chú thích từ mockup 12/10; bỏ dòng "bội số của 4" trong sơ đồ vì tab đã có; màu theo trang (`cau_tao_diagram_fix.py`).
 - 09/12: In số lượng ít — nút đỏ "Tính thử 1 cuốn 8 trang" dưới 2 ô giá: điền Tính giá nhanh A4 · Couche · KTS · 8 trang · 1 cuốn (= 52.000đ) rồi cuộn tới (`slit_cta_fix.py`).
 - 09/12: Sơ đồ 2 cách tính số trang — cỡ gốc (SVG tối đa 760px, trước phóng ~1,4×), chữ 13/12,5/14px, khung nền xanh nhạt như khối cấu tạo; tab Cấu tạo 804 → 710px (`pgdiag_size_fix.py`).
+- 09/12: Chất liệu giấy › 4 thẻ Couche/Bristol/mỹ thuật/Kraft — thanh mặt giấy → ảnh cận cảnh tờ giấy thật (từ bài /giay-couche/, /giay-bristol/, /giay-my-thuat/, /giay-kraft/) + nhãn chỉ điểm link về bài như ảnh Ivory/Ford; desktop khung 3:2, mobile ảnh nhỏ 96px không nhãn. Tab 707 → 838px (`paper_card_img_fix.py`).
+- 09/12: Gia công sau in — bỏ caption ảnh máy xén (34237), giữ ALT (`gcsi_cap_rm_fix.py`).
