@@ -147,3 +147,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Mẫu thiết kế — lưới mẫu theo mẫu topprint: chip lọc (Tất cả + 6 ngành), mỗi ngành H3 + 1 câu mô tả, thẻ 4/hàng (≤1023px 3, ≤767px 2): ảnh 4:3, tên mẫu, mô tả, nút "Ước tính giá mẫu này" cuộn tới Tính giá nhanh. 19 mẫu = 8 cũ (ảnh/ALT/chú thích nguyên văn) + 11 ảnh mẫu từ bài /catalog-dep/ (bỏ ảnh có thương hiệu khác), cắt 4:3 + logo → `2019/08/*-insieutoc.jpg`. Tên mẫu, mô tả ảnh mới, mô tả nhóm viết mới (`mau_grid_fix.py`).
 - 09/12: Tooltip (i) hero — chữ xuống dòng trong khung (trước thừa hưởng nowrap → tràn, bị cắt trên mobile) (`tip_wrap_fix.py`).
 - 09/12: Mục lục chữ nhỏ lại 15,5 → 14px (mobile 14 → 13px); tab Quy cách ≤849px 1 hàng ngang trượt được, tab chọn trượt vào giữa (`toc_nav_fix.py`).
+- 09/12: Mẫu thiết kế — bỏ nút "Ước tính giá mẫu này" ở 19 thẻ (`mau_btn_rm_fix.py`).
