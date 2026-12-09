@@ -127,3 +127,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Quy cách › 3. Chất liệu giấy — đoạn mở đầu desktop 15px như tab 2 + 4; mobile giữ 16px (`paper_lead15_fix.py`).
 - 09/12: Quy cách › 3. Chất liệu giấy — bỏ ảnh so sánh 4 loại giấy (34235), thay 2 ảnh giấy Ivory + giấy Ford cạnh nhau, nhãn tên loại giấy; ảnh thật từ bài /cac-loai-giay-in-catalogue/ (`paper_img_fix.py`).
 - 09/12: Quy cách — đoạn mở đầu cả 5 tab đồng bộ mô tả dưới heading: desktop + tablet 15px, mobile 14px (tab 5 là đoạn đầu cột trái) (`spec_lead_sync_fix.py`).
+- 09/12: Mobile ≤767px — Quy trình 4 bước + 5 thẻ Cần lưu ý thành slide trượt ngang (snap, thẻ 80% lộ mép thẻ kế, chấm vị trí bấm được); Quy trình nối bước bằng đường chấm ngang. Tablet 768–849px Quy trình 4 cột ngang như desktop (`mslide_fix.py`).

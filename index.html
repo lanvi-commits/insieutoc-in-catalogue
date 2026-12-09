@@ -3147,6 +3147,33 @@ section[aria-labelledby="in-catalogue-nhanh-lay-lien-trong-ngay"] .ist-vs-cta > 
 html body section.ist-vs-blk .ist-vs-in .ist-vs-spec > .ist-vs-spec-h + p, html body section.ist-vs-blk .ist-vs-in #gia-cong-sau-in .ist-vs-gcsi > .ist-vs-main > p:first-child{font-size:15px}
 @media (max-width:767px){ html body section.ist-vs-blk .ist-vs-in .ist-vs-spec > .ist-vs-spec-h + p, html body section.ist-vs-blk .ist-vs-in #gia-cong-sau-in .ist-vs-gcsi > .ist-vs-main > p:first-child{font-size:14px} }
 </style>
+<style id="ist-vs-mslide-css">
+/* CHANGE #ct-mslide: Quy trình + Cần lưu ý trượt ngang trên mobile (user 09/12) */
+.ist-vs-mdots{display:none}
+@media (min-width:768px) and (max-width:849px){
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps{grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps::before{top:22px; bottom:auto; left:12%; right:12%; width:auto; height:2px; background:repeating-linear-gradient(90deg,var(--brand-primary) 0 8px,transparent 8px 14px)}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps > li{display:block; text-align:center}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps .ist-vs-step-n{margin:0 auto 12px}
+}
+@media (max-width:767px){
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps, html body section[aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"] ul.ist-vs-checks{display:grid; grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:80%; gap:12px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scrollbar-width:none; padding:2px 2px 6px}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps::-webkit-scrollbar, html body section[aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"] ul.ist-vs-checks::-webkit-scrollbar{display:none}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps > li, html body section[aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"] ul.ist-vs-checks > li, html body section[aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"] ul.ist-vs-checks > li:last-child{grid-column:auto; scroll-snap-align:start}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps::before{display:none}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps > li{display:block; padding:0 4px; text-align:center}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps .ist-vs-step-n{margin:0 auto 12px}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps > li:not(:last-child)::after{content:""; position:absolute; top:22px; left:calc(50% + 32px); width:calc(100% + 12px - 64px); height:2px; background:repeating-linear-gradient(90deg,var(--brand-primary) 0 8px,transparent 8px 14px)}
+  .ist-vs-mdots{display:flex; justify-content:center; gap:8px; margin-top:14px}
+  html body .ist-vs-mdots button{width:8px; height:8px; min-height:0; margin:0; padding:0; border:0; border-radius:999px; background:var(--brand-dot-off, #C9D6E8); cursor:pointer}
+  html body .ist-vs-mdots button.is-on{width:24px; background:var(--brand-primary)}
+  html body .ist-vs-mdots button:focus-visible{outline:2px solid var(--brand-primary); outline-offset:2px}
+}
+@media (max-width:767px) and (prefers-reduced-motion:no-preference){
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps, html body section[aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"] ul.ist-vs-checks{scroll-behavior:smooth}
+  html body .ist-vs-mdots button{transition:width .25s ease-out, background-color .2s ease-out}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -4389,6 +4416,22 @@ if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_c
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){ seen=es[0].isIntersecting; },{threshold:.4}).observe(t); else seen=true;
   if(!reduce) setInterval(function(){ if(seen && !hold && !document.hidden) go(cur()+1); }, 5000);
   window.addEventListener('resize',draw); draw();
+})();
+</script>
+<script id="ist-vs-mslide-js">
+/* CHANGE #ct-mslide: chấm vị trí cho slide mobile Quy trình + Cần lưu ý (user 09/12) */
+(function(){
+  ['section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps','section[aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"] ul.ist-vs-checks'].forEach(function(q){
+    var tr=document.querySelector(q); if(!tr) return;
+    var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+    [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới mục '+(k+1));
+      b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+    tr.parentNode.insertBefore(nav,tr.nextSibling);
+    var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+      k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+      [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+    tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
+  });
 })();
 </script>
 </body>
