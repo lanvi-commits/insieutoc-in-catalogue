@@ -143,3 +143,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Gia công sau in — bỏ caption ảnh máy xén (34237), giữ ALT (`gcsi_cap_rm_fix.py`).
 - 09/12: Ngắt dòng dễ đọc toàn trang (chỉ CSS): đoạn văn/gạch đầu dòng/chú thích `text-wrap:pretty`, H2/H3 + mô tả căn giữa + tiêu đề thẻ `text-wrap:balance`. Đoạn có dòng cuối 1 chữ lẻ: desktop 15 → 4 / 103, mobile 21 → 4 / 131 (`readability_fix.py`).
 - 09/12: Cần lưu ý — icon 5 thẻ xanh lá → xanh dương như các thẻ khác; hiệu ứng rê chuột đổi theo sang xanh dương (`checks_blue_fix.py`).
+- 09/12: Chú thích dưới sơ đồ số trang 14 → 13px, cùng cỡ chữ sơ đồ + dòng "Tổng trang = bội số của 4" (`pgdiag_cap_fix.py`).
