@@ -133,3 +133,6 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Nhãn chỉ điểm Ivory / Ford — nền vòng icon là mặt giấy thật cắt từ ảnh bài /giay-ivory/ (tờ ngà kem) và /giay-ford/ (trắng nhám), file mới `2024/10/giay-ivory-be-mat.jpg`, `giay-ford-be-mat.jpg` 96×96 (`paper_swatch_fix.py`).
 - 09/12: Chất liệu giấy — bỏ icon trong vòng nhãn Ivory/Ford (chỉ còn mặt giấy); 4 ô màu giấy Couche/Bristol/mỹ thuật/Kraft vẽ CSS → mặt giấy thật cắt từ ảnh site (ảnh so sánh 4 loại giấy 2026/11/…-7.jpg + /giay-kraft/), file `giay-*-be-mat.jpg` 480×120 (`paper_swatch4_fix.py`).
 - 09/12: Ảnh giấy Ivory / Ford — thay 2 ảnh catalogue (không nhìn ra chất giấy) bằng ảnh cận cảnh tờ giấy thật từ bài /giay-ivory/ và /giay-ford/; bỏ 2 file ảnh cũ khỏi repo (`paper_img2_fix.py`).
+- 09/12: Quy cách › 4. Công nghệ in + 5. Gia công sau in — gọn trên 1 màn hình desktop: tab 4 1053 → 725px (icon + nhãn 1 hàng, chữ thẻ 14,5px, ảnh khung 3:1 neo logo), tab 5 829 → 607px (cột chữ 1,35:1, danh sách 14,5px). Chữ giữ nguyên; mobile giữ nguyên (`tab45_fit_fix.py`).
+- 09/12: Chữ nhỏ lại — mô tả 2 ô giá In số lượng ít + ô liên hệ In nhanh: 14,5px desktop/tablet, 14px mobile (`small_text_fix.py`).
+- 09/12: Mẫu thiết kế — 2 đoạn mô tả dưới heading gộp 1 đoạn, chữ nguyên văn (`mau_lead_merge_fix.py`).
