@@ -148,3 +148,7 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Tooltip (i) hero — chữ xuống dòng trong khung (trước thừa hưởng nowrap → tràn, bị cắt trên mobile) (`tip_wrap_fix.py`).
 - 09/12: Mục lục chữ nhỏ lại 15,5 → 14px (mobile 14 → 13px); tab Quy cách ≤849px 1 hàng ngang trượt được, tab chọn trượt vào giữa (`toc_nav_fix.py`).
 - 09/12: Mẫu thiết kế — bỏ nút "Ước tính giá mẫu này" ở 19 thẻ (`mau_btn_rm_fix.py`).
+- 09/12: Mẫu thiết kế — chip lọc → tab dọc như "6 loại catalogue" (dùng lại class .ist-vs-tabs, JS riêng): 6 ngành đánh số, mặc định Nội thất, panel = H3 có số + mô tả + lưới; 4 thẻ/hàng ≥1200px, 3 thẻ 768–1199px, 2 thẻ mobile; bỏ "Tất cả" (`mau_tabs_fix.py`).
+- 09/12: Blockquote .ist-vs-quote cho: đoạn "Các dải định lượng…" (Chất liệu giấy), 2 đoạn cuối tab Kích thước, đoạn "Ngoài ra…" tab Công nghệ in; blockquote trong tab Quy cách gọn trên desktop (đệm 10/16, chữ 14,5px) (`paper_quote_fix.py`, `size_quote_fix.py`, `cnin_quote_fix.py`).
+- 09/12: Tinh chỉnh tab Kích thước (hình khổ 86px) + Công nghệ in (ảnh 10:3) vừa lại 1440×900: 731 / 725px; Gia công sau in ảnh căn giữa dọc so với cột chữ, bỏ sticky (`spec_tune_fix.py`).
+- 09/12: In số lượng ít — 2 ô giá gọn: đệm 14/18, số giá 24px, dòng 1,5 (`slit_stat_compact_fix.py`).
