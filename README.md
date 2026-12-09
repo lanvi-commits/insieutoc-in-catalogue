@@ -123,3 +123,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 08/12: Quy cách › 2. Kích thước — gọn trên 1 màn hình desktop: tab + khung 840 → 725px (vừa 1440×900). Chữ giữ nguyên; thu khoảng đệm, hình khổ giấy thu cùng tỉ lệ 0,68, chữ 4 thẻ 14,5px, 2 đoạn cuối 15px; mobile giữ nguyên (`size_fit_fix.py`).
 - 08/12: Cần lưu ý — 5 thẻ có hiệu ứng rê chuột: nhấc 4px, viền + bóng xanh lá, ô icon nền đặc; tắt khi không có chuột / giảm chuyển động (`checks_hover_fix.py`).
 - 08/12: Dịch vụ khác — rê chuột / focus hiện mô tả (nguyên văn từ thẻ trang chủ) + dải tối dâng cao; mobile/cảm ứng giữ chỉ tiêu đề (`dv_desc_fix.py`).
+- 09/12: Mô tả dưới heading (10 đoạn: 9 `.ist-vs-lead` + đoạn mở đầu Bảng báo giá) — mobile ≤767px 14px, tablet 768–849px 15px (≥850px đã 15px); chữ thân bài giữ 16px (`lead_mobile_fix.py`).
