@@ -3531,6 +3531,29 @@ html body .ist-mau-arw[aria-disabled=true]{opacity:.35; cursor:default}
 /* CHANGE #ct-mau-m1col: mobile 1 mẫu mỗi hàng (user 09/12) */
 @media (max-width:767px){ html body .ist-vs .ist-mau-tabs .ist-mau-grid{grid-auto-columns:100%; gap:12px} }
 </style>
+<style id="ist-vs-pmslide-css">
+/* CHANGE #ct-paper-mslide: 4 thẻ giấy trượt ngang trên mobile, ảnh lớn + nhãn như Ivory/Ford (user 09/12) */
+@media (max-width:767px){
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers{display:grid; grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:80%; gap:12px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scrollbar-width:none; padding:2px 2px 6px; margin-bottom:0}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers::-webkit-scrollbar{display:none}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers > li{display:block; scroll-snap-align:start}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers .ist-vs-pcard-fig{margin:0 0 10px}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers .ist-vs-pcard-fig img{aspect-ratio:3/2}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers .ist-vs-pcard-fig a.ist-vs-hs{display:flex}
+  html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers + .ist-vs-mdots{margin:10px 0 14px}
+}
+@media (max-width:767px) and (prefers-reduced-motion:no-preference){ html body section.ist-vs-blk #chat-lieu-giay-in-catalogue ul.ist-vs-papers{scroll-behavior:smooth} }
+</style>
+<style id="ist-vs-cnmslide-css">
+/* CHANGE #ct-cnin-mslide: 2 thẻ công nghệ in trượt ngang trên mobile (user 09/12) */
+@media (max-width:767px){
+  html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs{display:grid; grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:80%; gap:12px; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x mandatory; scrollbar-width:none; padding:2px 2px 6px; margin-bottom:0}
+  html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs::-webkit-scrollbar{display:none}
+  html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs > li{scroll-snap-align:start}
+  html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs + .ist-vs-mdots{margin:10px 0 14px}
+}
+@media (max-width:767px) and (prefers-reduced-motion:no-preference){ html body section.ist-vs-blk #cong-nghe-in ul.ist-vs-vs{scroll-behavior:smooth} }
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -4872,6 +4895,34 @@ function istCalcTry(size,pages,qty){
   var tr=document.querySelector('#kich-thuoc-in-catalogue ul.ist-vs-sizes'); if(!tr) return;
   var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
   [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới khổ '+(k+1));
+    b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+  tr.parentNode.insertBefore(nav,tr.nextSibling);
+  var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+    k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+    [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
+})();
+</script>
+<script id="ist-vs-pmslide-js">
+/* CHANGE #ct-paper-mslide: chấm vị trí cho slide 4 thẻ giấy trên mobile (user 09/12) */
+(function(){
+  var tr=document.querySelector('#chat-lieu-giay-in-catalogue ul.ist-vs-papers'); if(!tr) return;
+  var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+  [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới loại giấy '+(k+1));
+    b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
+  tr.parentNode.insertBefore(nav,tr.nextSibling);
+  var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
+    k=tr.scrollLeft>=max-2?it.length-1:Math.round(tr.scrollLeft/(w+12));
+    [].forEach.call(ds,function(d,j){ d.classList.toggle('is-on',j===k); if(j===k) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); }); };
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
+})();
+</script>
+<script id="ist-vs-cnmslide-js">
+/* CHANGE #ct-cnin-mslide: chấm vị trí cho slide 2 thẻ công nghệ in trên mobile (user 09/12) */
+(function(){
+  var tr=document.querySelector('#cong-nghe-in ul.ist-vs-vs'); if(!tr) return;
+  var it=tr.children, nav=document.createElement('div'); nav.className='ist-vs-mdots';
+  [].forEach.call(it,function(li,k){ var b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Tới công nghệ in '+(k+1));
     b.onclick=function(){ tr.scrollTo({left:li.offsetLeft-tr.offsetLeft-2}); }; nav.appendChild(b); });
   tr.parentNode.insertBefore(nav,tr.nextSibling);
   var ds=nav.children, set=function(){ var w=it[0].offsetWidth||1, max=tr.scrollWidth-tr.clientWidth,
