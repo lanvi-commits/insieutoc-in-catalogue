@@ -3431,6 +3431,23 @@ html body section[aria-labelledby="in-catalogue-so-luong-it-in-le-1-cuon"] .ist-
 html body section[aria-labelledby="in-catalogue-so-luong-it-in-le-1-cuon"] .ist-vs-stats-row .ist-vs-stat-n small{font-size:14px}
 html body section[aria-labelledby="in-catalogue-so-luong-it-in-le-1-cuon"] .ist-vs-stats-row .ist-vs-stat > p{margin:0; line-height:1.5}
 </style>
+<style id="ist-vs-steps-run-css">
+/* CHANGE #ct-steps-run: hiệu ứng chạy quy trình 4 bước (user 09/12) */
+@media (prefers-reduced-motion:no-preference){
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps.is-run-ready .ist-vs-step-n{background:var(--brand-surface); color:var(--brand-primary); box-shadow:inset 0 0 0 2px var(--brand-primary), 0 0 0 6px var(--brand-panel);
+    transition:background-color .35s ease-out, color .35s ease-out; transition-delay:var(--d,0s)}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps.is-run-ready > li > div{opacity:.35; transform:translateY(6px); transition:opacity .45s ease-out, transform .45s ease-out; transition-delay:var(--d,0s)}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps.is-run .ist-vs-step-n{background:var(--brand-primary); color:var(--brand-surface); animation:ist-step-pop .45s ease-out both; animation-delay:var(--d,0s)}
+  html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps.is-run > li > div{opacity:1; transform:none}
+  @keyframes ist-step-pop{0%{transform:scale(1)} 45%{transform:scale(1.14)} 100%{transform:scale(1)}}
+  @media (min-width:768px){
+    html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps::after{content:""; position:absolute; top:22px; left:12%; right:12%; height:2px; background:var(--brand-primary); transform:scaleX(0); transform-origin:left center; pointer-events:none}
+    html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps.is-run-ready::after{transition:transform 2.4s linear}
+    html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps.is-run::after{transform:scaleX(1)}
+    html body section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps > li{z-index:1}
+  }
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -4731,6 +4748,18 @@ function istCalcTry(size,pages,qty){
       if(j!==null){ ev.preventDefault(); show(j,true); } });
   });
   panels.forEach(function(p,i){ p.addEventListener('beforematch',function(){ show(i,false); }); });
+})();
+</script>
+<script id="ist-vs-steps-run-js">
+/* CHANGE #ct-steps-run: chạy hiệu ứng quy trình khi cuộn tới (user 09/12) */
+(function(){
+  var ol=document.querySelector('section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps');
+  if(!ol||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var li=ol.children, wide=function(){ return innerWidth>=768; };
+  [].forEach.call(li,function(x,k){ x.style.setProperty('--d', (wide()? k*0.8 : k*0.35)+'s'); });  /* desktop: khớp lúc đường chạy chạm vòng số */
+  ol.classList.add('is-run-ready');
+  var io=new IntersectionObserver(function(en){ if(en[0].isIntersecting){ io.disconnect(); requestAnimationFrame(function(){ ol.classList.add('is-run'); }); } },{threshold:0.45});
+  io.observe(ol);
 })();
 </script>
 </body>

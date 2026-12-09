@@ -152,3 +152,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Blockquote .ist-vs-quote cho: đoạn "Các dải định lượng…" (Chất liệu giấy), 2 đoạn cuối tab Kích thước, đoạn "Ngoài ra…" tab Công nghệ in; blockquote trong tab Quy cách gọn trên desktop (đệm 10/16, chữ 14,5px) (`paper_quote_fix.py`, `size_quote_fix.py`, `cnin_quote_fix.py`).
 - 09/12: Tinh chỉnh tab Kích thước (hình khổ 86px) + Công nghệ in (ảnh 10:3) vừa lại 1440×900: 731 / 725px; Gia công sau in ảnh căn giữa dọc so với cột chữ, bỏ sticky (`spec_tune_fix.py`).
 - 09/12: In số lượng ít — 2 ô giá gọn: đệm 14/18, số giá 24px, dòng 1,5 (`slit_stat_compact_fix.py`).
+- 09/12: Quy trình 4 bước — hiệu ứng chạy khi cuộn tới (1 lần): đường liền xanh chạy 1 → 4 trong 2,4s, vòng số rỗng → tô đầy + nảy khi đường chạm, chữ bước rõ dần; mobile chỉ vòng số sáng lần lượt; tắt khi giảm chuyển động / không JS (`steps_run_fix.py`).
