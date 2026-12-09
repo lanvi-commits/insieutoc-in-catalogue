@@ -4967,6 +4967,29 @@ function istCalcTry(size,pages,qty){
   tr.addEventListener('scroll',function(){ requestAnimationFrame(set); },{passive:true}); set();
 })();
 </script>
+<script id="ist-mau-auto-js">
+/* CHANGE #ct-mau-auto: slide mẫu tự sang trang mỗi 5s, dừng khi người xem tương tác (user 09/12) */
+(function(){
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  [].forEach.call(document.querySelectorAll('.ist-mau-g'),function(g){
+    var tr=g.querySelector('.ist-mau-grid'); if(!tr) return;
+    var hold=false, seen=false, last=0, auto=false;
+    function touch(){ if(!auto) last=Date.now(); }
+    g.addEventListener('mouseenter',function(){ hold=true; }); g.addEventListener('mouseleave',function(){ hold=false; });
+    g.addEventListener('focusin',function(){ hold=true; }); g.addEventListener('focusout',function(){ hold=false; });
+    ['pointerdown','touchstart','wheel','keydown'].forEach(function(t){ tr.addEventListener(t,touch,{passive:true}); });
+    [].forEach.call(g.querySelectorAll('.ist-mau-arw'),function(b){ b.addEventListener('click',touch); });
+    if('IntersectionObserver' in window) new IntersectionObserver(function(es){ seen=es[0].isIntersecting; },{threshold:.5}).observe(tr); else seen=true;
+    setInterval(function(){
+      if(hold||!seen||document.hidden||g.hidden||!tr.clientWidth||Date.now()-last<8000) return;
+      var max=tr.scrollWidth-tr.clientWidth; if(max<4) return;
+      auto=true; setTimeout(function(){ auto=false; },50);
+      var gap=parseFloat(getComputedStyle(tr).columnGap)||0;
+      if(tr.scrollLeft>=max-2) tr.scrollTo({left:0}); else tr.scrollBy({left:tr.clientWidth+gap});
+    },5000);
+  });
+})();
+</script>
 </body>
 
 </html>
