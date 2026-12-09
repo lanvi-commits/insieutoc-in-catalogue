@@ -144,3 +144,6 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Ngắt dòng dễ đọc toàn trang (chỉ CSS): đoạn văn/gạch đầu dòng/chú thích `text-wrap:pretty`, H2/H3 + mô tả căn giữa + tiêu đề thẻ `text-wrap:balance`. Đoạn có dòng cuối 1 chữ lẻ: desktop 15 → 4 / 103, mobile 21 → 4 / 131 (`readability_fix.py`).
 - 09/12: Cần lưu ý — icon 5 thẻ xanh lá → xanh dương như các thẻ khác; hiệu ứng rê chuột đổi theo sang xanh dương (`checks_blue_fix.py`).
 - 09/12: Chú thích dưới sơ đồ số trang 14 → 13px, cùng cỡ chữ sơ đồ + dòng "Tổng trang = bội số của 4" (`pgdiag_cap_fix.py`).
+- 09/12: Mẫu thiết kế — lưới mẫu theo mẫu topprint: chip lọc (Tất cả + 6 ngành), mỗi ngành H3 + 1 câu mô tả, thẻ 4/hàng (≤1023px 3, ≤767px 2): ảnh 4:3, tên mẫu, mô tả, nút "Ước tính giá mẫu này" cuộn tới Tính giá nhanh. 19 mẫu = 8 cũ (ảnh/ALT/chú thích nguyên văn) + 11 ảnh mẫu từ bài /catalog-dep/ (bỏ ảnh có thương hiệu khác), cắt 4:3 + logo → `2019/08/*-insieutoc.jpg`. Tên mẫu, mô tả ảnh mới, mô tả nhóm viết mới (`mau_grid_fix.py`).
+- 09/12: Tooltip (i) hero — chữ xuống dòng trong khung (trước thừa hưởng nowrap → tràn, bị cắt trên mobile) (`tip_wrap_fix.py`).
+- 09/12: Mục lục chữ nhỏ lại 15,5 → 14px (mobile 14 → 13px); tab Quy cách ≤849px 1 hàng ngang trượt được, tab chọn trượt vào giữa (`toc_nav_fix.py`).
