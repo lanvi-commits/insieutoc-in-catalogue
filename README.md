@@ -138,3 +138,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Mẫu thiết kế — 2 đoạn mô tả dưới heading gộp 1 đoạn, chữ nguyên văn (`mau_lead_merge_fix.py`).
 - 09/12: Quy cách › 1. Cấu tạo — thêm sơ đồ "2 cách tính số trang" (16 trang tính cả bìa = 16 / bìa 4 + ruột 16 = 20) + chú thích từ mockup 12/10; bỏ dòng "bội số của 4" trong sơ đồ vì tab đã có; màu theo trang (`cau_tao_diagram_fix.py`).
 - 09/12: In số lượng ít — nút đỏ "Tính thử 1 cuốn 8 trang" dưới 2 ô giá: điền Tính giá nhanh A4 · Couche · KTS · 8 trang · 1 cuốn (= 52.000đ) rồi cuộn tới (`slit_cta_fix.py`).
+- 09/12: Sơ đồ 2 cách tính số trang — cỡ gốc (SVG tối đa 760px, trước phóng ~1,4×), chữ 13/12,5/14px, khung nền xanh nhạt như khối cấu tạo; tab Cấu tạo 804 → 710px (`pgdiag_size_fix.py`).
