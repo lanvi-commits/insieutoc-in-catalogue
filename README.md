@@ -155,3 +155,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 09/12: Quy trình 4 bước — hiệu ứng chạy khi cuộn tới (1 lần): đường liền xanh chạy 1 → 4 trong 2,4s, vòng số rỗng → tô đầy + nảy khi đường chạm, chữ bước rõ dần; mobile chỉ vòng số sáng lần lượt; tắt khi giảm chuyển động / không JS (`steps_run_fix.py`).
 - 09/12: In số lượng ít — 2 ô giá chỉ hiện nhãn + giá; mô tả gập trong `<details>` "Xem chi tiết" (không JS, chữ vẫn trong HTML); ô không giãn theo ô bên cạnh (`slit_stat_more_fix.py`).
 - 09/12: Mẫu thiết kế — 2 mẫu/hàng, tối đa 2 hàng; desktop ≥1024px thẻ nằm ngang (ảnh trái, chữ phải), tablet thẻ dọc 2 cột, mobile 2 thẻ/hàng; câu "Nếu cần đối chiếu sát hơn…" → blockquote (`mau_2col_fix.py`).
+- 09/12: Mẫu thiết kế — thẻ mẫu về dạng dọc (ảnh trên, tên + mô tả dưới), vẫn 2 mẫu/hàng, tối đa 2 hàng (`mau_vert_fix.py`).
