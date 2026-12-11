@@ -3260,6 +3260,25 @@ function istQuoteOpen(b){
   });
 })();
 </script>
+<script id="ist-vs-steps-marrows-js">
+/* CHANGE #ct-steps-marrows: nút trước/sau cho slide Quy trình đặt in + Cần lưu ý (mobile) (user 11/12) */
+[['section[aria-labelledby="quy-trinh-dat-in-catalogue-tai-in-sieu-toc"] ol.ist-vs-steps','Bước'],['section[aria-labelledby="can-luu-y-gi-khi-dat-in-catalogue"] ul.ist-vs-checks','Mục']].forEach(function(c){
+  var tr=document.querySelector(c[0]); if(!tr) return;
+  var dots=tr.nextElementSibling; if(!dots||!dots.classList.contains('ist-vs-mdots')) return;
+  var nav=document.createElement('div'); nav.className='ist-vs-mnav'; tr.parentNode.insertBefore(nav,dots);
+  function mk(dir,d,lab){ var b=document.createElement('button'); b.type='button'; b.className='ist-mau-arw'; b.setAttribute('aria-label',lab);
+    b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+d+'" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    b.addEventListener('click',function(){ var it=tr.children, w=it[0].offsetWidth||1, gap=parseFloat(getComputedStyle(tr).columnGap)||0,
+      k=Math.round(tr.scrollLeft/(w+gap))+dir; k=Math.max(0,Math.min(it.length-1,k)); tr.scrollTo({left:it[k].offsetLeft-tr.offsetLeft-2}); });
+    return b; }
+  var prev=mk(-1,'M15 6l-6 6 6 6',c[1]+' trước'), next=mk(1,'M9 6l6 6-6 6',c[1]+' sau');
+  nav.appendChild(prev); nav.appendChild(dots); nav.appendChild(next);
+  function upd(){ var max=tr.scrollWidth-tr.clientWidth;
+    prev.setAttribute('aria-disabled', tr.scrollLeft<=2?'true':'false'); next.setAttribute('aria-disabled', tr.scrollLeft>=max-2?'true':'false'); }
+  tr.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true});
+  window.addEventListener('resize',upd); upd();
+});
+</script>
 </body>
 
 </html>
