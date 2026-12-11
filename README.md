@@ -193,3 +193,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: Hero — nút "Chat Zalo nhận báo giá" như hero trang chủ: nền xanh Zalo #0068FF chữ trắng, ô logo Zalo 32px trước chữ (trước: viền xanh nền trắng, không logo); cỡ nút giữ như nút "Tính giá nhanh" (`hero_zalo_solid_fix.py`).
 - 11/12: GỠ 12 nút Zalo cạnh nút "Báo giá in catalogue" (user "không phải, bỏ đi" — ý là sửa nút Zalo trong popup) (`qbtn_zalo_rm_fix.py`).
 - 11/12: Popup "Nhận báo giá nhanh" — ô vuông logo Zalo → nút xanh Zalo đặc "Chat Zalo nhận báo giá" như popup trang chủ (cột rộng theo chữ | nút đỏ phần còn lại; mobile nút đỏ trên, Zalo dưới); bấm = istZalo() trang chủ: chép các ô đã nhập (họ tên, SĐT, sản phẩm, số lượng, thời gian, ghi chú, tên file) rồi mở Zalo, dòng báo dưới hàng nút (`dlg_zalo_q_fix.py`).
+- 11/12: Vì sao nên đặt in tại xưởng — nút "Nhận báo giá nhanh" mở popup form báo giá (ô Sản phẩm điền sẵn "In catalogue") thay vì mở Zalo (`wc_cta_form_fix.py`).
