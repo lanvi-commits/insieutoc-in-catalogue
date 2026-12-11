@@ -212,3 +212,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: Thẻ Quy cách hay dùng — giá ví dụ bỏ dấu "·": nhãn "A4, 12 trang, 100 cuốn", giá "22.440đ/cuốn, tổng 2.244.000đ" (`fbx_ex_comma_fix.py`).
 - 11/12: Tính giá nhanh — nhãn "Đơn giá" / "Tổng tiền" nổi bật: 13px xám → 14.5px đậm màu chữ đậm (`calc_label_bold_fix.py`).
 - 11/12: Tính giá nhanh — dòng quy cách dùng dấu chấm câu: "A4 dọc (…) · In…" → "A4 dọc (…). In…" (assets/ist-catalogue.js, `calc_spec_period_fix.py`); quy cách A4 "cán mờ, Ruột…, Đóng…" → "cán mờ. Ruột… . Đóng…" + đổi ?v= file JS (`calc_spec_period2_fix.py`).
+- 11/12: Mẫu thiết kế — tiêu đề panel ngành bỏ số tròn trước "Mẫu catalogue …" (6 panel), đồng bộ hàng tab không số; 6 loại catalogue giữ số (`mau_h_nonum_fix.py`).
