@@ -202,3 +202,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: Mẫu thiết kế — mobile 1 dòng 1 thẻ mỗi trang slide (trước 2 thẻ chồng nhau), 8 chấm cho 8 mẫu; khung Nội thất 390 cao 725 → 471px (`mau_m1row_fix.py`).
 - 11/12: Thanh mục lục (nav#ist-toc) lên TRƯỚC khối Bảng báo giá: hero → mục lục → Bảng báo giá → Catalogue là gì?…; cùng khung cha nên dính/ghim + tô mục đang xem giữ nguyên (`toc_before_price_fix.py`).
 - 11/12: Mục lục tách khỏi hero — khoảng trắng phía trên 24px (mobile 14px) + viền trên #C9DDF5 như viền dưới; giữ nền xanh; dính đầu trang không đổi (`toc_hero_gap_fix.py`).
+- 11/12: Mẫu thiết kế — tab ngành nằm ngang trên desktop (≥850): bỏ cột trái "Theo ngành", hàng pill 6 tab giữa khối, panel rộng hết (thẻ 568px, khối 1440 cao 729px); chỉ khối Mẫu, 6 loại catalogue giữ tab dọc; aria-orientation horizontal (`mau_tabs_row_fix.py`).
