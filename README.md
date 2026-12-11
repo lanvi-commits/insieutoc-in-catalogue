@@ -214,3 +214,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: Tính giá nhanh — dòng quy cách dùng dấu chấm câu: "A4 dọc (…) · In…" → "A4 dọc (…). In…" (assets/ist-catalogue.js, `calc_spec_period_fix.py`); quy cách A4 "cán mờ, Ruột…, Đóng…" → "cán mờ. Ruột… . Đóng…" + đổi ?v= file JS (`calc_spec_period2_fix.py`).
 - 11/12: Mẫu thiết kế — tiêu đề panel ngành bỏ số tròn trước "Mẫu catalogue …" (6 panel), đồng bộ hàng tab không số; 6 loại catalogue giữ số (`mau_h_nonum_fix.py`).
 - 11/12: Mẫu thiết kế — 6 tiêu đề ngành "Mẫu catalogue …" bỏ thẻ heading: h3 → div.ist-mau-h, giữ kiểu cũ (700, 20px/26px; ≤767 18px) (`mau_h_noh3_fix.py`).
+- 11/12: Quy cách in — bảng tóm tắt (cột Thuộc tính) số 1–5 → dấu tick trắng trong vòng xanh; tab quy cách bên dưới giữ số (`specsum_tick_fix.py`).
