@@ -206,3 +206,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: Mẫu thiết kế — nút slide hiện số thứ tự hình "k / n" thay dãy chấm (kiểu số đếm slider 6 loại; desktop "2 / 8 → 4 / 8…", mobile "1 / 8…"; cập nhật khi cuộn/đổi cỡ/đổi tab) (`mau_count_fix.py`).
 - 11/12: Mẫu thiết kế — mobile ảnh thẻ 21:10 → 4:3 như desktop, hiện đủ ảnh (330×157 → 328×246 ở 390) (`mau_m_img_fix.py`).
 - 11/12: 6 loại catalogue — mobile hiện 2 đoạn đầu, còn lại bấm "Đọc thêm" (trước chỉ ẩn đoạn cuối); tab 2 đoạn (A4, A5) hiện 1 đoạn; "Đọc thêm" focus đoạn đầu vừa hiện; desktop không đổi (`tp_more2_fix.py`).
+- 11/12: Mẫu thiết kế — đoạn mở đầu bỏ câu 2 "Dưới đây là một số mẫu thiết kế catalogue để khách hàng tham khảo phong cách theo ngành, bố cục trang và chất liệu giấy." (`mau_lead_s2_rm_fix.py`).
