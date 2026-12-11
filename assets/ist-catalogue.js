@@ -69,7 +69,7 @@ try{
     var unit=t.unit==='per'?cell:cell/n, total=t.unit==='per'?cell*n:cell;
     show(true);
     oU.textContent=(t.unit==='per'||unit%1===0?'':'≈ ')+vnd(unit)+'/cuốn'; oT.textContent=vnd(total);
-    oS.textContent=t.label+' · '+t.spec+'. Giá tham khảo theo bảng, có thể thay đổi tùy thời điểm và yêu cầu.'; }
+    oS.textContent=t.label+'. '+t.spec+'. Giá tham khảo theo bảng, có thể thay đổi tùy thời điểm và yêu cầu.'; }
   sz.addEventListener('change',build); [mt,tc,pg,qt].forEach(function(e){ e.addEventListener('change',calc); });
   build();
 })();
