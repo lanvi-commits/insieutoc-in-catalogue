@@ -2136,6 +2136,14 @@ html body section.ist-vs-blk .ist-vs-in .ist-mau-tabs .ist-mau-foot > .ist-mau-q
 html body .an-pham-section .ist-dv-head{font-size:25.6px; font-weight:700; line-height:1.3; text-transform:uppercase}  /* = h2 Flatsome 1.6em */
 @media (max-width:549px){ html body .an-pham-section .ist-dv-head{font-size:19.2px} }  /* = h2 Flatsome 1.2em ở mobile */
 </style>
+<style id="ist-vs-marrows-css">
+/* CHANGE #ct-spec-marrows: nút trước/sau cho 3 slide Quy cách trên mobile (user 11/12) */
+.ist-vs-mnav{display:none}
+@media (max-width:767px){
+  html body section.ist-vs-blk .ist-vs-mnav{display:flex; align-items:center; justify-content:center; gap:14px; margin:10px 0 14px}
+  html body section.ist-vs-blk .ist-vs-mnav > .ist-vs-mdots{margin:0}
+}
+</style>
 </head>
 
 <body class="wp-singular page-template page-template-page-template page-template-dich-vu-in page-template-page-templatedich-vu-in-php page page-id-20081 wp-theme-flatsome wp-child-theme-flatsome-child theme-flatsome woocommerce-no-js lightbox nav-dropdown-has-arrow nav-dropdown-has-shadow nav-dropdown-has-border">
@@ -3193,6 +3201,30 @@ function istQuoteOpen(b){
   var dt=document.getElementById('ist-date');
   dt.addEventListener('focus',function(){ if(dt.type==='date') return; dt.type='date'; try{ dt.showPicker(); }catch(_){} });
   dt.addEventListener('blur',function(){ if(!dt.value) dt.type='text'; });
+})();
+</script>
+<script id="ist-vs-marrows-js">
+/* CHANGE #ct-spec-marrows: nút trước/sau cho slide khổ giấy, chất liệu giấy, công nghệ in (mobile) (user 11/12) */
+(function(){
+  var L='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      R='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  [['#kich-thuoc-in-catalogue ul.ist-vs-sizes','khổ'],['#chat-lieu-giay-in-catalogue ul.ist-vs-papers','loại giấy'],['#cong-nghe-in ul.ist-vs-vs','công nghệ in']].forEach(function(c){
+    var tr=document.querySelector(c[0]); if(!tr) return;
+    var dots=tr.nextElementSibling; if(!dots||!dots.classList.contains('ist-vs-mdots')) return;
+    var nav=document.createElement('div'); nav.className='ist-vs-mnav'; tr.parentNode.insertBefore(nav,dots);
+    function mk(dir,html,lab){ var b=document.createElement('button'); b.type='button'; b.className='ist-mau-arw'; b.setAttribute('aria-label',lab+' '+c[1]); b.innerHTML=html;
+      b.addEventListener('click',function(){ var it=tr.children, w=it[0].offsetWidth||1, gap=parseFloat(getComputedStyle(tr).columnGap)||0,
+        k=Math.round(tr.scrollLeft/(w+gap))+dir; k=Math.max(0,Math.min(it.length-1,k)); tr.scrollTo({left:it[k].offsetLeft-tr.offsetLeft-2}); });
+      return b; }
+    var prev=mk(-1,L,'Trước:'), next=mk(1,R,'Sau:');
+    nav.appendChild(prev); nav.appendChild(dots); nav.appendChild(next);
+    function upd(){ var max=tr.scrollWidth-tr.clientWidth;
+      prev.setAttribute('aria-disabled', tr.scrollLeft<=2?'true':'false'); next.setAttribute('aria-disabled', tr.scrollLeft>=max-2?'true':'false'); }
+    tr.addEventListener('scroll',function(){ requestAnimationFrame(upd); },{passive:true});
+    window.addEventListener('resize',upd);
+    var panel=tr.closest('[role=tabpanel]'); if(panel) new MutationObserver(function(){ requestAnimationFrame(upd); }).observe(panel,{attributes:true,attributeFilter:['hidden']});
+    upd();
+  });
 })();
 </script>
 </body>
