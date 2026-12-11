@@ -200,3 +200,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: Mẫu thiết kế — ảnh thẻ ≥1024px 21:10 → 4:3 như khối Mẫu thiết kế trang chủ (418×199 → 418×314 ở 1440; trang chủ 438×329), hiện đủ ảnh gồm dải địa chỉ; khung Mẫu 1440 cao 538px (`mau_img43_fix.py`). Demo 6 loại sinh lại.
 - 11/12: ÁP demo 6 loại catalogue vào trang chính (user "tôi thấy ok, apply đi"): cuốn lật trang + điểm chú thích + thẻ Quy cách hay dùng thay slider ngang ở 6 tab; không noindex; gỡ `demo-6-loai.html` (`demo_6loai_fix.py site/index.html site/index.html`).
 - 11/12: Mẫu thiết kế — mobile 1 dòng 1 thẻ mỗi trang slide (trước 2 thẻ chồng nhau), 8 chấm cho 8 mẫu; khung Nội thất 390 cao 725 → 471px (`mau_m1row_fix.py`).
+- 11/12: Thanh mục lục (nav#ist-toc) lên TRƯỚC khối Bảng báo giá: hero → mục lục → Bảng báo giá → Catalogue là gì?…; cùng khung cha nên dính/ghim + tô mục đang xem giữ nguyên (`toc_before_price_fix.py`).
