@@ -187,3 +187,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: 6 loại catalogue — mỗi slider có hàng chân như Mẫu thiết kế: nút slide + số đếm trái, nút đỏ "Báo giá in catalogue" phải → popup báo giá, ô Sản phẩm điền sẵn theo loại ("In catalogue nội thất", "In catalogue khổ A4"…). Mobile nút rộng hết khung dưới nút slide (`tp_quote_cta_fix.py`).
 - 11/12: Công nghệ in — ảnh in offset / in kỹ thuật số ra NGOÀI khung nền xanh (icon + nhãn + chữ gói trong `.ist-vs-vs-box`, ảnh ngay dưới trên nền trắng, 2 ảnh thẳng hàng), ảnh desktop cao hơn 4:1 → 3:1; mobile giữ 4:3. Chữ/icon/nhãn đo trước-sau khớp. Tab desktop 730 → 784px (`cnin_imgout_fix.py`).
 - 11/12: Công nghệ in — ảnh desktop cao thêm 3:1 → 5:2 (545×218px); mobile/tablet giữ. Tab desktop 784 → 820px (`cnin_img_taller_fix.py`).
+- 11/12: Công nghệ in — đoạn "Tuy nhiên, …" bỏ vạch trái + thụt lề, thẳng lề với các đoạn trên; vẫn tách đoạn (`cnin_con_noline_fix.py`).
