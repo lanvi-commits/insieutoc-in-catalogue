@@ -209,3 +209,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 - 11/12: Mẫu thiết kế — đoạn mở đầu bỏ câu 2 "Dưới đây là một số mẫu thiết kế catalogue để khách hàng tham khảo phong cách theo ngành, bố cục trang và chất liệu giấy." (`mau_lead_s2_rm_fix.py`).
 - 11/12: 6 loại catalogue — đoạn mở đầu bỏ câu cuối "Cách phân loại này giúp khách hàng dễ lựa chọn mẫu catalogue phù hợp với ngành nghề, mục đích sử dụng và nhu cầu trưng bày." (`s3_lead_last_rm_fix.py`).
 - 11/12: Mẫu thiết kế — hàng tab ngành bỏ số 1–6 trước tên (desktop + mobile); số ở tiêu đề panel và tab 6 loại giữ nguyên (`mau_tabs_nonum_fix.py`).
+- 11/12: Thẻ Quy cách hay dùng — giá ví dụ bỏ dấu "·": nhãn "A4, 12 trang, 100 cuốn", giá "22.440đ/cuốn, tổng 2.244.000đ" (`fbx_ex_comma_fix.py`).
